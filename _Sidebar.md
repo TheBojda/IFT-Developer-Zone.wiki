@@ -8,7 +8,7 @@
 1. Tools
                 
 1. 3rd Party Connections
-    1. SAP Connector
+    
 1. How-Tos
           
     
