@@ -1,5 +1,5 @@
 # Table of Contents
-1. [Documentation](/Documentation/test)
+1. [Documentation](test)
  
     1. [IFT Message Types](doc-IFT-Message-Types)
 
