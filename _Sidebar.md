@@ -1,6 +1,6 @@
 # Table of Contents
 1. [Documentation](Documentation)
-
+ 
     1. [IFT Message Types](doc-IFT-Message-Types)
 
 1. APIs
