@@ -1,0 +1,38 @@
+{
+  "party" : [ {
+    "isPartyActive" : true,
+    "registeringParty" : "9999999999994",
+    "gln" : "9999999999994",
+    "partyAddress" : {
+      "city" : "City",
+      "name" : "Party Name",
+      "postalCode" : "99999"
+    },
+    "partyRole" : [ {
+      "partyName" : "Party",
+      "partyRoleCode" : {
+        "value" : "DISTRIBUTOR"
+      }
+    } ]
+  } ],
+  "StandardBusinessDocumentHeader" : {
+    "HeaderVersion" : "1.0",
+    "Sender" : [ {
+      "Identifier" : {
+        "Authority" : "GS1"
+      }
+    } ],
+    "Receiver" : [ {
+      "Identifier" : {
+        "Authority" : "GS1"
+      }
+    } ],
+    "DocumentIdentification" : {
+      "Standard" : "GS1",
+      "TypeVersion" : "3.3",
+      "InstanceIdentifier" : "999999",
+      "Type" : "itemDataNotification",
+      "CreationDateAndTime" : "2006-01-10T12:00:01.000-05:00"
+    }
+  }
+}

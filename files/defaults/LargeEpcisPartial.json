@@ -1,0 +1,222 @@
+{
+  "EPCISBody" : {
+    "EventList" : {
+      "ObjectEvent" : [ {
+        "epcList" : {
+          "epc" : [ "urn:epc:id:sgtin:222222.8444444.0", "urn:epc:id:sgtin:222222.8555555.0" ]
+        },
+        "action" : "ADD",
+        "readPoint" : {
+          "id" : "urn:epc:id:sgln:111111.122222.0"
+        },
+        "bizLocation" : {
+          "id" : "urn:epc:id:sgln:111111.122222.0"
+        },
+        "extension" : {
+          "quantityList" : {
+            "quantityElement" : [ {
+              "epcClass" : "urn:epc:class:lgtin:222222.8444444.L1111",
+              "quantity" : 100.00,
+              "uom" : "EA"
+            }, {
+              "epcClass" : "urn:epc:class:lgtin:222222.8555555.L1111",
+              "quantity" : 100.00,
+              "uom" : "EA"
+            } ]
+          }
+        },
+        "eventTime" : "2017-08-04T03:00:00Z"
+      }, {
+        "epcList" : {
+          "epc" : [ "urn:epc:id:sgtin:222222.8444444.0", "urn:epc:id:sgtin:222222.8555555.0" ]
+        },
+        "action" : "OBSERVE",
+        "readPoint" : {
+          "id" : "urn:epc:id:sgln:222222.233333.0"
+        },
+        "bizLocation" : {
+          "id" : "urn:epc:id:sgln:222222.233333.0"
+        },
+        "extension" : {
+          "quantityList" : {
+            "quantityElement" : [ {
+              "epcClass" : "urn:epc:class:lgtin:222222.8444444.L1111",
+              "quantity" : 100.00,
+              "uom" : "EA"
+            }, {
+              "epcClass" : "urn:epc:class:lgtin:222222.8555555.L1111",
+              "quantity" : 100.00,
+              "uom" : "EA"
+            } ]
+          }
+        },
+        "eventTime" : "2017-08-04T07:00:00Z"
+      }, {
+        "epcList" : {
+          "epc" : [ "urn:epc:id:sgtin:111111.8222222.0", "urn:epc:id:sgtin:111111.8333333.0" ]
+        },
+        "action" : "OBSERVE",
+        "readPoint" : {
+          "id" : "urn:epc:id:sgln:333333.344444.0"
+        },
+        "bizLocation" : {
+          "id" : "urn:epc:id:sgln:333333.344444.0"
+        },
+        "extension" : {
+          "quantityList" : {
+            "quantityElement" : [ {
+              "epcClass" : "urn:epc:class:lgtin:111111.8222222.L2222",
+              "quantity" : 100.00,
+              "uom" : "EA"
+            }, {
+              "epcClass" : "urn:epc:class:lgtin:111111.8333333.L2222",
+              "quantity" : 100.00,
+              "uom" : "EA"
+            } ]
+          }
+        },
+        "eventTime" : "2017-08-04T11:00:00Z"
+      } ],
+      "AggregationEvent" : [ {
+        "childEPCs" : {
+          "epc" : [ "urn:epc:id:sgtin:222222.8444444.0", "urn:epc:id:sgtin:222222.8555555.0" ]
+        },
+        "action" : "ADD",
+        "readPoint" : {
+          "id" : "urn:epc:id:sgln:111111.122222.0"
+        },
+        "bizLocation" : {
+          "id" : "urn:epc:id:sgln:111111.122222.0"
+        },
+        "extension" : {
+          "childQuantityList" : {
+            "quantityElement" : [ {
+              "epcClass" : "urn:epc:class:lgtin:222222.8444444.L1111",
+              "quantity" : 100.00,
+              "uom" : "EA"
+            }, {
+              "epcClass" : "urn:epc:class:lgtin:222222.8555555.L1111",
+              "quantity" : 100.00,
+              "uom" : "EA"
+            } ]
+          }
+        },
+        "eventTime" : "2017-08-04T07:00:00Z"
+      }, {
+        "childEPCs" : {
+          "epc" : [ "urn:epc:id:sgtin:222222.8444444.0", "urn:epc:id:sgtin:222222.8555555.0" ]
+        },
+        "action" : "DELETE",
+        "readPoint" : {
+          "id" : "urn:epc:id:sgln:222222.233333.0"
+        },
+        "bizLocation" : {
+          "id" : "urn:epc:id:sgln:222222.233333.0"
+        },
+        "extension" : {
+          "childQuantityList" : {
+            "quantityElement" : [ {
+              "epcClass" : "urn:epc:class:lgtin:222222.8444444.L1111",
+              "quantity" : 100.00,
+              "uom" : "EA"
+            }, {
+              "epcClass" : "urn:epc:class:lgtin:222222.8555555.L1111",
+              "quantity" : 100.00,
+              "uom" : "EA"
+            } ]
+          }
+        },
+        "eventTime" : "2017-08-04T08:00:00Z"
+      }, {
+        "childEPCs" : {
+          "epc" : [ "urn:epc:id:sgtin:111111.8222222.0", "urn:epc:id:sgtin:111111.8333333.0" ]
+        },
+        "action" : "ADD",
+        "readPoint" : {
+          "id" : "urn:epc:id:sgln:222222.233333.0"
+        },
+        "bizLocation" : {
+          "id" : "urn:epc:id:sgln:222222.233333.0"
+        },
+        "extension" : {
+          "childQuantityList" : {
+            "quantityElement" : [ {
+              "epcClass" : "urn:epc:class:lgtin:111111.8222222.L2222",
+              "quantity" : 100.00,
+              "uom" : "EA"
+            }, {
+              "epcClass" : "urn:epc:class:lgtin:111111.8333333.L2222",
+              "quantity" : 100.00,
+              "uom" : "EA"
+            } ]
+          }
+        },
+        "eventTime" : "2017-08-04T10:00:00Z"
+      }, {
+        "childEPCs" : {
+          "epc" : [ "urn:epc:id:sgtin:111111.8222222.0", "urn:epc:id:sgtin:111111.8333333.0" ]
+        },
+        "action" : "DELETE",
+        "readPoint" : {
+          "id" : "urn:epc:id:sgln:333333.344444.0"
+        },
+        "bizLocation" : {
+          "id" : "urn:epc:id:sgln:333333.344444.0"
+        },
+        "extension" : {
+          "childQuantityList" : {
+            "quantityElement" : [ {
+              "epcClass" : "urn:epc:class:lgtin:111111.8222222.L2222",
+              "quantity" : 100.00,
+              "uom" : "EA"
+            }, {
+              "epcClass" : "urn:epc:class:lgtin:111111.8333333.L2222",
+              "quantity" : 100.00,
+              "uom" : "EA"
+            } ]
+          }
+        },
+        "eventTime" : "2017-08-04T12:00:00Z"
+      } ],
+      "extension" : {
+        "TransformationEvent" : [ {
+          "inputEPCList" : {
+            "epc" : [ "urn:epc:id:sgtin:222222.8444444.0", "urn:epc:id:sgtin:222222.8555555.0" ]
+          },
+          "inputQuantityList" : {
+            "quantityElement" : [ {
+              "epcClass" : "urn:epc:class:lgtin:222222.8444444.L1111",
+              "quantity" : 100.00,
+              "uom" : "EA"
+            }, {
+              "epcClass" : "urn:epc:class:lgtin:222222.8555555.L1111",
+              "quantity" : 100.00,
+              "uom" : "EA"
+            } ]
+          },
+          "outputEPCList" : {
+            "epc" : [ "urn:epc:id:sgtin:111111.8222222.0", "urn:epc:id:sgtin:111111.8333333.0" ]
+          },
+          "outputQuantityList" : {
+            "quantityElement" : [ {
+              "epcClass" : "urn:epc:class:lgtin:111111.8222222.L2222",
+              "quantity" : 200.00,
+              "uom" : "EA"
+            }, {
+              "epcClass" : "urn:epc:class:lgtin:111111.8333333.L2222",
+              "quantity" : 200.00,
+              "uom" : "EA"
+            } ]
+          },
+          "readPoint" : {
+            "id" : "urn:epc:id:sgln:222222.233333.0"
+          },
+          "bizLocation" : {
+            "id" : "urn:epc:id:sgln:222222.233333.0"
+          },
+          "eventTime" : "2017-08-04T09:00:00Z"
+        } ]
+      }
+    }
+  }
+}

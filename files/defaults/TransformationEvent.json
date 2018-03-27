@@ -1,0 +1,25 @@
+{
+  "inputQuantityList": {
+    "quantityElement": [
+      {
+        "epcClass": "urn:epc:class:lgtin:9999999.999999.999",
+        "quantity": 99,
+        "uom": "CS"
+      }
+    ]
+  },
+  "outputQuantityList": {
+    "quantityElement": [
+      {
+        "epcClass": "urn:epc:class:lgtin:9999999.999999.999",
+        "quantity": 99,
+        "uom": "CS"
+      }
+    ]
+  },
+  "bizLocation": {
+    "id": "urn:epc:id:sgln:9999999.99999.9"
+  },
+  "eventTime": "2013-06-08T14:58:56.591Z",
+  "eventTimeZoneOffset": "+02:00"
+}

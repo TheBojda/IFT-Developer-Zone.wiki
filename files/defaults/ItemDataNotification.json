@@ -1,0 +1,34 @@
+{
+  "tradeItemData" : [ {
+    "tradeItemDescription" : [ {
+      "value" : "Ingredient ABC",
+      "languageCode" : "en"
+    } ],
+    "gtin" : "99999999999997",
+    "sku" : "9999999999",
+    "dataSource" : {
+      "gln" : "9999999999994"
+    },
+    "dataRecipient" : {}
+  } ],
+  "StandardBusinessDocumentHeader" : {
+    "HeaderVersion" : "1.0",
+    "Sender" : [ {
+      "Identifier" : {
+        "Authority" : "GS1"
+      }
+    } ],
+    "Receiver" : [ {
+      "Identifier" : {
+        "Authority" : "GS1"
+      }
+    } ],
+    "DocumentIdentification" : {
+      "Standard" : "GS1",
+      "TypeVersion" : "3.3",
+      "InstanceIdentifier" : "999999",
+      "Type" : "itemDataNotification",
+      "CreationDateAndTime" : "2006-01-10T12:00:01.000-05:00"
+    }
+  }
+}

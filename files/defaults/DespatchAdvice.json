@@ -1,0 +1,71 @@
+{
+  "despatchAdvice" : [ {
+    "despatchAdviceIdentification" : {
+      "entityIdentification" : "urn:epcglobal:cbv:bt:9999999999994:DA999999",
+      "contentOwner" : {
+        "gln" : "9999999999994"
+      }
+    },
+    "receiver" : {
+      "gln" : "9999999999994"
+    },
+    "shipper" : {
+      "gln" : "9999999999994"
+    },
+    "shipTo" : {
+      "gln" : "9999999999994"
+    },
+    "shipFrom" : {
+      "gln" : "9999999999994"
+    },
+    "despatchInformation" : {
+      "actualShipDateTime" : "2011-04-11T18:58:56.591Z"
+    },
+    "despatchAdviceLogisticUnit" : [ {
+      "despatchAdviceLineItem" : [ {
+        "lineItemNumber" : 1,
+        "despatchedQuantity" : {
+          "value" : 99,
+          "measurementUnitCode" : "EA"
+        },
+        "countryOfOrigin" : {
+          "value" : "US"
+        },
+        "transactionalTradeItem" : {
+          "gtin" : "99999999999997"
+        },
+        "requestedItemIdentification" : {
+          "gtin" : "99999999999997"
+        }
+      } ],
+      "packageTypeCode" : {
+        "value" : "PE (pallet, modular)"
+      },
+      "logisticUnitIdentification" : {
+        "sscc" : "999999999999999995"
+      }
+    } ],
+    "creationDateTime" : "2011-04-11T14:58:56.591Z",
+    "documentStatusCode" : "ORIGINAL"
+  } ],
+  "StandardBusinessDocumentHeader" : {
+    "HeaderVersion" : "1.0",
+    "Sender" : [ {
+      "Identifier" : {
+        "Authority" : "GS1"
+      }
+    } ],
+    "Receiver" : [ {
+      "Identifier" : {
+        "Authority" : "GS1"
+      }
+    } ],
+    "DocumentIdentification" : {
+      "Standard" : "GS1",
+      "TypeVersion" : "3.3",
+      "InstanceIdentifier" : "999999",
+      "Type" : "itemDataNotification",
+      "CreationDateAndTime" : "2006-01-10T12:00:01.000-05:00"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "epcList" : {
+    "epc" : [ "urn:epc:id:sgtin:9999999.999999.9999" ]
+  },
+  "action" : "ADD",
+  "bizLocation" : {
+    "id" : "urn:epc:id:sgln:9999999.99999.9"
+  },
+  "eventTime" : "2013-06-08T14:58:56.591Z",
+  "eventTimeZoneOffset" : "+02:00"
+}

@@ -1,0 +1,61 @@
+{
+  "order" : [ {
+    "orderIdentification" : {
+      "entityIdentification" : "urn:epcglobal:cbv:bt:9999999999994:PO999999"
+    },
+    "orderTypeCode" : {
+      "value" : "999"
+    },
+    "buyer" : {
+      "gln" : "9999999999994"
+    },
+    "seller" : {
+      "gln" : "9999999999994"
+    },
+    "orderLogisticalInformation" : {
+      "shipFrom" : {
+        "gln" : "9999999999994"
+      },
+      "shipTo" : {
+        "gln" : "9999999999994"
+      },
+      "orderLogisticalDateInformation" : {
+        "requestedDeliveryDateTime" : {
+          "date" : "2011-04-11"
+        }
+      }
+    },
+    "orderLineItem" : [ {
+      "lineItemNumber" : 1,
+      "requestedQuantity" : {
+        "value" : 99,
+        "measurementUnitCode" : "EA"
+      },
+      "transactionalTradeItem" : {
+        "gtin" : "99999999999997"
+      }
+    } ],
+    "creationDateTime" : "2011-04-08T14:58:56.591Z",
+    "documentStatusCode" : "ORIGINAL"
+  } ],
+  "StandardBusinessDocumentHeader" : {
+    "HeaderVersion" : "1.0",
+    "Sender" : [ {
+      "Identifier" : {
+        "Authority" : "GS1"
+      }
+    } ],
+    "Receiver" : [ {
+      "Identifier" : {
+        "Authority" : "GS1"
+      }
+    } ],
+    "DocumentIdentification" : {
+      "Standard" : "GS1",
+      "TypeVersion" : "3.3",
+      "InstanceIdentifier" : "999999",
+      "Type" : "itemDataNotification",
+      "CreationDateAndTime" : "2006-01-10T12:00:01.000-05:00"
+    }
+  }
+}
