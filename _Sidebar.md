@@ -7,7 +7,7 @@
         1. [IFT Message Types](doc-IFT-Message-Types)
 
 1. **[APIs](APIs)**
-    1. [Common IFT Errors](api-IFT-Error-Messages)
+    1. [IFT Error Messages](api-IFT-Error-Messages)
     
 1. **Tools**
     1. [XML Generation](tool-XML-Generator) **(API only for Q1)**
