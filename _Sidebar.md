@@ -5,7 +5,7 @@
     1. [IFT Components](doc-IFT-components)
         1. [IFT IDs](doc-IFT-ID-(identifiers))
         1. [IFT Message Types](doc-IFT-Message-Types)
-    1.  [IFT and GS1 Pattern Error Codes](doc-IFT-and-GS1-Pattern-Error-Codes)
+
 1. **[APIs](APIs)**
     1. [Common IFT Errors](api-IFT-Error-Messages)
     
