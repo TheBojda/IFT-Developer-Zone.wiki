@@ -35,7 +35,7 @@ The Authorization Header for any XML Generator API call must contain a valid **B
 ![Body](images/Validator_Postman_No_Prefix.png)
 
 ## API Responses
-One of three responses is typically returned by calling an **XML Generator API** endpoint:
+One of three responses is typically returned by calling an **Message Validator API** endpoint:
 
 | Response | Meaning |
 | --- | ---|
