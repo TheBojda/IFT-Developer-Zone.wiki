@@ -3,7 +3,7 @@
 **Contents:**
 1. [Overview](#overview)
 1. [Usage](#usage)
-1. [Swagger API](#xml-generator-api-swagger)
+1. [Swagger](#swagger)
 1. [API Responses](#api-responses)
 
 ## Overview
@@ -37,7 +37,7 @@ The following header and value are required for Strict Mode:
 | X-Strict-Mode | Boolean (default = true) |
 
 
-## Swagger API 
+## Swagger 
 The [IBM Food Trust XML Generator API](https://fs-xml-generator-dev.mybluemix.net/swagger-ui.html) provides the following endpoints for generating XML:
 
 | HTTP Method| Endpoint | Purpose | Sample |
@@ -71,4 +71,4 @@ One of three responses is typically returned by calling an **XML Generator API**
 
 **400: Bad Data** - Indicates a problem with the submitted data, with a detailed description.
 
-For additional error messages, refer to [IFT Solution Errors](IFT-Solution-Errors).
+For additional error messages, refer to [IFT Solution Errors](api-IFT-Error-Messages).
