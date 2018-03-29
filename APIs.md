@@ -109,7 +109,7 @@ There are 3 main responses you will receive from this endpoint
      * the user sent the incorrect token for the zone they're working in (integration/production)
 * 400: Bad Data.  A user will receive a 400 response if there is a problem with data they uploaded.  The response will give a detailed message of the problem.
 
-A list of common errors can be found [here](IFT-Solution-Errors)
+A list of common errors can be found [here](IFT-Error-Messages)
 
 ***
 
@@ -141,4 +141,4 @@ There are 3 main responses you will receive from this endpoint
      * the user sent the incorrect token for the zone they're working in (integration/production)
 * 400: Bad Data.  A user will receive a 400 response if there is a problem with data they uploaded.  The response will give a detailed message of the problem.
 
-A list of common errors can be found [here](IFT-Solution-Errors)
+A list of common errors can be found [here](IFT-Error-Messages)
