@@ -29,6 +29,8 @@ To start, download a sample Excel spreadsheet (see below) and review the workshe
 
 ## Empty Template Files
 
+To use the templates simply double-click to open the file and select `File -> Save As` and select `*.xslx` as the extension.
+
 * Single event templates:
     * [Products](files/excel_converter/templates/single_event/IFT_Products_Template.xltx)
     * [Facilities](files/excel_converter/templates/single_event/IFT_Facilities_Template.xltx)
