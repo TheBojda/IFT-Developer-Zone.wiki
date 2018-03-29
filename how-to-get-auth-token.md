@@ -1,0 +1,65 @@
+# How do I obtain an authorization token?
+
+Contents:
+* [Prerequisites](#prerequisites)
+* [Overview](#overview) 
+* [Command Line Example](#command-line-example)
+
+## Prerequisites
+
+1. User registration
+
+    **Before you can submit data to the IBM Food Trust&trade; system, you must first have a registered account.**
+ 
+    You will need an IBM ID to complete the process; this IBM ID must also be registered with the Food Trust Solution by the admin chosen within your organization, using the [Manage Users Dashboard](https://food-safety-bc-integration.mybluemix.net/manageUsers).
+
+2. System ID
+
+    1.	Identity-client.jar [(download link)](https://ibm.box.com/s/w7t219vjnyagynd3g3bukzwn64esbtom) - additional information can be found in the attached README.md file. 
+    2.	A System ID must be registered with the Food Trust Solution on the [user management page](https://food-safety-bc-integration.mybluemix.net/manageUsers). (***Link has FS in it***)
+
+    You must manually record the following:
+
+    - System ID 
+    - Client ID 
+    - Secret. (System IDs are automatically granted data upload access.)
+
+## Overview
+
+Complete the following steps to set up Automated Workflow for creating Food Trust Solution assets: 
+1.	Download and unzip the attached Identity client file (identity-client.jar).
+2.	Open the resources/config.json file and update the username text with the SystemId, client_id, and secret.
+3.	Run the following java command for the identity-client.jar file:
+
+```powershell
+$ java -cp ./:./identity-client.jar:./json-simple-1.1.jar:. IdentityClientExample
+```
+
+This returns:
+
+```powershell
+Success - token obtained.  Token: eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJvaWQiOiI5ZGQ1Y2ZhZi04MDJiLTRjNzAtOGFlMy0wNzcwMjMyZjYxYTEiLCJ1aWQiOiJhMzcyZDk3MS0yMzcxLTRkMjEtOTBhYy02YWFlZGExNWE0NTMiLCJyaWQiOlsiZDJlZDU4ZmMtYmRiMi00NjI1LWJlMjctZDBlZWNkMmVmZTU5Il0sImlhdCI6MTUwNjAwMTE2NC4yODQsImV4cCI6MTUwNjAxMTk2NCwiaXNzIjoiSUJNLUdURCJ9.GXIPfJBgbt8RuYSMteRmzvKD4gmKOaFauJZEb3kaRN37GeKvo4Uz4iOUE4DHqlDYHDGbaF3hP4tp-PRTH-5qctvTBoavHXAaoPFzMqIskytpDQNRcHzs3e0iP13fUTwNlKKZP8AU8k5g2KioYIERgboBre82twCKSp_nT3CjjG0HEsnNscqZOz4SPyRJSznRINni5YN03CMa5a4e9VcdxW9-jZ6Z7jBoaXx0PbaxNU6Fp1nolpYJ1WlQ6I6JVwGL4BmXy8ZyhBubpkn7bsEcI5a7m_vCALC5r6riC4WE_pic9APY9SC85bJpbke9GUS9_VGBxCgBKwK_cIoD4dllbw
+```
+
+Note: The returned token above can be used in consecutive calls. 
+
+### Command Line Example
+
+An example POST request using CURL to send the EPCIS_Observation.xml to the integration zone:
+
+```powershell
+$ curl -X POST --header 'Content-Type: application/xml' --header 'Accept: application/json' --header 'Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJvaWQiOiI5ZGQ1Y2ZhZi04MDJiLTRjNzAtOGFlMy0wNzcwMjMyZjYxYTEiLCJ1aWQiOiIzZWUxMzU0YS03ZWRiLTQwNjQtOGMxNC0yODFhNzZkZTE1NGYiLCJyaWQiOlsiZDJlZDU4ZmMtYmRiMi00NjI1LWJlMjctZDBlZWNkMmVmZTU5Il0sImlhdCI6MTUwNjAxODI3My4yNzUsImV4cCI6MTUwNjAyOTA3MywiaXNzIjoiSUJNLUdURCJ9.HCCz1XM4PNDl9f1aLDe4g1gus-mb1KuxrGCALxKXlmel3tz1YQzH03QPRidkas3AT00IE9HgKZGQ-N7V5VLxpstGr1sG8qngG2DifEWE91YvypuHR6e4S-w7h4CgEQQ629zWoKDjYPX_29ocW9unrZZ_eFfcdiul73bWDThLXuX6gywiecyx5PT7wXywUFvRkyUEUl7eDxcX2qUR23-QgD-wMsWNRF6Csqxb-EWgE4UONngDV0N4s6m7TwyzTohWDyEpFf4tF5KJ9gJnXa-7DNbubOXutaCkqr_Tyde8MG_H6WnEmg1mqENqZjZMaJ0L1nY9neG54fHbPwc7TSZUvQ' -d @EPCIS_Observation.xml 'https://fs-connector-integration.mybluemix.net/fs/connector/v1/assets'
+```
+
+**Note: If you want to send to production, or another zone, then update the URL in the CURL command to the desired zone.**
+
+Returns:
+
+```json
+[
+  {"ids":
+      ["urn:ibm:provenance:asset:event:observation:9dd5cfaf-802b-4c70-8ae3-0770232f61a1:default:default:e2952199846fee144b34f06ea5485d2afbb04edc7297c03bf19c03ab8b3060e6"]
+  }
+]
+```
+
