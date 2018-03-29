@@ -52,10 +52,10 @@ For details on uploading data to IFT (integration environment), refer to [submit
 **NOTE**: To submit JSON produced by Excel File Converter to XML Generator, you must set the strict mode header (X-Strict-Mode) to `false`, as described in the [XML Generator Usage](tool-XML-Generator#usage) documentation.
 
 ## Swagger
-The [Excel File Converter API](https://ift-converter-dev.mybluemix.net/swagger-ui.html#!/Convert/convertFileUsingPOST) is available on Swagger.
+The [Excel File Converter API](https://ift-converter.mybluemix.net/swagger-ui.html#!/Convert/convertFileUsingPOST) is available on Swagger.
 
 ### Endpoint Prerequisite
-To submit data to an [Excel File Converter](https://ift-converter-dev.mybluemix.net/swagger-ui.html#!/Convert/convertFileUsingPOST) endpoint, you must include the following Authorization Header:
+To submit data to an [Excel File Converter](https://ift-converter.mybluemix.net/swagger-ui.html#!/Convert/convertFileUsingPOST) endpoint, you must include the following Authorization Header:
 
 | Header | Value |
 | --- | --- |
@@ -94,7 +94,7 @@ One of three responses is typically returned by calling an **Excel File Converte
 
 **400: Bad Data** - Indicates a problem with the submitted data, with a detailed description.
 
-For additional error messages, refer to [IFT Solution Errors](IFT-Solution-Errors).
+For additional error messages, refer to [IFT Solution Errors](api-IFT-Error-Messages).
 
 ***
 

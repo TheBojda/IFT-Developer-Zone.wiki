@@ -14,7 +14,7 @@ Microsoft&reg; Excel files can be submitted to the [Excel File Converter API](to
 **Attention**: To comply with data privacy laws, **NO** data that personally identifies an individual can be submitted to IBM Food Trust.
 
 ## Usage
-To submit JSON to the [**XML Generator API**](https://fs-xml-generator-dev.mybluemix.net/swagger-ui.html), the user must be registered and authenticated to the IBM Food Trust solution. The user must also [obtain a valid IFT Authentication token](how-to-get-auth-token) prior to submitting JSON to the XML Generator API.
+To submit JSON to the [**XML Generator API**](https://fs-xml-generator.mybluemix.net/swagger-ui.html), the user must be registered and authenticated to the IBM Food Trust solution. The user must also [obtain a valid IFT Authentication token](how-to-get-auth-token) prior to submitting JSON to the XML Generator API.
 
 **Authorization Header**
 
@@ -38,7 +38,7 @@ The following header and value are required for Strict Mode:
 
 
 ## Swagger 
-The [IBM Food Trust XML Generator API](https://fs-xml-generator-dev.mybluemix.net/swagger-ui.html) provides the following endpoints for generating XML:
+The [IBM Food Trust XML Generator API](https://fs-xml-generator.mybluemix.net/swagger-ui.html) provides the following endpoints for generating XML:
 
 | HTTP Method| Endpoint | Purpose | Sample |
 | --- | --- | ---| --- |

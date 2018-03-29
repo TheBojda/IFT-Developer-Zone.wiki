@@ -7,7 +7,7 @@ The diagram shown below illustrates the overall flow of an application program t
 
 ![IBM Foot Trust API Overview](images/api-overview.png)
 
-1.  **Before running an application program that uses the IFT API, a system ID must be created.** Your organization administrator can creates a system ID using the [Manage Users Dashboard](https://food-safety-bc-integration.mybluemix.net/manageUsers) and get and obtain a client ID and a secret for the system ID.  These values need to be stored in the form that the application program can consume, for example, a configuration file or environment variables.
+1.  **Before running an application program that uses the IFT API, a system ID must be created.** Your organization administrator can creates a system ID using the [Manage Users Dashboard](https://food-safety-bc.mybluemix.net/manageUsers) and get and obtain a client ID and a secret for the system ID.  These values need to be stored in the form that the application program can consume, for example, a configuration file or environment variables.
 1. Run the application program.  It reads the system ID/client ID/secret and sends them to [Authorization API](#authorization-api) to [get access token](#get-access-token).
 1. Once the access token is obtained, the application program invokes [IFT API](#ift-api) with the access token to [send asset XML files](#post-asset-xml) or/and [send certificate JSON files](#post-certificate-json).
 
@@ -65,7 +65,7 @@ When the endpoint successfully ended, the returned response contains following J
 | success | Response code (`200`) |
 
 ##### Error Responses
- * 401: User Unauthorized.  A user will receive a 401 response if there is a problem with the credentials (username/password/client_id) sent to the endpoint.  Make sure the correct credentials for a System ID created using the [Manage Users Dashboard](https://food-safety-bc-integration.mybluemix.net/manageUsers)
+ * 401: User Unauthorized.  A user will receive a 401 response if there is a problem with the credentials (username/password/client_id) sent to the endpoint.  Make sure the correct credentials for a System ID created using the [Manage Users Dashboard](https://food-safety-bc.mybluemix.net/manageUsers)
 * 400: Bad Data.  A user will receive a 400 response if there is a problem with data they uploaded.  The response will give a detailed message of the problem.
 
 ---

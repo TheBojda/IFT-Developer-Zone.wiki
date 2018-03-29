@@ -1,4 +1,4 @@
-# Submitting a message to the IBM Food Trust&trade; system 
+# Uploading data to IBM Food Trust&trade; 
 
 Contents:
 * [Overview](#overview)
@@ -8,30 +8,30 @@ Contents:
 
 ## Overview
 
-This document describes how to upload test XML to the IFT Integration environment. There are two methods for submitting XML messages: Manually via Swagger or using an automated workflow.
+This document describes how to upload data to IBM Food Trust (IFT). You will choose one of two methods for submitting data, as XML messages, to IFT: 
 
-### System Diagram
-![System Flow](images/System_Flow.png) 
+1. Upload data manually, using the Swagger API, or
+2. Upload data automatically, by defining a workflow.
+
+In either case, the user (human, system or application) uploading the data must be authenticated, as shown in the following IFT flow diagram (Figure 1). The authenticated user then includes their IFT token with each submitted XML message:
+
+    Figure 1. IFT Flow - uploading data
+![IFT Flow](images/System_Flow.png) 
+
 
 ## Prerequisites
-You will need an IBM ID to complete the process; this IBM ID must also be registered with Food Trust by the admin chosen within your organization, using the Manage Users Dashboard, at https://food-safety-bc-integration.mybluemix.net/manageUsers. Attention: To upload XMLs programmatically, you must create System IDs.
+To submit data (XML messages) to IFT, the user (human, system or application) must have a valid [IBMid](https://www.ibm.com/account/us-en/signup/register.html). Each IBMid must also be registered with IBM Food Trust, by the Organization Administrator, at [Manage Users Dashboard](https://food-safety-bc-integration.mybluemix.net/manageUsers). 
 
-1. User registration
+**Attention**: To upload data **automatically** (via a defined workflow), a valid *ServiceId* (system user ID or application ID) is required. 
 
-    **Before you can submit data to the IBM Food Trust&trade; system, you must first have a registered account.**
- 
-    You will need an IBM ID to complete the process; this IBM ID must also be registered with the Food Trust Solution by the admin chosen within your organization, using the [Manage Users Dashboard](https://food-safety-bc-integration.mybluemix.net/manageUsers).
+For any user (human, system or application) to upload data, their IBMid must be registered with IFT by their **Organization Administrator**, as follows:
 
-2. System ID
+1. Register human users: Register the user's IBMid (email address) with IFT, at [Manage Users Dashboard](https://food-safety-bc-integration.mybluemix.net/manageUsers).
 
-    1.	Identity-client.jar [(download link)](https://ibm.box.com/s/w7t219vjnyagynd3g3bukzwn64esbtom) - additional information can be found in the attached README.md file. 
-    2.	A System ID must be registered with the Food Trust Solution on the [user management page](https://food-safety-bc-integration.mybluemix.net/manageUsers). (***Link has FS in it***)
-
-    You must manually record the following:
-
-    - System ID 
-    - Client ID 
-    - Secret. (System IDs are automatically granted data upload access.)
+2. Register system users and applications: Obtain a *ServiceId* for each system user and application, by downloading and running [Identity-client.jar](https://ibm.box.com/s/w7t219vjnyagynd3g3bukzwn64esbtom); see the included README.md file for usage details. Then register each generated *ServiceId* with IFT, at [Manage Users Dashboard](https://food-safety-bc-integration.mybluemix.net/manageUsers). For each *ServiceId*, the following values must be recorded manually for subsequent authentication:
+- Service ID 
+- Client ID 
+- Secret (Service IDs are automatically granted data upload access).
 
 
 ## Manual Submission
