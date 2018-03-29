@@ -5,7 +5,7 @@
 1. [Sample Files](#sample-files)
 1. [Empty Template Files](#empty-template-files)
 1. [Usage](#usage)
-1. [Swagger API](#swagger-api)
+1. [Swagger API](#swagger)
 1. [API Responses](#api-responses)
 1. [Next Steps](#next-steps)
 
@@ -51,7 +51,7 @@ For details on uploading data to IFT (integration environment), refer to [submit
 
 **NOTE**: To submit JSON produced by Excel File Converter to XML Generator, you must set the strict mode header (X-Strict-Mode) to `false`, as described in the [XML Generator Usage](tool-XML-Generator#usage) documentation.
 
-## Swagger API
+## Swagger
 The [Excel File Converter API](https://ift-converter-dev.mybluemix.net/swagger-ui.html#!/Convert/convertFileUsingPOST) is available on Swagger.
 
 ### Endpoint Prerequisite
