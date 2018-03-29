@@ -11,10 +11,19 @@ The Message Validator API can be leveraged to ensure that an IFT Message does no
 
 **File Format Validation**
 
-There Message Validator checks and ensures that URN's are the proper length, contain the proper digits, and checks for the correct check digit on the epc values.  For information on the correct format see [GS1 URN Format](GS1-URN-Syntax)
+There Message Validator checks and ensures that URN's are the proper length, contain the proper digits, and checks for the correct check digit on the epc values.  For information on the correct format see [GS1 URN Format](doc-GS1)
 
 ## Usage
-The Message Validator can be found at `fs-validator-dev.mybluemix.net`
+
+To submit JSON to the Message Validator (https://fs-validator-dev.mybluemix.net), the user  must be registered and authenticated to the IBM Food Trust solution. The user must also [obtain a valid IFT Authentication token](how-to-get-auth-token) prior to submitting JSON to the XML Generator API.
+
+**Authorization Header**
+
+The Authorization Header for any XML Generator API call must contain a valid **Bearer token**:
+
+| Header | Value |
+| --- | --- |
+| Authorization | Bearer &lt;token&gt; |
 
 | HTTP Verb | Endpoint | Purpose |
 | --- | --- | --- |
