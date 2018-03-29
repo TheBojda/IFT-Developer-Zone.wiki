@@ -16,4 +16,4 @@
     
 1. **How-Tos**
     1. [How do I get an authorization token?](how-to-get-auth-token)
-
+    1. [How to submit a message to production with an authorization token](how-to-submit-message-to-IFT)
