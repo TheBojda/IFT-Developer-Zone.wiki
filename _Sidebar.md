@@ -1,5 +1,5 @@
 # Table of Contents
-1. **[Documentation](Documentation)**
+1. **Documentation**
 
     1. [GS1](doc-GS1)
     1. [IFT Components](doc-IFT-components)
