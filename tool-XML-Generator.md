@@ -1,11 +1,13 @@
 # IBM Food Trust&trade; XML Generator
 
 **Contents:**
+1. [Overview](#overview)
 1. [Usage](#usage)
 1. [Swagger API](#xml-generator-api-swagger)
 1. [API Responses](#api-responses)
 
-The IBM Food Trust (IFT) [**XML Generator API**](https://fs-xml-generator-dev.mybluemix.net/swagger-ui.html) converts JSON objects into valid XML files for uploading to IFT object storage. XML Generator can create single event XML files, and XML scenarios, which are groups of messages that represent logical supply chain processes. 
+## Overview
+IBM Food Trust (IFT) [**XML Generator**](https://fs-xml-generator-dev.mybluemix.net/swagger-ui.html) converts JSON objects into valid XML files for uploading to IFT object storage. XML Generator can create single event XML files, and XML scenarios, which are groups of messages that represent logical supply chain processes. 
 
 Microsoft&reg; Excel files can be submitted to the [Excel File Converter API](tool-excel-converter), which returns them as  JSON Objects for conversion to XML. For details on uploading data to IFT (integration environment), refer to [submitting a message to IFT](how-to-submit-message-to-IFT).
 

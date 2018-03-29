@@ -11,8 +11,8 @@
     
 1. **Tools**
     1. [XML Generation](tool-XML-Generator)
-    1. [Verification](tool-verification)
-    1. [Excel File Converter -- Single message](tool-excel-converter)
+    1. [Verification](tool-Validator)
+    1. [Excel File Converter -- Single message](tool-Excel-Converter)
     
 1. **How-Tos**
     1. [How do I get an authorization token?](how-to-get-auth-token)
