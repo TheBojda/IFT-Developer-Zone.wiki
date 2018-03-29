@@ -10,13 +10,10 @@
     1. [IFT Error Messages](api-IFT-Error-Messages)
     
 1. **Tools**
-    1. [XML Generation](tool-XML-Generator) **(API only for Q1)**
-    1. [Verification](tool-verification) **(API only for Q1)**
-    1. [Excel File Converter -- Single message](tool-excel-converter) **(Single message API only for Q1)**
+    1. [XML Generation](tool-XML-Generator)
+    1. [Verification](tool-verification)
+    1. [Excel File Converter -- Single message](tool-excel-converter)
     
-1. **3rd Party Connections**
-    1. SAP Connector **(Post Q1)**
-
 1. **How-Tos**
     1. [How do I get an authorization token?](how-to-get-auth-token)
-    1. [How to submit a message to production with an authorization token](how-to-submit-message-to-IFT)
+
