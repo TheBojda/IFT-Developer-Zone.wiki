@@ -11,7 +11,7 @@
     
 1. **Tools**
     1. [XML Generation](tool-XML-Generator)
-    1. [Verification](tool-Validator)
+    1. [Validation](tool-Validator)
     1. [Excel File Converter -- Single message](tool-Excel-Converter)
     
 1. **How-Tos**
