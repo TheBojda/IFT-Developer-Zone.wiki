@@ -58,7 +58,7 @@ The [IBM Food Trust XML Generator API](https://fs-xml-generator-dev.mybluemix.ne
 
 
 ## API Responses
-One of three responses is typically returned by calling an **XML Generator API** endpoint:
+One of three responses is typically returned by calling an **[XML Generator API](#swagger)** endpoint:
 
 | Response | Meaning |
 | --- | ---|
