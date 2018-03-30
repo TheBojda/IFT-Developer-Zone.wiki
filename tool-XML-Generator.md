@@ -54,7 +54,7 @@ The [IBM Food Trust XML Generator API](https://fs-xml-generator.mybluemix.net/sw
 | POST | /do/xml-gen/v1/xml/purchaseOrder | Create Purchase Order XML | [here](files/xml_generator/defaults/PurchaseOrder.json) |
 | POST | /do/xml-gen/v1/xml/receivingAdvice | Create Receiving Advice XML | [here](files/xml_generator/defaults/ReceivingAdvice.json) |
 | POST | /do/xml-gen/v1/xml/transformation | Create Transformation XML| [here](files/xml_generator/defaults/Transformation.json) |
-| POST | /do/xml-gen/v1/xml/scenario | Create a group of XML messages for a scenario | [here](json_scenario) |
+| POST | /do/xml-gen/v1/xml/scenario | Create a group of XML messages for a scenario | [here](files/xml_generator/scenario.json) |
 
 
 ## API Responses
