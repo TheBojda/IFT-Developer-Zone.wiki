@@ -10,9 +10,9 @@
     1. [IFT Error Messages](api-IFT-Error-Messages)
     
 1. **Tools**
-    1. [XML Generator](tool-XML-Generator)
-    1. [Validator](tool-Validator)
     1. [Excel File Converter](tool-Excel-Converter)
+    1. [Validator](tool-Validator)
+    1. [XML Generator](tool-XML-Generator)
     
 1. **How-Tos**
     1. [How do I get an authorization token?](how-to-get-auth-token)
