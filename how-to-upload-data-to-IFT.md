@@ -8,9 +8,9 @@ Contents:
 
 ## Overview
 
-This document describes how to upload data to IBM Food Trust (IFT). Data is uploaded to IFT by an authenticated and registered user submitting an XML message. If this POST operation is successful, a new asset that defines the data is created on the network. 
+This document describes how to upload data to IBM Food Trust (IFT). Data is encoded in an XML message, and uploaded to IFT by an authenticated and registered user. If the POST upload operation is successful, a new asset is created on the network. 
 
-IFT users will execute one of two methods to submit data: 
+IFT users will execute one of two methods to upload data: 
 
 1. Upload data manually, using the Swagger API (human users)
 2. Upload data automatically, using a defined workflow (system users and applications).

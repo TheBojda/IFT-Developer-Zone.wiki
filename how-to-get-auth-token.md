@@ -1,4 +1,4 @@
-# How do I obtain an authorization token?
+# How do I obtain and use an authorization token?
 
 Contents:
 * [Prerequisites](#prerequisites)
@@ -7,22 +7,11 @@ Contents:
 
 ## Prerequisites
 
-1. User registration
+To upload data (XML messages) to the IBM Food Trust&trade; (IFT) solution, an authenticated user must have a registered User ID (human users) or Service ID (system users and applications). Each user must first obtain an [IBMid](https://www.ibm.com/account/us-en/signup/register.html), which their Organization Administrator then registers with the IFT solution at [Manage Users Dashboard](https://food-safety-bc-integration.mybluemix.net/manageUsers), as follows:
 
-    **Before you can submit data to the IBM Food Trust&trade; system, you must first have a registered account.**
- 
-    You will need an IBM ID to complete the process; this IBM ID must also be registered with the Food Trust Solution by the admin chosen within your organization, using the [Manage Users Dashboard](https://food-safety-bc-integration.mybluemix.net/manageUsers).
+1. **Register human users**: Register the user's IBMid (email address) with IFT, at [Manage Users Dashboard](https://food-safety-bc-integration.mybluemix.net/manageUsers).
 
-2. System ID
-
-    1.	Identity-client.jar [(download link)](https://ibm.box.com/s/w7t219vjnyagynd3g3bukzwn64esbtom) - additional information can be found in the attached README.md file. 
-    2.	A System ID must be registered with the Food Trust Solution on the [user management page](https://food-safety-bc-integration.mybluemix.net/manageUsers). (***Link has FS in it***)
-
-    You must manually record the following:
-
-    - System ID 
-    - Client ID 
-    - Secret. (System IDs are automatically granted data upload access.)
+2. **Register system users and applications**: Obtain a ServiceId for each system user and application by downloading [Identity-client.jar](https://ibm.box.com/s/w7t219vjnyagynd3g3bukzwn64esbtom) and obtaining a token; see the included README.md file for usage details. Then register each generated ServiceId with IFT, at [Manage Users Dashboard](https://food-safety-bc-integration.mybluemix.net/manageUsers). For each ServiceId, the following values **must be recorded manually** for subsequent authentication: `Service ID`, `Client ID` and `Secret` (token). (Service IDs are automatically granted data upload access.)
 
 ## Overview
 
