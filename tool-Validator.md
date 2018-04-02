@@ -14,7 +14,7 @@ Message Validator ensures that URNs are the proper length and contain the proper
 
 ## Usage
 
-To submit JSON to Message Validator (https://fs-validator-dev.mybluemix.net), the user must be registered and authenticated to the IBM Food Trust solution. The user must also [obtain a valid authentication token](how-to-get-auth-token) prior to submitting JSON to the XML Generator API.
+To submit JSON to Message Validator (https://fs-validator.mybluemix.net), the user must be registered and authenticated to the IBM Food Trust solution. The user must also [obtain a valid authentication token](how-to-get-auth-token) prior to submitting JSON to the XML Generator API.
 
 **Authorization Header**
 
