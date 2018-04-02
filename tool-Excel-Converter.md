@@ -45,7 +45,7 @@ To use the templates simply double-click to open the file and select `File -> Sa
 
 Once you become comfortable with the input file format, you can either modify your downloaded sample (or create it programmatically) and submit it to Excel File Converter. If you have multiple single events to convert to JSON, simply enter the additional events on their corresponding worksheets and submit them to the tool:
 
-For details on uploading data to IFT (integration environment), refer to [submitting a message to IFT](how-to-submit-message-to-IFT).
+For details on uploading data to IFT (integration environment), refer to [submitting a message to IFT](how-to-upload-data-to-IFT).
 
 **Attention**: To comply with data privacy laws, **NO** data that personally identifies an individual can be submitted to IBM Food Trust.
 

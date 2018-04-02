@@ -10,10 +10,24 @@
     1. [IFT Error Messages](api-IFT-Error-Messages)
     
 1. **Tools**
-    1. [Excel File Converter](tool-Excel-Converter)
-    1. [Validator](tool-Validator)
-    1. [XML Generator](tool-XML-Generator)
+    1. [Excel File Converter](tool-Excel-Converter) **(Single message API only for Q1)**
+    1. [Validator](tool-Validator) **(API only for Q1)**
+    1. [XML Generator](tool-XML-Generator) **(API only for Q1)**
     
+1. **3rd Party Connections**
+    1. SAP Connector **(Post Q1)**
+
 1. **How-Tos**
     1. [How do I get an authorization token?](how-to-get-auth-token)
-    1. [How to submit a message to production with an authorization token](how-to-submit-message-to-IFT)
+    1. [How to submit a message to production with an authorization token](how-to-upload-data-to-IFT)
+
+
+## **INTERNAL USE (IBM CONFIDENTIAL)**
+
+1. **Tools (IBM only)**
+    1. [Validation/Visualization](tool-ValidationVisualizer) **(POST Q1 CONTENT)**
+1. **How-Tos (IBM only)**
+    1. [Visualize IBM Food Trust&trade; Messages using Linkage Tool](Linkage-Tool)   **(Post Q1)** 
+    1. Validating/Verifying your (+ partner) **(Post Q1)**
+          
+    
