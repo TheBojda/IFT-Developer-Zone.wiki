@@ -7,14 +7,12 @@
 
 ## Overview
 
-IBM Food Trust (IFT) Message Validator ensures that XML messages submitted to IFT do not contain any formatting errors. The tool is implemented via [Postman](https://www.getpostman.com/) or CURL command. The Message Validator API accepts multiple files and performs some lightweight logical validation across different message types.
-
-### File Format Validation
-Message Validator ensures that URNs are the proper length and contain the proper digits, and checks for the correct check digit on the epc values. For format details, see [GS1 URNs](doc-GS1).
+IBM Food Trust (IFT) Message Validator checks for errors in the logical data structure of XML messages. Use the tool to validate XML, via either [Postman](https://www.getpostman.com/) or the CURL command, before submitting messages to IFT. 
+Message Validator checks URNs for the correct length and digits, and for the correct check digit on the epc values. For format details, see [GS1 URNs](doc-GS1).
 
 ## Usage
 
-To submit JSON to Message Validator (https://fs-validator.mybluemix.net), the user must be registered and authenticated to the IBM Food Trust solution. The user must also [obtain a valid authentication token](how-to-get-auth-token) prior to submitting JSON to the XML Generator API.
+To submit XML to the Message Validator (https://fs-validator.mybluemix.net), the user must be registered and authenticated to the IBM Food Trust solution. The user must also [obtain a valid authentication token](how-to-get-auth-token) prior to submission.
 
 **Authorization Header**
 
