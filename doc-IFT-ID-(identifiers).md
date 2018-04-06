@@ -36,7 +36,10 @@ Table 1 displays the IFT identifier types and URN formats:
 | Location | urn:ibm:ift:location:loc:1234567890123.store-123 <br> urn:ibm:ift:location:loc:`<Company Prefix>.<Location Reference>` |
 | Location with Extension | urn:ibm:ift:location:extension:loc:1234567890123.store-123.toy-department <br> urn:ibm:ift:location:extension:loc:`<Company Prefix>.<Location Reference>.<Extension>` |
 | Logistic Unit | urn:ibm:ift:lpn:obj:1234567890123.pallet-12345678 <br> urn:ibm:ift:lpn:obj:`<Company Prefix>.<Serial Reference>` |
+<<<<<<< HEAD
 | Business Transaction Identifier | urn:ibm:ift:bt:1234567890123.store-123.1234 <br> urn:ibm:ift:bt:`<Company Prefix>.<Location Reference>.<Transaction Id>` |
+=======
+>>>>>>> 3352cf1e849c9a164bb43bab8edd4803b3b0d237
 
 ## APIs for Generating IFT Identifiers
 IFT provides the following APIs for generating fully-qualified IFT identifier URNs:
