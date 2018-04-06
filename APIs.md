@@ -1,33 +1,37 @@
-# The IBM Food Trust&trade; APIs
+# IBM Food Trust&trade; APIs - uploading data
+This document describes how to register an application as an IBM Food Trust (IFT) System User, and configure the application program to submit credentials and upload data (assets and certificates) to the IFT solution. 
 
 ## Summary
-The IBM Food Trust (IFT) Solution is the first step of the system.  By submitting either GS1 asset xml, or certificate JSON information to the solution, it will then be validated and transformed into a format that will then be used to build relationships between assets.
+The IBM Food Trust (IFT) APIs enable authenticated (and authorized) end users, including system users and applications, to upload data to the IFT solution network. To successfully upload GS1 Asset XML and Certificate JSON to the IFT solution, authenticated users must submit their credentials with each API call. Once the submitted data is validated and transformed by the solution, the assets and certificates are created on the network and available for transactions with other authorized users.
 
-The diagram shown below illustrates the overall flow of an application program that utilizes the IFT API.
+The diagram shown below (Figure 1.) illustrates the overall flow of creating an application System ID and submitting data to IFT through API calls:
 
+    Figure 1. IFT system user authentication and API calls
 ![IBM Foot Trust API Overview](images/api-overview.png)
 
-1.  **Before running an application program that uses the IFT API, a system ID must be created.** Your organization administrator can creates a system ID using the [Manage Users Dashboard](https://food-safety-bc.mybluemix.net/manageUsers) and get and obtain a client ID and a secret for the system ID.  These values need to be stored in the form that the application program can consume, for example, a configuration file or environment variables.
-1. Run the application program.  It reads the system ID/client ID/secret and sends them to [Authorization API](#authorization-api) to [get access token](#get-access-token).
-1. Once the access token is obtained, the application program invokes [IFT API](#ift-api) with the access token to [send asset XML files](#post-asset-xml) or/and [send certificate JSON files](#post-certificate-json).
+The three steps shown above in Figure 1. are described in detail below:
+
+1.  To call an IFT API, the application (system user) must have a registered System ID. An Organization Administrator must create the System ID using the [Manage Users Dashboard](https://food-safety-bc.mybluemix.net/manageUsers), and manually record the generated System ID, Client ID, and secret (password) for the application. These credentials must then be stored in a form that is consumable by the application&mdash;as a configuration file or environment variables, for example.
+1. The application submits its System ID, Client ID and Secret in a call to the [Authorization API](#authorization-api) Access Token endpoint. If successful, the API returns an access token (JSON Web Token/JWT) to the application.
+1. The application submits its received access token (JWT) in a call to the [IFT API](#ift-api) Post Asset or Post Certificate endpoint, to upload assets or certificates to IFT.
 
 ---
 
 ## Authorization API
+The Authorization API returns an access token (JWT) to a registered and authenticated user, which must be specified when uploading data (assets and certificates) to the IBM Food Trust (IFT) solution.
 
 ### Get Access Token
-The Access Token endpoint is used to obtain an access token, which is a JSON Web Token (JWT) defined in [RFC 7519](https://tools.ietf.org/html/rfc7519).
-The obtained token is used for sending to other IFT API endpoints with the `Authorization` header parameter for endpoint authentication.
+A GET call to the Access Token endpoint returns a JSON Web Token (JWT), as defined in [RFC 7519](https://tools.ietf.org/html/rfc7519), to an authenticated caller. The authenticated user or application then specifies the access token, in the `Authorization` header of an API request, to submit data to the IFT solution.
 
 Notes:
-  1. The access token expires in three hours.  If it is expired, IFT API returns 401 (User Unauthorized).
-  1. A Java library is provided to get an access token without calling the endpoint diretly. See [How do I obtain an authorization token?](how-to-get-auth-token) for more information.
+  1. JWT access tokens expire after three hours, but can be renewed prior to expiration. If expired, the IFT API returns a 401 message (User Unauthorized).
+  1. A Java library is provided to obtain an access token without calling the GET Access Token endpoint directly. See [How do I obtain an authorization token?](how-to-get-auth-token) for more information.
 
 | Host name |
 | -- |
 | <https://fs-identity-dev.mybluemix.net/> |
 
-| HTTP Verb | Endpoint | Purpose |
+| HTTP Method | Endpoint | Purpose |
 | --- | --- | --- |
 | POST | `/identity/v0/token` | Obtain an access token (JWT) |
 
@@ -37,18 +41,18 @@ Notes:
 | Accept | application/json
 
 #### Parameters
-Four parameters are sent to the endpoint as a JSON data in the payload. 
-Three parameters out of four are created on the IFT Manage Users Dashboard.
+The parameters shown below are specified in a call to the Access Token endpoint, as JSON data in the payload. 
+The values are then defined and displayed in the organization's IFT Manage Users Dashboard, as follows:
 
 | Property Name | Type | Description |
 | -- | -- | -- |
-| username | string | System ID defined on the user management page. |
-| password | string | Secret defined on the user management page. |
-| grant_type | string | Grant type (`password` is the only value supported) |
-| client_id | string | Client ID defined on the user management page.|
+| username | string | System ID is displayed in Manage Users Dashboard. |
+| password | string | Secret is displayed in Manage Users Dashboard. |
+| grant_type | string | Grant type (only `password` is supported) |
+| client_id | string | Client ID is displayed in Manage Users Dashboard.|
 
 #### Responses
-There are 3 main responses you will receive from this endpoint 
+One of three responses is typically returned by the Access Token endpoint:
 
 | Response | Meaning |
 | --- | ---|
@@ -57,7 +61,7 @@ There are 3 main responses you will receive from this endpoint
 | 401 | User Unauthorized |
 
 ##### Successful Response
-When the endpoint successfully ended, the returned response contains following JSON data.
+A successful call to the Access Token endpoint returns the following JSON data:
 
 | Property Name | Description |
 | -- | -- |
@@ -65,68 +69,64 @@ When the endpoint successfully ended, the returned response contains following J
 | success | Response code (`200`) |
 
 ##### Error Responses
- * 401: User Unauthorized.  A user will receive a 401 response if there is a problem with the credentials (username/password/client_id) sent to the endpoint.  Make sure the correct credentials for a System ID created using the [Manage Users Dashboard](https://food-safety-bc.mybluemix.net/manageUsers)
-* 400: Bad Data.  A user will receive a 400 response if there is a problem with data they uploaded.  The response will give a detailed message of the problem.
+ * 401: User Unauthorized.  A 401 response indicates a problem with the credentials (username/password/client_id) submitted to the endpoint. Ensure that the correct credentials for the System ID, created using the [Manage Users Dashboard](https://food-safety-bc.mybluemix.net/manageUsers), were submitted.
+* 400: Bad Data.  A  400 response indicates a problem with the uploaded data. The response includes a detailed description of the problem.
+
+For additional error messages, refer to [IFT Solution Errors](api-IFT-Error-Messages).
 
 ---
 
 ## IFT API
 
-
->NOTE: For compliance with data privacy laws, no data that personally identifies an individual, should be submitted to IFT system.
+>**Attention: For compliance with data privacy laws, no data that personally identifies an individual should be submitted to the IBM Food Trust solution.**
 
 
 ### Post Asset XML
-The Asset endpoint is used to send an IFT Message to the solution. The format for these message types can be found [here](doc-IFT-Message-Types). If you are new to the solution, we have a couple of helper tools that you can leverage to create the XML messages -- they are the [XML Generator](tool-XML-Generator) and the [Excel Converter](tool-excel-converter).
+Call the Asset endpoint to submit an XML message to the IFT solution in the [required message format](doc-IFT-Message-Types). For help generating XML messages in the correct format, the [XML Generator](tool-XML-Generator) and [Excel Converter](tool-excel-converter) tools are available.
 
 #### Swagger
-For more detailed information, as well as example files look at the swagger, which can be found at:
+The IFT API endpoints are documented in [Swagger](https://fs-connector.mybluemix.net/swagger-ui.html):
 
-<https://fs-connector.mybluemix.net/swagger-ui.html>
-
-| HTTP Verb | Endpoint | Purpose |
+| HTTP Method| Endpoint | Purpose |
 | --- | --- | --- |
-| POST | `/fs/connector/v1/assets` | Send xml to the Food Trust System. |
+| POST | `/fs/connector/v1/assets` | Submits XML to Food Trust solution. |
 
-[An access token (JWT)](#get-access-token) has to be sent with the `Authorization` header parameter for authentication.
+For authentication, the caller's access token [JWT](#get-access-token) must be submitted in the `Authorization` header of the POST request:
+
 | Header Parameter | Value | 
 | --- | --- | 
 | Authorization | `Bearer` + `' '` (a space character) +  [Access Token (JWT)](#get-access-token) |
 
 #### Responses
-There are 3 main responses you will receive from this endpoint 
+One of three responses is typically returned by this endpoint: 
 
 | Response | Meaning |
 | --- | ---|
 | 201 | Asset Created|
-| 400 | Error in xml |
+| 400 | Error in XML|
 | 401 | User Unauthorized |
 
 ##### Error Responses
- * 401: User Unauthorized.  A user will receive a 401 response if there is a problem with their authorization token. Typical cases are:
-     * missing Authorization header 
-     * authorization token has expired (it has been more than three (3) hours since the authorization token was issued)
-     * the user sent the incorrect token for the zone they're working in (integration/production)
-* 400: Bad Data.  A user will receive a 400 response if there is a problem with data they uploaded.  The response will give a detailed message of the problem.
+ * 401: User Unauthorized.  A 401 response indicates a problem with the credentials (username/password/client_id) submitted to the endpoint. Ensure that the correct credentials for a System ID, created using the [Manage Users Dashboard](https://food-safety-bc.mybluemix.net/manageUsers), are submitted.
+* 400: Bad Data.  A  400 response indicates a problem with the uploaded data. The response includes a detailed description of the problem.
 
-A list of common errors can be found [here](api-IFT-Error-Messages)
+For additional error messages, refer to [IFT Solution Errors](api-IFT-Error-Messages).
 
 ***
 
 ### Post Certificate JSON
-The certificate endpoint is used to send an IFT Certificate Message to the solution. The format for this message type can be found [here](doc-IFT-Message-Types#certificate-data)
+Call the Certificate endpoint to send certificate JSON to the IFT solution in the [required message format](doc-IFT-Message-Types#certificate-data)
 
 | HTTP Verb | Endpoint | Purpose |
 | --- | --- | --- |
-| POST | `/fs/connector/v1/assets/certificates` | Send a certificate JSON to the IBM Food Trust system |
+| POST | `/fs/connector/v1/assets/certificates` | Sends certificate JSON to IFT |
 
 | Header Parameter | Value | 
 | --- | --- | 
 | Authorization | Bearer (token) |
 
 #### Responses
-
-There are 3 main responses you will receive from this endpoint 
+One of three responses is typically returned by the Certificate endpoint:
 
 | Response | Meaning |
 | --- | ---|
@@ -135,10 +135,7 @@ There are 3 main responses you will receive from this endpoint
 | 401 | User Unauthorized |
 
 ##### Error Responses
- * 401: User Unauthorized.  A user will receive a 401 response if there is a problem with their authorization token. Typical cases are:
-     * missing Authorization header 
-     * authorization token has expired (it has been more than three (3) hours since the authorization token was issued)
-     * the user sent the incorrect token for the zone they're working in (integration/production)
-* 400: Bad Data.  A user will receive a 400 response if there is a problem with data they uploaded.  The response will give a detailed message of the problem.
+ * 401: User Unauthorized.  A 401 response indicates a problem with the credentials (username/password/client_id) submitted to the endpoint. Ensure that the correct credentials for a System ID, created using the [Manage Users Dashboard](https://food-safety-bc.mybluemix.net/manageUsers), were submitted.
+* 400: Bad Data.  A  400 response indicates a problem with the uploaded data. The response includes a detailed description of the problem.
 
-A list of common errors can be found [here](api-IFT-Error-Messages)
+For additional error messages, refer to [IFT Solution Errors](api-IFT-Error-Messages).
