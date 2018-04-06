@@ -15,7 +15,7 @@ To upload data (XML messages) to the IBM Food Trust&trade; (IFT) solution, an au
 
 ## Overview
 
-Complete the following steps to set up Automated Workflow for creating Food Trust Solution assets: 
+Complete the following steps to programmatically connect to IFT and create Food Trust Solution assets: 
 1.	Download and unzip the attached Identity client file (identity-client.jar).
 2.	Open the resources/config.json file and update the username text with the SystemId, client_id, and secret.
 3.	Run the following java command for the identity-client.jar file:
