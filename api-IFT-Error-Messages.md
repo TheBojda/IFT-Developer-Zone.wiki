@@ -27,5 +27,6 @@ You can use the following table to reference the accepted pattern codes specifie
 | SFTLI | urn:ibm:ift:location:extension:loc:1234567890123.store-123.toy-department <br> urn:ibm:ift:location:extension:loc:`<Company Prefix>.<Location Reference>.<Extension>` |
 | FTLPN | urn:ibm:ift:lpn:obj:1234567890123.pallet-12345678 <br> urn:ibm:ift:lpn:obj:`<Company Prefix>.<Serial Reference>` |
 | SSCC_LA | urn:ibm:provenance:ids:supplychain:aggregation:lpn:5012345.xyz123 <br> urn:ibm:provenance:ids:supplychain:`<Document Type>`:lpn:`<Company Prefix>`.* |
+| IFT_ENTITY | urn:ibm:ift:bt:1234567890123.store-123.1234 <br> urn:ibm:ift:bt:`<Company Prefix>.<Location Reference>.<Transaction Id>` |
 | NUM13 | 13 diget number |
 | NUM14 | 14 diget number |

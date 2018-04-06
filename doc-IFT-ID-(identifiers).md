@@ -26,7 +26,7 @@ The following IFT identifier fields must conform to the IFT identifier field for
 
 ## IFT Identifiers - Types and Formats
 Table 1 displays the IFT identifier types and URN formats:  
- 
+
     Table 1. IFT Identifiers Summary Table
 |  Element  | Example and Syntax |
 | --- | --- |
@@ -36,10 +36,7 @@ Table 1 displays the IFT identifier types and URN formats:
 | Location | urn:ibm:ift:location:loc:1234567890123.store-123 <br> urn:ibm:ift:location:loc:`<Company Prefix>.<Location Reference>` |
 | Location with Extension | urn:ibm:ift:location:extension:loc:1234567890123.store-123.toy-department <br> urn:ibm:ift:location:extension:loc:`<Company Prefix>.<Location Reference>.<Extension>` |
 | Logistic Unit | urn:ibm:ift:lpn:obj:1234567890123.pallet-12345678 <br> urn:ibm:ift:lpn:obj:`<Company Prefix>.<Serial Reference>` |
-
-## IFT Location Identifiers in GLN-based Business Transaction Identifiers
-GLN-based business transaction identifiers have the format `urn:epcglobal:cbv:bt:<GLN>:<Transaction ID>`
-When using IFT Location IDs, the `<Company Prefix>.<Location Reference>` portion of the IFT Location ID can be used in place of `<GLN>` in a GLN-based business transaction identifier.
+| Business Transaction Identifier | urn:ibm:ift:bt:1234567890123.store-123.1234 <br> urn:ibm:ift:bt:`<Company Prefix>.<Location Reference>.<Transaction Id>` |
 
 ## APIs for Generating IFT Identifiers
 IFT provides the following APIs for generating fully-qualified IFT identifier URNs:

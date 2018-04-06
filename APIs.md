@@ -13,7 +13,7 @@ The three steps shown above in Figure 1. are described in detail below:
 
 1.  To call an IFT API, the application (system user) must have a registered System ID. An Organization Administrator must create the System ID using the [Manage Users Dashboard](https://food-safety-bc.mybluemix.net/manageUsers), and manually record the generated System ID, Client ID, and secret (password) for the application. These credentials must then be stored in a form that is consumable by the application&mdash;as a configuration file or environment variables, for example.
 1. The application submits its System ID, Client ID and Secret in a call to the [Authorization API](#authorization-api) Access Token endpoint. If successful, the API returns an access token (JSON Web Token/JWT) to the application.
-1. The application submits its received access token (JWT) in a call to the [IFT API](#ift-api) Post Asset or Post Certificate endpoint, to upload assets or certificates to IFT.
+1. The application submits its received access token (JWT) in a call to the [IFT API](#ift-api) Post Asset or Post Certificate endpoint, to upload assets or certificates to IFT. Information about the created asset or certificate is returned to the application. 
 
 ---
 
