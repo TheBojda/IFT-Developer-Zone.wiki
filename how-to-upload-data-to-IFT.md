@@ -24,9 +24,9 @@ In either case, the user (human, system or application) uploading the data must 
 ## Prerequisites
 To upload data (XML messages) to IFT, the user (human, system or application) must have a valid [IBMid](https://www.ibm.com/account/us-en/signup/register.html). Each IBMid must also be registered with IBM Food Trust, by the Organization Administrator: 
 
-1. **Register human users**: Register the user's IBMid (email address) with IFT, at [Manage Users Dashboard](https://food-safety-bc-integration.mybluemix.net/manageUsers).
+1. **Register human users**: Register the user's IBMid (email address) with IFT, at [Manage Users Dashboard](https://food-safety-bc.mybluemix.net/manageUsers).
 
-2. **Register system users and applications**: Obtain a ServiceId for each system user and application by downloading and running [Identity-client.jar](https://ibm.box.com/s/w7t219vjnyagynd3g3bukzwn64esbtom); see the included README.md file for usage details. Then register each generated ServiceId with IFT, at [Manage Users Dashboard](https://food-safety-bc-integration.mybluemix.net/manageUsers). For each ServiceId, the following values must be recorded manually for subsequent authentication: `Service ID`, `Client ID` and `Secret` (token). (Service IDs are automatically granted data upload access.)
+2. **Register system users and applications**: Obtain a ServiceId for each system user and application by downloading and running [Identity-client.jar](https://ibm.box.com/s/w7t219vjnyagynd3g3bukzwn64esbtom); see the included README.md file for usage details. Then register each generated ServiceId with IFT, at [Manage Users Dashboard](https://food-safety-bc.mybluemix.net/manageUsers). For each ServiceId, the following values must be recorded manually for subsequent authentication: `Service ID`, `Client ID` and `Secret` (token). (Service IDs are automatically granted data upload access.)
 
 
 ## Manual Submission
@@ -59,7 +59,7 @@ As shown in the following example, the curl command passes the token and an XML 
 $ curl -X POST --header 'Content-Type: application/xml' --header 'Accept: application/json' --header 'Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJvaWQiOiI5ZGQ1Y2ZhZi04MDJiLTRjNzAtOGFlMy0wNzcwMjMyZjYxYTEiLCJ1aWQiOiIzZWUxMzU0YS03ZWRiLTQwNjQtOGMxNC0yODFhNzZkZTE1NGYiLCJyaWQiOlsiZDJlZDU4ZmMtYmRiMi00NjI1LWJlMjctZDBlZWNkMmVmZTU5Il0sImlhdCI6MTUwNjAxODI3My4yNzUsImV4cCI6MTUwNjAyOTA3MywiaXNzIjoiSUJNLUdURCJ9.HCCz1XM4PNDl9f1aLDe4g1gus-mb1KuxrGCALxKXlmel3tz1YQzH03QPRidkas3AT00IE9HgKZGQ-N7V5VLxpstGr1sG8qngG2DifEWE91YvypuHR6e4S-w7h4CgEQQ629zWoKDjYPX_29ocW9unrZZ_eFfcdiul73bWDThLXuX6gywiecyx5PT7wXywUFvRkyUEUl7eDxcX2qUR23-QgD-wMsWNRF6Csqxb-EWgE4UONngDV0N4s6m7TwyzTohWDyEpFf4tF5KJ9gJnXa-7DNbubOXutaCkqr_Tyde8MG_H6WnEmg1mqENqZjZMaJ0L1nY9neG54fHbPwc7TSZUvQ' -d @EPCIS_Observation.xml 'https://fs-connector.mybluemix.net/fs/connector/v1/assets'
 ```
 
-If necessary, review the [CURL error responses and solutions](IFT-Error-Messages).
+If necessary, review the [CURL error responses and solutions](api-IFT-Error-Messages).
 
 ### Bash
 A [sample Bash script](files/scripts/POST_IFT.sh) is available to configure an automated data submission workflow for system users and applications. The code snippet is shown below; the ServiceId authentication *token*, and the XML *File* to upload must be specified:
@@ -68,4 +68,4 @@ A [sample Bash script](files/scripts/POST_IFT.sh) is available to configure an a
 $ POST_IFT.sh -t <token> -f <File>
 ```
 
-IFT will return a new Asset ID for the uploaded data, or an [error message](IFT-Error-Messages).
+IFT will return a new Asset ID for the uploaded data, or an [error message](api-IFT-Error-Messages).
