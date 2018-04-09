@@ -7,7 +7,7 @@ The IBM Food Trust (IFT) APIs enable authenticated (and authorized) end users, i
 The diagram shown below (Figure 1.) illustrates the overall flow of creating an application System ID and submitting data to IFT through API calls:
 
     Figure 1. IFT system user authentication and API calls
-![IBM Foot Trust API Overview](images/api-overview.png)
+![IBM Food Trust API Overview](images/api-overview.png)
 
 The three steps shown above in Figure 1. are described in detail below:
 

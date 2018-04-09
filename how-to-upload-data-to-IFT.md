@@ -4,7 +4,7 @@ Contents:
 * [Overview](#overview)
 * [Prerequisuites](#prerequisites)
 * [Manual Submission](#manual-submission)
-* [Automatic Submission](#automatic-submission)
+* [Automated Submission](#automated-submission)
 
 ## Overview
 
