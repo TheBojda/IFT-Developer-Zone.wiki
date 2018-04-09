@@ -16,11 +16,11 @@ There are two types of users in the IFT solution:
 
 Each user type is authenticated by a separate mechanism: 
 
-    Figure 1. **Human User Authentication Flow**
+    Figure 1. Human User Authentication Flow
 
 ![HumanUserAuthFlow.png](images/HumanUserAuthFlow.png) 
 
-    Figure 2. **System User Authentication Flow**
+    Figure 2. System User Authentication Flow
 
 ![SOEUserAuthFlow.png](images/SOEUserAuthFlow.png) 
 
