@@ -2,7 +2,7 @@
 
 [Global Standards One (GS1)](https://www.gs1.org) is a not-for-profit global business organization that develops and maintains standards and services for supply chain participants. GS1 standards enable businesses that use divergent processes and procedures to interact and transact with clarity and efficiency. 
 
-GS1 provides a method for registering identifiers for company prefixes, locations, and products. Each registered identifier is a unique ID (UUID) that can be used on any supply chain, worldwide. The following list of [IFT GS1 Identifier Types](#ift-gs1-id-types) are commonly used in IBM Food Trust&trade; (IFT); a [complete list of GS1 ID types](https://www.gs1.org/id-keys) is available on the GS1 site.
+GS1 provides a method for registering identifiers for company prefixes, locations, and products. Each registered identifier is a unique ID (UUID) that can be used on any supply chain, worldwide. The following list of [IFT GS1 Identifier Types](#ift-gs1-identifier-types) are commonly used in IBM Food Trust&trade; (IFT); a [complete list of GS1 ID types](https://www.gs1.org/id-keys) is available on the GS1 site.
 
 ## IFT GS1 Identifier Types
 

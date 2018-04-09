@@ -29,7 +29,7 @@ Notes:
 
 | Host name |
 | -- |
-| <https://fs-identity-dev.mybluemix.net/> |
+| <https://fs-identity.mybluemix.net/> |
 
 | HTTP Method | Endpoint | Purpose |
 | --- | --- | --- |

@@ -35,11 +35,12 @@ Table 1 displays the IFT identifier types and URN formats:
 | Product with Serial # | urn:ibm:ift:product:serial:obj:1234567890123.product-123.serial-number-4567 <br> urn:ibm:ift:product:serial:obj:`<Company Prefix>.<Item Reference>.<Serial Number>` |
 | Location | urn:ibm:ift:location:loc:1234567890123.store-123 <br> urn:ibm:ift:location:loc:`<Company Prefix>.<Location Reference>` |
 | Location with Extension | urn:ibm:ift:location:extension:loc:1234567890123.store-123.toy-department <br> urn:ibm:ift:location:extension:loc:`<Company Prefix>.<Location Reference>.<Extension>` |
-| Logistic Unit | urn:ibm:ift:lpn:obj:1234567890123.pallet-12345678 <br> urn:ibm:ift:lpn:obj:`<Company Prefix>.<Serial Reference>`
+| Logistic Unit | urn:ibm:ift:lpn:obj:1234567890123.pallet-12345678 <br> urn:ibm:ift:lpn:obj:`<Company Prefix>.<Serial Reference>` |
+| Business Transaction Identifier | urn:ibm:ift:bt:1234567890123.store-123.1234 <br> urn:ibm:ift:bt:`<Company Prefix>.<Location Reference>.<Transaction Id>` |
 
 ## APIs for Generating IFT Identifiers
 IFT provides the following APIs for generating fully-qualified IFT identifier URNs:
 
-[IFT Product ID URN Generation API](https://fs-360-dev.mybluemix.net/swagger/#/default/get_api_v0_ibm_ift_id_product__companyPrefix___itemReference_)
+[IFT Product ID URN Generation API](https://fs-360.mybluemix.net/swagger/#/default/get_api_v0_ibm_ift_id_product__companyPrefix___itemReference_)
 
-[IFT Location ID URN Generation API](https://fs-360-dev.mybluemix.net/swagger/#/default/get_api_v0_ibm_ift_id_location__companyPrefix___locationReference_)
+[IFT Location ID URN Generation API](https://fs-360.mybluemix.net/swagger/#/default/get_api_v0_ibm_ift_id_location__companyPrefix___locationReference_)
