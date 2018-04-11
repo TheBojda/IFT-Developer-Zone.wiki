@@ -17,3 +17,4 @@
 1. **How-Tos**
     1. [How do I get an authorization token?](how-to-get-auth-token)
     1. [How to submit a message to production with an authorization token](how-to-upload-data-to-IFT)
+    1. [How to use the Excel Template files](how-to-use-excel-templates)
