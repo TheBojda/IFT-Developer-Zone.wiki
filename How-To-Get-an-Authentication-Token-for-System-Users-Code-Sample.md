@@ -1,0 +1,71 @@
+# How to get an auth token: Typescript code snippet
+
+```typescript
+const request = require('request-promise');
+const errors  = require('request-promise/errors');
+
+export async function getToken(mmo_host: string, mmo_instance_id: string, apikey: string): Promise<string> {
+  const iamTokenData = await getBluemixIamToken(apikey);
+  return await exchangeToken(mmo_host, mmo_instance_id, iamTokenData);
+}
+
+export function getBluemixIamToken(apikey: string): Promise<BluemixIamToken> {
+  const parameters = {
+    grant_type : 'urn:ibm:params:oauth:grant-type:apikey',
+    apikey     : apikey
+  };
+  const requestOptions = {
+    uri: 'https://iam.ng.bluemix.net/oidc/token',
+    method: 'POST',
+    headers: {
+      'Accept': 'application/json'
+    },
+    form: parameters, // adds header 'Content-Type' = 'application/x-www-form-urlencoded'
+    json: true
+  };
+  return request(requestOptions)
+    .then((resp: BluemixIamToken) => {
+      return resp;
+    })
+    .catch(errors.StatusCodeError, (rpError: any) => {
+      Promise.reject(rpError.message);
+    })
+    .catch(errors.RequestError, (rpError: any) => {
+      Promise.reject(rpError.error);
+    });
+}
+
+export function exchangeToken(mmo_host: string, mmo_instance_id: string, iamTokenData: BluemixIamToken): Promise<string> {
+  const requestOptions = {
+    uri: 'https://' + mmo_host + '/' + mmo_instance_id + '/onboarding/v1/iam/exchange_token'),
+    method: 'POST',
+    headers: {
+      'Accept': 'application/json'
+    },
+    body: iamTokenData,
+    json: true
+  };
+  return request(requestOptions)
+    .then((resp: ExchangeTokenResponse) => {
+      return resp.onboarding_token;
+    })
+    .catch(errors.StatusCodeError, (rpError: any) => {
+      Promise.reject(rpError.message);
+    })
+    .catch(errors.RequestError, (rpError: any) => {
+      Promise.reject(rpError.error);
+    });
+}
+
+export interface BluemixIamToken {
+  access_token : string;
+  token_type   : string;
+  expires_in   : number;
+  expiration   : number;
+}
+
+export interface ExchangeTokenResponse {
+  onboarding_token: string;
+}
+```
+
