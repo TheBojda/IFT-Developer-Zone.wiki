@@ -6,7 +6,8 @@
         1. [IFT IDs](doc-IFT-ID-(identifiers))
         1. [IFT Message Types](doc-IFT-Message-Types)
     1. [Data Entitlement and Access Control](Data-Entitlement-and-Access-Control)
-    1. [General Data Protection Regulation](General-Data-Protection-Regulation-(GDPR))
+    1. [Cryptographic Signing of Data](Cryptographic-Signing-of-Data)
+    1. [General Data Protection Regulation (GDPR)](General-Data-Protection-Regulation-(GDPR))
 
 1. **[APIs](APIs)**
     1. [IFT Error Messages](api-IFT-Error-Messages)
