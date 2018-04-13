@@ -17,64 +17,8 @@ The three steps shown above in Figure 1. are described in detail below:
 
 ---
 
-## Authorization API
-The Authorization API returns an access token (JWT) to a registered and authenticated user, which must be specified when uploading data (assets and certificates) to the IBM Food Trust (IFT) solution.
-
-### Get Access Token
-A GET call to the Access Token endpoint returns a JSON Web Token (JWT), as defined in [RFC 7519](https://tools.ietf.org/html/rfc7519), to an authenticated caller. The authenticated user or application then specifies the access token, in the `Authorization` header of an API request, to submit data to the IFT solution.
-
-Notes:
-  1. JWT access tokens expire after three hours, but can be renewed prior to expiration. If expired, the IFT API returns a 401 message (User Unauthorized).
-  1. A Java library is provided to obtain an access token without calling the GET Access Token endpoint directly. See [How do I obtain an authorization token?](how-to-get-auth-token) for more information.
-
-| Host name |
-| -- |
-| <https://fs-identity.mybluemix.net/> |
-
-| HTTP Method | Endpoint | Purpose |
-| --- | --- | --- |
-| POST | `/identity/v0/token` | Obtain an access token (JWT) |
-
-| Header Parameter | Value | 
-| --- | --- | 
-| Content-Type | application/json |
-| Accept | application/json
-
-#### Parameters
-The parameters shown below are specified in a call to the Access Token endpoint, as JSON data in the payload. 
-The values are then defined and displayed in the organization's IFT Manage Users Dashboard, as follows:
-
-| Property Name | Type | Description |
-| -- | -- | -- |
-| username | string | System ID is displayed in Manage Users Dashboard. |
-| password | string | Secret is displayed in Manage Users Dashboard. |
-| grant_type | string | Grant type (only `password` is supported) |
-| client_id | string | Client ID is displayed in Manage Users Dashboard.|
-
-#### Responses
-One of three responses is typically returned by the Access Token endpoint:
-
-| Response | Meaning |
-| --- | ---|
-| 200 | Access token created |
-| 400 | Error in parameters |
-| 401 | User Unauthorized |
-
-##### Successful Response
-A successful call to the Access Token endpoint returns the following JSON data:
-
-| Property Name | Description |
-| -- | -- |
-| id_token | Access token (JWT) |
-| success | Response code (`200`) |
-
-##### Error Responses
- * 401: User Unauthorized.  A 401 response indicates a problem with the credentials (username/password/client_id) submitted to the endpoint. Ensure that the correct credentials for the System ID, created using the [Manage Users Dashboard](https://food-safety-bc.mybluemix.net/manageUsers), were submitted.
-* 400: Bad Data.  A  400 response indicates a problem with the uploaded data. The response includes a detailed description of the problem.
-
-For additional error messages, refer to [IFT Solution Errors](api-IFT-Error-Messages).
-
----
+## Authentication
+IFT requires an authentication to submit data to the system. Please see [How To Get an Authentication Token for System Users](How-To-Get-an-Authentication-Token-for-System-Users) for detailed information.
 
 ## IFT API
 
