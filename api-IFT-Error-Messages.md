@@ -18,8 +18,8 @@ You can use the following table to reference the accepted pattern codes specifie
 | EPC-LGTIN | `urn:epc:class:lgtin:0614141.107346.101` <br> `urn:epc:class:lgtin:<CompanyPrefix>.<ItemRefAndIndicator>.<Lot>`(13 digits + Lot)|
 | EPC-GTIN |  `urn:epc:idpat:sgtin:0614141.107346.*` <br> `urn:epc:idpat:sgtin:<CompanyPrefix>.<ItemRefAndIndicator>.*`(13 Digits + '*')|
 | GS1-GTIN | `40987650000223` <br> `<Indicator><CompanyPrefix><ItemRef><CheckDigit>`(14 Digits) |
-| GS1-SSCC | `409876506700001010` <br> `<Extension><CompanyPrefix><SerialReference><CheckDigit>`(18 Digits) |
-| GS1-GLN | `4098765000010` <br> `<CompanyPrefix><LocationReference><CheckDigit>`(13 Digits) |
+| GS1-SSCC | `204623406700001014` <br> `<Extension><CompanyPrefix><SerialReference><CheckDigit>`(18 Digits) |
+| GS1-GLN | `6056234000013` <br> `<CompanyPrefix><LocationReference><CheckDigit>`(13 Digits) |
 | GS1_ENTITY | urn:epcglobal:cbv:bt:1234567890123.T1234 <br> urn:epcglobal:cbv:bt:`<Company Prefix>.<Transaction ID>`(13 digits + Transaction ID) |
 | FTPI |urn:ibm:ift:product:class:1234567890123.product-123 <br> urn:ibm:ift:product:class:`<Company Prefix>.<Item Reference>` |
 | LFTPI | urn:ibm:ift:product:lot:class:1234567890123.product-123.lot4 <br> urn:ibm:ift:product:lot:class:`<Company Prefix>.<Item Reference>.<Lot Number>` |
