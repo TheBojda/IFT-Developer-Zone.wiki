@@ -1,4 +1,4 @@
-# Uploading data to IBM Food Trust&trade; 
+# How to upload data 
 
 Contents:
 * [Overview](#overview)
@@ -8,7 +8,7 @@ Contents:
 
 ## Overview
 
-This document describes how to upload data to IBM Food Trust (IFT). Data is encoded in an XML message, and uploaded to IFT by an authenticated and registered user. If the POST upload operation is successful, a new asset is created on the network. 
+This document describes how to upload data to the IBM Food Trust (IFT) network. Data is encoded in an XML message, and uploaded to IFT by an authenticated and registered user. If the POST upload operation is successful, a new asset is created on the network. 
 
 IFT users will execute one of two methods to upload data: 
 
@@ -26,14 +26,13 @@ To upload data (XML messages) to IFT, the user (human, system or application) mu
 
 1. **Register human users**: Register the user's IBMid (email address) with IFT, at [Manage Users Dashboard](https://food-safety-bc.mybluemix.net/manageUsers).
 
-2. **Register system users and applications**: Obtain a ServiceId for each system user and application by downloading and running [Identity-client.jar](https://ibm.box.com/s/w7t219vjnyagynd3g3bukzwn64esbtom); see the included README.md file for usage details. Then register each generated ServiceId with IFT, at [Manage Users Dashboard](https://food-safety-bc.mybluemix.net/manageUsers). For each ServiceId, the following values must be recorded manually for subsequent authentication: `Service ID`, `Client ID` and `Secret` (token). (Service IDs are automatically granted data upload access.)
-
+2. **Register system users and applications**: Obtain a ServiceId for each system user, as described in the Prerequisite section in [How To Get an Authentication Token for System Users](How-To-Get-an-Authentication-Token-for-System-Users).
 
 ## Manual Submission
 Use the following steps to manually (using the Swagger API) upload data to IFT. An authenticated and registered user ID (human users only) is required. Each successfully submitted XML message creates an asset on the network:
 
 1. Sign in to IBM with your [IBMid](https://www.ibm.com/account/us-en/signup/register.html).
-2. Connect to the Swagger [Food Safety Connector API](https://fs-connector.mybluemix.net/swagger-ui.html#/).
+2. Connect to the Swagger [IFT API](https://fs-connector.mybluemix.net/swagger-ui.html#/).
 3. Expand the **Assets** **POST /fs/connector/v1/assets** API.
 4. From your local system, copy the XML message file contents (e.g. EPCIS event, Purchase Order, Receive Advice or Despatch Advice); then paste the contents into the **Create Asset** API Parameters **asset** field. 
 5. At the bottom of the API, upload the XML message (data) by clicking the **Try it out!** button.
