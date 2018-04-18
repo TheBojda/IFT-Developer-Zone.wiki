@@ -35,9 +35,17 @@ export function getBluemixIamToken(apikey: string): Promise<BluemixIamToken> {
     });
 }
 
-export function exchangeToken(mmo_host: string, mmo_instance_id: string, iamTokenData: BluemixIamToken): Promise<string> {
+export function exchangeToken(mmo_host: string, 
+                              mmo_instance_id: string, 
+                              mmo_solution_id: string,
+                              mmo_organization_id: string;
+                              iamTokenData: BluemixIamToken): Promise<string> {
+  const mmo_endpoint_url = 'https://' + mmo_host + '/' + mmo_instance_id + '/onboarding' +
+                           '/v1/iam/exchange_token' +
+                           '/solution/' + mmo_solution_id + 
+                           '/organization/' + mmo_organization_id;
   const requestOptions = {
-    uri: 'https://' + mmo_host + '/' + mmo_instance_id + '/onboarding/v1/iam/exchange_token'),
+    uri: mmo_endpoint_url,
     method: 'POST',
     headers: {
       'Accept': 'application/json'
@@ -68,4 +76,3 @@ export interface ExchangeTokenResponse {
   onboarding_token: string;
 }
 ```
-

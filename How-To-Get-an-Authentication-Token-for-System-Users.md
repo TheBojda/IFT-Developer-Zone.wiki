@@ -37,7 +37,7 @@ The response body will look like:
 ## Exchange the Cloud IAM token for a Service token
 Exchange the Cloud IAM token for a Service token using cURL:
 ```bash
-curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://<URL>/onboarding/v1/iam/exchange_token
+curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://<URL>/onboarding/v1/iam/exchange_token/solution/{solutionId}/organization/{organizationId}
 ```
 The response body will look like:
 ```json
