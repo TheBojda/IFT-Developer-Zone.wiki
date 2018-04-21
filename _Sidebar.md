@@ -8,6 +8,7 @@
     1. [Data Entitlement and Access Control](Data-Entitlement-and-Access-Control)
     1. [Cryptographic Signing of Data](Cryptographic-Signing-of-Data)
     1. [General Data Protection Regulation (GDPR)](General-Data-Protection-Regulation-(GDPR))
+    1. [IFT Updates](doc-IFT-Updates)
 
 1. **[APIs](APIs)**
     1. [IFT Error Messages](api-IFT-Error-Messages)

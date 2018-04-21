@@ -1,31 +1,30 @@
-# IBM Food Trust&trade; Message Data Types
+# IBM Food Trust&trade; Message Types
 
-To enable supply chain tracking and tracing, the IBM Food Trust (IFT) solution leverages several types of messages (data types). These are XML messages, each in a unique format, based on or derived from GS1 standards.
+**Attention: Updates to XML messages will be delivered on May 1, 2018; please refer to [IFT Updates](doc-IFT-Updates) for details.**
 
-With the exception of Facility Certificates, each message uploaded to IFT must be in the supported XML format for its data type. 
+To enable supply chain tracking and tracing, the IBM Food Trust&trade; (IFT) solution leverages several message (data) types. Each data type is an XML message in a unique format, derived from GS1 standards.
 
-The following four data types are implemented by the IFT solution:
+With the exception of Facility Certificates, each message uploaded to IFT must be in the supported XML format for its data type. The following data types are implemented by the IFT solution:
 
 1. [Master Data](#master-data)
 1. [Business Transactions](#business-transactions)
 1. [EPCIS Events](#epcis-events)
 1. [Certificate Data](#certificate-data)
 
-We explain these data types, and their associated message types, in the following sections.
+These data types, and their associated message types, are explained in the following sections.
 
 ---
 
-## Master Data 
+## Master Data
 
-**Master Data** describes facility locations and trade items, and are expected
-to be largely static. **Three types of Master Data** are supported by IFT (Figure 1): 
+**Master Data** describes organization facility locations (GLNs or IFT Facility IDs) and trade items (GTINs or IFT Product IDs), and are expected to be largely static. **Three types of Master Data** are supported by IFT (Figure 1):
 
     Figure 1. Master Data Types  
-  
-![masterdata.png](images/masterdata.png)  
-  
 
-Master Data Types, their corresponding Message Types, and Samples are shown in Table 1: 
+![masterdata.png](images/masterdata.png)  
+
+
+Master Data Types, their corresponding Message Types, and Samples are shown in Table 1:
 
     Table 1. Master Data Message Types  
 
@@ -37,22 +36,22 @@ Master Data Type | Message Type | Sample XML Message
 
 ### Master Facility Data
 
-The **Master Facility Data** XML message type is derived from the GS1 Basic Party Registration XML message type, and describes facility information in IFT. 
+The **Master Facility Data** XML message type is derived from the GS1 Basic Party Registration XML message type, and describes facility information in IFT.
 
 Master Facility Data is generally uploaded by a facility representative, and consists of the following data points:  
 
-- Facility GLN (Global Location Number)
+- Facility GLN (Global Location Number) or IFT Facility ID
 - Facility Address (physical)
-- Facility Type (e.g. farm, warehouse) 
+- Facility Type (e.g. farm, warehouse)
 
 ### Master Item Data
 
 The **Master Item Data** XML message type is derived from the GS1 Item Data Notification XML message type, and is used for registering trade items (products) in IFT.
 
-Master Item Data is class-level master data corresponding to a GTIN (Global Trade Item Number), is generally uploaded by the creator of the GTIN in IFT, and consists of the following data points:
+Master Item Data is class-level master data corresponding to a GTIN (Global Trade Item Number) or IFT Product ID, is generally uploaded by the creator of the trade item in IFT, and consists of the following data points:
 
 - Text description
-- GTIN
+- GTIN (or IFT Product ID)
 - SKU (Stock Keeping Unit)
 
 
@@ -60,7 +59,7 @@ Master Item Data is class-level master data corresponding to a GTIN (Global Trad
 
 **Instance/Lot Master Data (ILMD)** has no message type specific to IFT, unlike Master Facility Data and Master Item Data. For ILMD, IFT uses **[EPCIS Commission](#commission)** and **[EPCIS Transformation](#transformation)** events (i.e. events that lead to the creation of an object), with optional ILMD fields.
 
-Instance/Lot Master Data (ILMD) is Master Data corresponding to a specific item lot or item instance, and includes the following data: 
+Instance/Lot Master Data (ILMD) is Master Data corresponding to a specific item lot or item instance, and includes the following data:
 
 - Item expiration (best by) date
 - Item weight
@@ -90,13 +89,13 @@ Business Transaction Data Type | Message Type | Sample XML Message
 
 ### Purchase Order (PO)
 
-The **Purchase Order (PO)** XML message type corresponds to the GS1 Order XML message type, and describes a specific trade item transaction in IFT. 
+The **Purchase Order (PO)** XML message type corresponds to the GS1 Order XML message type, and describes a specific trade item transaction in IFT.
 
 Purchase Order Data is generally uploaded by the seller, and includes the following data points:  
 
-- Buyer GLN
-- Receiving Facility GLN
-- Trade Item GTINs and Quantities
+- Buyer GLN (or IFT Facility ID)
+- Receiving Facility GLN (or IFT Facility ID)
+- Trade Item GTINs (or IFT Product IDs) and Quantities 
 
 ### Despatch Advice (DA)
 
@@ -104,16 +103,18 @@ The **Despatch Advice (DA)** XML message type corresponds to the GS1 Despatch Ad
 
 Despatch Advice Data is generally uploaded by the shipper, and includes the following data points:  
 
-- Shipper GLN
+- Shipper GLN 
 - Receiver GLN
 - Shipping Facility GLN
 - Receiving Facility GLN
 - Trade Item GTINs and Quantities
 - Purchase Order Identifiers
 
+Note: For GLNs and GTINs, IFT-generated IDs are also supported.
+
 ### Receiving Advice (RA)
 
-The **Receiving Advice (RA)** XML message type corresponds to the GS1 Receiving Advice XML message type, and describes the trade items received and their condition. 
+The **Receiving Advice (RA)** XML message type corresponds to the GS1 Receiving Advice XML message type, and describes the trade items received and their condition.
 
 Receiving Advice Data is generally uploaded by the receiver, and includes the following data points:  
 
@@ -126,12 +127,14 @@ Receiving Advice Data is generally uploaded by the receiver, and includes the fo
 - Purchase Order Identifiers
 - Despatch Advice Identifiers
 
+Note: For GLNs and GTINs, IFT-generated IDs are also supported.
+
 ---
 
 ### EPCIS Events
 
-EPCIS (Electronic Product Code Information Service) Events correspond to the GS1 EPCIS XML message type, and 
-describe trade item observations, transformations, and creation and removal, for both individual and aggregated objects. 
+Electronic Product Code Information Service (EPCIS) Events correspond to the GS1 EPCIS XML message type, and
+describe trade item observations, transformations, and creation and removal, for both individual and aggregated objects.
 
 The GS1 EPCIS standard is used to codify the event data that members upload to the network. An EPCIS event specifies the What, Where, When and Why of an event, for one or more trade items.
 
@@ -156,36 +159,36 @@ Event Data Name | EPCIS Event Type | Event Action | Sample XML Message
 
 ### Commission
 
-**Commission** Event Data describe the creation of objects (commissioning of a new object EPC), such as a new trade item lot from a harvest event, or a new pallet SSCC (Serial Shipping Container Code). 
+**Commission** Event Data describe the creation of objects (commissioning of a new object EPC), such as a new trade item lot from a harvest event, or a new pallet Serial Shipping Container Code (SSCC).
 
 Each commission event involves one of the following data points:
-* SSCC  [(Serial Shipping Container Code)](doc-GS1#gs1-urns)
+* [SSCC](doc-GS1#gs1-urns)
 * List of class-level trade items [(LGTINs)](doc-GS1#gs1-urns) or instance-level trade items [(SGTINs)](doc-GS1#gs1-urns) (or both).
 
 Commission events can also contain [Instance/Lot Master Data (ILMD)](#instancelot-master-data-ilmd).
 
 ### Decommission
 
-**Decommission** Event Data describe the deletion of trade items (removal of an object EPC). 
+**Decommission** Event Data describe the deletion of trade items (removal of an object EPC).
 
 Each decommission event involves one of the following data points:
-* SSCC 
+* SSCC
 * List of class-level trade items (LGTINs) or instance-level trade items (SGTINs) (or both).
 
 ### Observation
 
 **Observation** Event Data describe trade item observations, such as a product scan at a retailer.
 
-In general, observation events involve one of the following data points, observed at a specific location at a specific time in the course of a business process: 
-* SSCC 
+In general, observation events involve one of the following data points, observed at a specific location at a specific time in the course of a business process:
+* SSCC
 * List of class-level trade items (LGTINs) or instance-level trade items (SGTINs) (or both).
 
 
 ### Transformation
 
-**Transformation** Event Data describe an irreversible combination of input objects into output objects, such as 
-the creation of chicken breasts from live chicken. 
- 
+**Transformation** Event Data describe an irreversible combination of input objects into output objects, such as
+the creation of chicken breasts from live chicken.
+
 Each transformation event involves both of the following data points:
 * List of class-level input items (LGTINs) or instance-level input items (SGTINs) (or both)
 * List of class-level output items (LGTINs) or instance-level output items (SGTINs) (or both).
@@ -194,16 +197,16 @@ Transformation events can also contain [Instance/Lot Master Data (ILMD)](#instan
 
 ### Aggregation (Agg)
 
-**Aggregation** Event Data describe a reversible aggregation of input objects into output objects, such as 
-boxes of produce into pallets of produce. Outbound shipping from a supplier to a retailer distribution center is mandated to be an aggregation event. 
- 
+**Aggregation** Event Data describe a reversible aggregation of input objects into output objects, such as
+boxes of produce into pallets of produce. Outbound shipping from a supplier to a retailer distribution center is mandated to be an aggregation event.
+
 Each aggregation event involves both of the following data points:
 * Single parent item (represented, for example, by an SSCC)
 * List of class-level child items (LGTINs) or instance-level child items (SGTINs) (or both).
 
 ### Disaggregation (DisAgg)
 
-**Disaggregation** Event Data describe a disaggregation of objects from a reversible aggregation, such as pallets of produce into boxes of produce. 
+**Disaggregation** Event Data describe a disaggregation of objects from a reversible aggregation, such as pallets of produce into boxes of produce.
 
 Each disaggregation event involves both of the following data points:
 * Single parent item (represented by an SSCC, e.g.)
