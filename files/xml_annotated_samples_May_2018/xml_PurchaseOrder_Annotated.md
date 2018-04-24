@@ -1,3 +1,4 @@
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <order:orderMessage 
     xmlns:order="urn:gs1:ecom:order:xsd:3" 
@@ -101,3 +102,4 @@
         </orderLineItem>
     </order>
 </order:orderMessage>
+```

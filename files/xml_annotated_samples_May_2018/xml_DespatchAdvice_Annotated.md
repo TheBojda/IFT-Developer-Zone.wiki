@@ -1,3 +1,4 @@
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <despatch_advice:despatchAdviceMessage
     xmlns:despatch_advice="urn:gs1:ecom:despatch_advice:xsd:3"
@@ -118,3 +119,4 @@
         </despatchAdviceLogisticUnit>
     </despatchAdvice>
 </despatch_advice:despatchAdviceMessage>
+```

@@ -1,3 +1,4 @@
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <basic_party_registration:basicPartyRegistrationMessage 
     xmlns:basic_party_registration="urn:gs1:gdsn:basic_party_registration:xsd:3" 
@@ -71,3 +72,4 @@
         </partyRole>
     </party>
 </basic_party_registration:basicPartyRegistrationMessage>
+```

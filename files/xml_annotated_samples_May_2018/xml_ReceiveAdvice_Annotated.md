@@ -1,3 +1,4 @@
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <receiving_advice:receivingAdviceMessage 
     xmlns:receiving_advice="urn:gs1:ecom:receiving_advice:xsd:3" 
@@ -135,3 +136,4 @@
         </receivingAdviceLogisticUnit>
     </receivingAdvice>
 </receiving_advice:receivingAdviceMessage>
+```

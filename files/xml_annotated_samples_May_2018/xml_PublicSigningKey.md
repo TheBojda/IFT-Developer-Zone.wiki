@@ -1,3 +1,4 @@
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <ift:publicSigningKey xmlns:ift="urn:ibm:ift:xsd:1">
   <!-- XML message to communicate encoded public signing keys to IFT.-->
@@ -13,3 +14,4 @@
   </keyMessage>
   <!--Optional: Additional keyMessage(s) can be added.-->
 </ift:publicSigningKey>
+```

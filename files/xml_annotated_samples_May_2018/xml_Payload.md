@@ -1,3 +1,4 @@
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <ift:payload xmlns:ift="urn:ibm:ift:xsd:1">
   <!-- XML message to communicate generic string-encoded payloads to IFT.-->
@@ -27,3 +28,4 @@
   </payloadMessage>
   <!--Optional: Additional payloadMessage(s) can be added.-->
 </ift:payload>
+```

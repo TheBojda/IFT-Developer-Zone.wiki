@@ -1,3 +1,4 @@
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <item_data_notification:itemDataNotificationMessage 
     xmlns:item_data_notification="urn:gs1:ecom:item_data_notification:xsd:3" 
@@ -49,3 +50,4 @@
         <!-- NOTE: <dataRecipient>, </dataRecipient> tags should not be omitted even if <gln> is omitted. -->
     </tradeItemData>
 </item_data_notification:itemDataNotificationMessage>
+```

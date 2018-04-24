@@ -1,3 +1,4 @@
+```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <epcis:EPCISDocument 
   xmlns:epcis="urn:epcglobal:epcis:xsd:1" 
@@ -6,7 +7,8 @@
   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" creationDate="2005-07-11T11:30:47.0Z" schemaVersion="1.2">
   <EPCISBody>
     <EventList>
-      <ObjectEvent>
+    <extension>
+      <TransformationEvent>
         <eventTime>2013-06-08T14:58:56.591Z</eventTime> 
         <!--WHEN-->
         <!--MANDATORY. UTC time (ISO 8601) when event occurred.-->
@@ -16,15 +18,18 @@
           <eventID>urn:uuid:6926712e-599f-4c4e-b6e9-8dd888c906bd</eventID> 
           <!--MANDATORY. Unique ID for the event.-->
           <!--Recommendation: use a uuid for disambiguation.-->
-        </baseExtension> 
-        <epcList>
-          <epc>urn:epc:id:sscc:0614141.0123456789</epc>
+        </baseExtension>
+        <transformationID>urn:uuid:d0dccd98-ffb7-43ed-aaa2-8b47e465b833</transformationID>
+        <!--OPTIONAL. Unique ID to identify ongoing transformation.-->
+        <!--All inputs in all transformation events with same transformationID contribute to-->
+        <!--all outputs in all transformation events with that transformationID.-->
+        <inputEPCList>
           <epc>urn:epc:id:sgtin:0614141.107346.2017</epc>
           <!--Additional entries go here-->
-        </epcList>
+        </inputEPCList>
         <!--WHAT-->
-        <!--MANDATORY, but can be empty, if quantityList (see below) is present-->
-        <!--List of commissioned instance-level objects (SSCC, SGTIN).--> 
+        <!--MANDATORY that either inputEPCList or inputQuantityList (see below) be present.-->
+        <!--List of instance-level objects (SSCC, SGTIN) which are input to transformation.--> 
         <!--LGTINs and other class-level objects go in quantityList (see below)-->
         <!--General SGTIN syntax: urn:epc:id:sgtin:CompanyPrefix.ItemRefAndIndicator.SerialNumber-->
         <!--CompanyPrefix.ItemRefAndIndicator ahould have 13 digits (without counting dots).-->
@@ -40,18 +45,69 @@
         <!--IFT IDs-->
         <!--IFT Product with Serial #: urn:ibm:ift:product:serial:obj:<Company Prefix>.<Item Reference>.<Serial Number>-->
         <!--IFT Logistic Unit: urn:ibm:ift:lpn:obj:<Company Prefix>.<Serial Reference>-->
-        <action>ADD</action> 
-        <!--MANDATORY. EPCIS action. Don't change-->
-        <bizStep>urn:epcglobal:cbv:bizstep:creating_class_instance</bizStep> 
+        <inputQuantityList>
+            <quantityElement>
+              <epcClass>urn:epc:class:lgtin:0614141.107346.101</epcClass> 
+              <!--MANDATORY for quantityElement. Class-level EPCs like LGTINs. See note below for description.--> 
+              <quantity>10</quantity>
+              <!--MANDATORY for quantityElement.-->
+              <!--Meaning: 10 cases of LGTIN '0614141.107346' belonging to lot '101'-->
+              <uom>CS</uom>
+              <!--MANDATORY for quantityElement. Item quantity unit of measurement. "CS" = Case.-->
+              <!--Two or three-charater codes from UN/CEFACT Recommendation 20.--> 
+              <!--Other examples: EA (each), LBR (pound), KGM (kilogram).-->
+              <!--See https://www.unece.org/fileadmin/DAM/cefact/recommendations/rec20/rec20_rev3_Annex2e.pdf and-->
+              <!--https://www.unece.org/fileadmin/DAM/cefact/recommendations/rec20/rec20_rev3_Annex3e.pdf.-->
+            </quantityElement>
+	          <!--Additional quantityElement entries go here.-->
+        </inputQuantityList>
+        <!--WHAT-->
+        <!--MANDATORY that either inputEPCList or inputQuantityList be present.-->
+        <!--List of class-level objects like LGTINS (GTIN+lot) which are input to the transformation, along with quantity and unit of measure.-->
+        <!--LGTINs should be constructed to be as unique as possible; by concatenating time/date of creation with object id, e.g.-->
+        <!--General LGTIN syntax: urn:epc:class:lgtin:CompanyPrefix.ItemRefAndIndicator.Lot-->
+        <!--CompanyPrefix.ItemRefAndIndicator ahould have 13 digits (without counting dots).-->
+        <!--CompanyPrefix is equal to the CompanyPrefix derived from GTIN.-->
+        <!--ItemRefAndIndicator is formed by concatenating the first digit (Indicator) from GTIN with ItemRef digits from GTIN.-->
+        <!--GTIN check digit is dropped.-->
+        <!--If a GTIN (without lot) is to be represented, the following syntax is used:-->
+        <!--From Page 35 of https://www.gs1.org/sites/default/files/docs/epc/CBV-Standard-1-2-1-r-2017-05-05.pdf:-->
+        <!--urn:epc:idpat:sgtin:CompanyPrefix.ItemRefAndIndicator.* where -->
+        <!--CompanyPrefix.ItemRefAndIndicator is 13 digits as above.-->
+        <!--IFT IDs-->
+        <!--IFT Product with Lot #: urn:ibm:ift:product:lot:class:<Company Prefix>.<Item Reference>.<Lot Number>-->
+        <!--IFT Product without Lot/Serial: urn:ibm:ift:product:class:<Company Prefix>.<Item Reference>-->
+        <outputEPCList>
+          <epc>urn:epc:id:sgtin:0614141.107346.2018</epc>
+          <!--Additional entries go here-->
+        </outputEPCList>
+        <outputQuantityList>
+            <quantityElement>
+              <epcClass>urn:epc:class:lgtin:0614141.107346.102</epcClass> 
+              <!--MANDATORY for quantityElement. Class-level EPCs like LGTINs. See note below for description.--> 
+              <quantity>10</quantity>
+              <!--MANDATORY for quantityElement.-->
+              <!--Meaning: 10 cases of LGTIN '0614141.107346' belonging to lot '101'-->
+              <uom>CS</uom>
+              <!--MANDATORY for quantityElement. Item quantity unit of measurement. "CS" = Case.-->
+              <!--Two or three-charater codes from UN/CEFACT Recommendation 20.--> 
+              <!--Other examples: EA (each), LBR (pound), KGM (kilogram).-->
+              <!--See https://www.unece.org/fileadmin/DAM/cefact/recommendations/rec20/rec20_rev3_Annex2e.pdf and-->
+              <!--https://www.unece.org/fileadmin/DAM/cefact/recommendations/rec20/rec20_rev3_Annex3e.pdf.-->
+            </quantityElement>
+	          <!--Additional quantityElement entries go here.-->
+        </outputQuantityList>
+        <!--WHAT-->
+        <!--MANDATORY that either outputEPCList or outputQuantityList be present.-->
+        <!--Lists of instance-level or class-level outputs of transformation.-->
+        <bizStep>urn:epcglobal:cbv:bizstep:commissioning</bizStep> 
         <!--OPTIONAL. From Section 7.1.3 of https://www.gs1.org/sites/default/files/docs/epc/CBV-Standard-1-2-r-2016-09-29.pdf-->
         <!--The business step that this event was a part of.-->
-        <!--The business step should be "creating_class_instance" for comissioning lots,-->
-        <!--and "commissioning" for commissioning serials-->
         <disposition>urn:epcglobal:cbv:disp:active</disposition>
         <!--OPTIONAL. From Section 7.2.3 of https://www.gs1.org/sites/default/files/docs/epc/CBV-Standard-1-2-r-2016-09-29.pdf-->
         <!--The condition of the objects after this event.-->
         <readPoint><id>urn:epc:id:sgln:0614141.00777.0</id></readPoint>
-        <!--OPTIONAL: SGLN for point at which the commissioning occurred. Used if multiple facilities GLNs (look below for the Mandatory GLN).-->
+        <!--OPTIONAL: SGLN for point at which item was transformed. Used if multiple facilities GLNs (look below for the Mandatory GLN).-->
         <!--General syntax of SGLN: urn:epc:id:sgln:CompanyPrefix.LocationReference.Extension-->
         <!--CompanyPrefix.LocationReference are the first 12 digits of GLN (13th check digit is not included).-->
         <!--Extension can be a single 0 digit (denoting no extension), or can be any number of digits without leading zeros-->
@@ -72,71 +128,35 @@
         <!--See transaction XMLs for TransactionID format.-->
         <!--IFT transaction id format: urn:ibm:ift:bt:<Company Prefix>.<Location Reference>.<Transaction Id>-->
         <extension>
-          <quantityList>
-            <quantityElement>
-              <epcClass>urn:epc:class:lgtin:0614141.107346.101</epcClass> 
-              <!--MANDATORY for quantityElement. Class-level EPCs like LGTINs. See note below for description.--> 
-              <quantity>10</quantity>
-              <!--MANDATORY for quantityElement.-->
-              <!--Meaning: 10 cases of LGTIN '0614141.107346' belonging to lot '101'-->
-              <uom>CS</uom>
-              <!--MANDATORY for quantityElement. Item quantity unit of measurement. "CS" = Case.-->
-              <!--Two or three-charater codes from UN/CEFACT Recommendation 20.--> 
-              <!--Other examples: EA (each), LBR (pound), KGM (kilogram).-->
-              <!--See https://www.unece.org/fileadmin/DAM/cefact/recommendations/rec20/rec20_rev3_Annex2e.pdf and-->
-              <!--https://www.unece.org/fileadmin/DAM/cefact/recommendations/rec20/rec20_rev3_Annex3e.pdf.--> 
-            </quantityElement>
-	          <!--Additional quantityElement entries go here.-->
-          </quantityList>
-          <!--WHAT-->
-          <!--MANDATORY that quantityList be present if epcList is empty.-->
-          <!--List of commissioned class-level objects like LGTINS (GTIN+lot) along with their quantity and unit of measure.-->
-          <!--LGTINs should be constructed to be as unique as possible; by concatenating time/date of creation with object id, e.g.-->
-          <!--General LGTIN syntax: urn:epc:class:lgtin:CompanyPrefix.ItemRefAndIndicator.Lot-->
-          <!--CompanyPrefix.ItemRefAndIndicator ahould have 13 digits (without counting dots).-->
-          <!--CompanyPrefix is equal to the CompanyPrefix derived from GTIN.-->
-          <!--ItemRefAndIndicator is formed by concatenating the first digit (Indicator) from GTIN with ItemRef digits from GTIN.-->
-          <!--GTIN check digit is dropped.-->
-          <!--If a GTIN (without lot) is to be represented, the following syntax is used:-->
-          <!--From Page 35 of https://www.gs1.org/sites/default/files/docs/epc/CBV-Standard-1-2-1-r-2017-05-05.pdf:-->
-          <!--urn:epc:idpat:sgtin:CompanyPrefix.ItemRefAndIndicator.* where -->
-          <!--CompanyPrefix.ItemRefAndIndicator is 13 digits as above.-->
-          <!--IFT IDs-->
-          <!--IFT Product with Lot #: urn:ibm:ift:product:lot:class:<Company Prefix>.<Item Reference>.<Lot Number>-->
-          <!--IFT Product without Lot/Serial: urn:ibm:ift:product:class:<Company Prefix>.<Item Reference>-->
-	        <sourceList>
+          <sourceList>
 	          <source type="urn:epcglobal:cbv:sdt:owning_party">urn:epc:id:sgln:0614141.00001.0</source>
             <!--Additional source entries go here.-->
-	          <!--OPTIONAL: SGLN of the facility or facilities that goods are being sent from.-->
+	          <!--OPTIONAL: SGLN of the facility or facilities that inputs are in at the beginning of this step.-->
             <!--MANDATORY if this event involves a transfer of goods.--> 
 	        </sourceList>
 	        <destinationList>
 	          <destination type="urn:epcglobal:cbv:sdt:owning_party">urn:epc:id:sgln:5012345.00001.0</destination>
             <!--Additional destination entries go here.-->
-	          <!--OPTIONAL: SGLN of the receiving facility or facilities.-->
+	          <!--OPTIONAL: SGLN of the facility or facilities that outputs are in at the end of this step.-->
             <!--MANDATORY if this event involves a transfer of goods. -->
           </destinationList>
           <ilmd>
             <cbvmda:itemExpirationDate>2015-03-15</cbvmda:itemExpirationDate>
             <cbvmda:sellByDate>2015-03-15</cbvmda:sellByDate>
             <cbvmda:bestBeforeDate>2015-03-15</cbvmda:bestBeforeDate>
-            <cbvmda:farmList>
-              <cbvmda:farm>
-                <cbvmda:farmIdentification>urn:epc:id:sgln:0614141.00001.0</cbvmda:farmIdentification>
-                <cbvmda:farmIdentificationTypeCode>EPC-GLN</cbvmda:farmIdentificationTypeCode>
-              </cbvmda:farm>
-            </cbvmda:farmList>
-            <cbvmda:lotNumber>101</cbvmda:lotNumber>
           </ilmd>
           <!--OPTIONAL in general: Master data associated with the created item instances or lots.-->
           <!--Expiration/sell-by/best-before dates are especially important from a query perspective, and should be included wherever applicable.-->
-          <!--ILMD applies to all objects in epcList and quantityList (SGTIN/LGTIN/SSCC/...)--> 
+          <!--ILMD applies to all objects in outputEPCList and outputQuantityList (SGTIN/LGTIN/SSCC/...)--> 
           <!--ILMD should include one or more elements from Section 9.2 in:-->
           <!--https://www.gs1.org/sites/default/files/docs/epc/CBV-Standard-1-2-1-r-2017-05-05.pdf-->
           <!--Elements from Section 9.2 (e.g. expiration date) are allowed to be directly specified for both item instances and lots.-->
           <!--countryOfOrigin should use ISO 3166-1 alpha-2 (per CBV 1.2) or numeric-3 (for script-independence) code.-->
         </extension>
-      </ObjectEvent>
+        <!--NOTE: if sourceList, destinationList and ilmd are all omitted, remove the inner extension and /extension tags.-->
+      </TransformationEvent>
+    </extension>
     </EventList>
   </EPCISBody>
 </epcis:EPCISDocument>
+```
