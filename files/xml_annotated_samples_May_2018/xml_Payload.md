@@ -13,8 +13,8 @@
     <payloadTypeURI>string</payloadTypeURI>
     <!--Mandatory: URI for payload type.-->
     <eventIDList>
-      <event>eventID1</event>
-      <event>eventID2</event>
+      <eventID>eventID1</eventID>
+      <eventID>eventID2</eventID>
     </eventIDList>
     <!--Optional: List of events with which this payload is associated.-->
     <epcList>
