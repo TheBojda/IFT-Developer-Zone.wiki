@@ -21,31 +21,37 @@ To register system users, an Account Administrator must create a unique Service 
 3. Select the **Security > Identity and Access** option:
 
 <div align='center'><img src="images/MMO-auth_1.png" width='50%' height='50%'></div>
+
 4. The **Users** page for the account will load by default; click on the **Service IDs** tab in the left pane:
 
  <div align='center'><img src="images/MMO-auth_2.png" width='25%' height='25%'></div>
-5. Click **Create +** to create a new Service ID. Enter a **Name** (e.g. "My Service ID") and a **Description** (e.g. "Service ID for the IBM Food Trust Solution"), and click **Create**. Record the name of the Service ID (e.g. ServiceId-3bf785-449c-422-afd9-12db3913b): <br><br>
+
+5. Click **Create +** to create a new Service ID. Enter a **Name** (e.g. "My Service ID") and a **Description** (e.g. "Service ID for the IBM Food Trust Solution"), and click **Create**. <br><br>
 <div align='center'><img src="images/MMO-auth_3.png" width='50%' height='50%'></div>
 
-6. Click on the "Service IDs" menu option again to view your newly created Service ID: 
+6.  Once the Service ID is created you will be presented with a view that contains the full Service ID (e.g. ServiceId-6a6bdf1f-5065-499f-b1e0-261007b9fcc2).  Record the full Service ID to be used in step 11.<br>
+
+ <div align='center'><img src="images/created_service_id_view.png" width='75%' height='75%'></div><br>
+
+7. Click on the "Service IDs" menu option again to view your newly created Service ID: 
 
 <div align='center'><img src="images/MMO-auth_4.png" width='75%' height='50%'></div>
 
-7. Click on the name of your newly created Service ID.
+8. Click on the name of your newly created Service ID.
 
-8. Click **API keys**.
+9. Click **API keys**.
 
-9. Click **Create +** to create an API key (i.e. password) for the Service ID. (**Note:** The name you provide will be listed with the other users' keys for your organization, so use a string that you will recognize.) Enter a **Name** and a **Description**, and click **Create**. **Download and save the API key in a secure location**: 
+10. (Organization administrator) Click **Create +** to create an API key (i.e. password) for the Service ID -- this will be used to create the IAM token. (**Note:** The name you provide will be listed with the other users' keys for your organization, so use a string that you will recognize.) Enter a **Name** and a **Description**, and click **Create**. **Download and save the API key in a secure location**: 
 
 <div align='center'><img src="images/MMO-auth_5.png" width='50%' height='50%'></div>
 
-10. Log in to [IFT Manage Users](https://food-safety-bc-integration.mybluemix.net/manageUsers), and navigate to the **System IDs** tab. Click "Add System ID", and supply a unique name for the new Service ID: 
+11. Log in to [IFT Manage Users](https://food-safety-bc-integration.mybluemix.net/manageUsers), and navigate to the **System IDs** tab. Click "Add System ID", and supply a unique name for the new System ID.  You must have Account Admin access to perform this step : 
 
 <div align='center'><img src="images/MMO-auth_6.png" width='75%' height='75%'></div>
 
 ## Obtain a Cloud IAM token
 
-You have two options for supplying the API Key to the service: 1) pasting the key directly into the command line; or 2) referencing the key in a file. If you choose to reference a file, use the following syntax: `apikey=@<API FILE>`. **Attention**: The file must only contain the key value itself, and not the entire JSON object that you downloaded in the previous prerequisite step 9.
+To supply the API Key to the service you must paste the key from the file downloaded in step 9 and paste it into the curl command shown below.
 
 Obtain a Cloud IAM token for the Service ID, using cURL:
 ```bash
@@ -63,12 +69,18 @@ The response body will look similar to:
 ```
 
 ## Exchange the Cloud IAM token for a Service token
-Exchange the Cloud IAM token for a Service token using cURL:
+Exchange the Cloud IAM token for a Service token by replacing IAM_RESP_BODY in the cURL command below with the entire json response body from above:
 
-**Note**: You will need to supply the SolutionId and the OrganizationId values that you received from the Network Administrator during registration.
+**Note**: You will need to supply the OrganizationId value (to the end of the URL string) that you received from the Network Administrator during registration to the IFT Solution.
 
+**Production Environment**
 ```bash
-curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://pbsa-prod.us-south.containers.mybluemix.net/fdc2adc6-ff43-435f-a380-ff7106c4e8e8/onboarding/v1/iam/exchange_token/solution/{solutionId}/organization/{organizationId}
+curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://pbsa-prod.us-south.containers.mybluemix.net/fdc2adc6-ff43-435f-a380-ff7106c4e8e8/onboarding/v1/iam/exchange_token/solution/51882f96-4168-4660-af83-759a528966a1/organization/{organizationId}
+```
+
+**Integration Environment (existing customers)**
+```bash
+curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://pbsa-prod.us-south.containers.mybluemix.net/c59ef8dc-ddfa-4772-a662-d52d0cabf3a8/onboarding/v1/iam/exchange_token/solution/51882f96-4168-4660-af83-759a528966a1/organization/{organizationId}
 ```
 
 The response body will look similar to:
