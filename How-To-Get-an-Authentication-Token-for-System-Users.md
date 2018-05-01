@@ -31,7 +31,7 @@ To register system users, an Account Administrator must create a unique Service 
 
 6.  Once the Service ID is created you will be presented with a view that contains the full Service ID (e.g. ServiceId-6a6bdf1f-5065-499f-b1e0-261007b9fcc2).  Record the full Service ID to be used in step 11.<br>
 
- <div align='center'><img src="images/created_service_id_view.png" width='75%' height='75%'></div><br>
+ <div align='center'><img src="images/MMO-auth_3a.png" width='75%' height='75%'></div><br>
 
 7. Click on the "Service IDs" menu option again to view your newly created Service ID: 
 
