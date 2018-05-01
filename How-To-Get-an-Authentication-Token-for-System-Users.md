@@ -77,12 +77,12 @@ Exchange the Cloud IAM token for a Service token by replacing IAM_RESP_BODY in t
 
 **Production Environment**
 ```bash
-curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://pbsa-prod.us-south.containers.mybluemix.net/fdc2adc6-ff43-435f-a380-ff7106c4e8e8/onboarding/v1/iam/exchange_token/solution/51882f96-4168-4660-af83-759a528966a1/organization/{organizationId}
+curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://<URL>/onboarding/v1/iam/exchange_token/solution/{solutionId}/organization/{organizationId}
 ```
 
 **Integration Environment (existing customers)**
 ```bash
-curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://pbsa-prod.us-south.containers.mybluemix.net/c59ef8dc-ddfa-4772-a662-d52d0cabf3a8/onboarding/v1/iam/exchange_token/solution/51882f96-4168-4660-af83-759a528966a1/organization/{organizationId}
+curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://<URL>/onboarding/v1/iam/exchange_token/solution/{solutionId}/organization/{organizationId}
 ```
 
 The response body will look similar to:
