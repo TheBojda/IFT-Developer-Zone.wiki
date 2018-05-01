@@ -45,7 +45,9 @@ To register system users, an Account Administrator must create a unique Service 
 
 <div align='center'><img src="images/MMO-auth_5.png" width='50%' height='50%'></div>
 
-11. Log in to [IFT Manage Users](https://food-safety-bc-integration.mybluemix.net/manageUsers), and navigate to the **System IDs** tab. Click "Add System ID", and supply a unique name for the new System ID.  You must have Account Admin access to perform this step : 
+11. Log in to the IFT Solution to manage the users 
+[(Production Env)](https://food-safety-bc.mybluemix.net/manageUsers)
+[(Integration Env)](https://food-safety-bc-integration.mybluemix.net/manageUsers), and navigate to the **System IDs** tab. Click "Add System ID", and supply a unique name for the new System ID.  You must have Account Admin access to perform this step : 
 
 <div align='center'><img src="images/MMO-auth_6.png" width='75%' height='75%'></div>
 
