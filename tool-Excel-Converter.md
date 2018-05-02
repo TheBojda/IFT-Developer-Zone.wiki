@@ -11,7 +11,7 @@
 
 ## Overview
 
-IBM Food Trust (IFT) **Excel File Converter** converts Microsoft&reg; Excel files into JSON format for submission to [IFT XML Generator](tool-XML-Generator). Used together, the tools enable you to easily generate valid IFT messages from Excel files. Two endpoints are provided&mdash;one for generating single messages, and one for generating a logical sequence of supply chain messages (scenario).
+IBM Food Trust&trade; (IFT) **Excel File Converter** converts Microsoft&reg; Excel&reg; files into JSON format for submission to [IFT XML Generator](tool-XML-Generator). Used together, the tools enable you to easily generate valid IFT messages from Excel files. Two endpoints are provided&mdash;one for generating single messages, and one for generating a logical sequence of supply chain messages (scenario).
 
 To start, download a sample Excel spreadsheet (see below) and review the worksheets and the layout required by Excel File Converter. For either a single message or a scenario, your input file will contain two worksheets&mdash;one for locations and one for products. Together, these two worksheets consist of your **Master Data**, and provide a single source of attributes and values for easy reuse. The worksheets contain drop-down lists to easily select values that Excel File Converter requires. 
 
@@ -25,8 +25,6 @@ To start, download a sample Excel spreadsheet (see below) and review the workshe
     * [Receive Advice](files/excel_converter/samples/single_event/BobsFarmHouseSampleRA.xlsx)
     * [EPCIS Events](files/excel_converter/samples/single_event/BobsFarmHouseSampleEvents.xlsx)
 
-* [Scenario event sample](files/excel_converter/samples/BobsFarmHouseSample.xlsx)
-
 ## Empty Template Files
 
 To use the templates simply double-click to open the file and select `File -> Save As` and select `Excel Workbook (.xslx)` as the extension.
@@ -38,8 +36,6 @@ To use the templates simply double-click to open the file and select `File -> Sa
     * [Despatch Advice](files/excel_converter/templates/single_event/IFT_DespatchAdvice_Template.xltx)
     * [Receive Advice](files/excel_converter/templates/single_event/IFT_ReceiveAdvice_Template.xltx)
     * [EPCIS Events](files/excel_converter/templates/single_event/IFT_Events_Template.xltx)
-
-* [Scenario event template](files/excel_converter/templates/IFT_Scenario_Template.xltx)
 
 ## Usage
 
@@ -71,15 +67,6 @@ To convert one or more single messages to JSON, call the following endpoint:
 | --- | --- | --- |
 | POST | /fs/scenario/converter/v1/excelSingles | Accepts one or more Excel file representations of single events, and returns JSON for XML Generator|
 
-## Scenario Endpoint
-
-To convert a scenario (multiple logical messages) to JSON, call the following endpoint:
-
-| HTTP Method | Endpoint | Purpose |
-| --- | --- | --- |
-| POST | /fs/scenario/converter/v1/excel | Accepts an Excel file representation of a scenario (multiple logical messages), and returns JSON for XML Generator |
-
-
 ## API Responses
 One of three responses is typically returned by calling an **Excel File Converter API** endpoint:
 
@@ -94,7 +81,30 @@ One of three responses is typically returned by calling an **Excel File Converte
 
 **400: Bad Data** - Indicates a problem with the submitted data, with a detailed description.
 
-For additional error messages, refer to [IFT Solution Errors](api-IFT-Error-Messages).
+Any warnings and/or errors are returned in the response body as an array of messages. Here is an example:
+```
+{
+  "message": "Conversion Error: Violations to format found.",
+  "errors": [
+    "Sheet<Products> has invalid Company Prefix and GTIN pairs (Indicator.CompanyPrefix.ItemRef): [[ABC, product-123]]."
+  ]
+}
+```
+
+| Warnings (non-fatal) | Description | Message Format |
+| --- | --- | --- |
+| duplicate header | A worksheet contains multiple copies of header entries (columns) | `Sheet <sheet_name> contains duplicate header(s) <header_names>. Only the last field will be used.` |
+
+
+| Errors (fatal) | Description | Message Format |
+| --- | --- | --- |
+| excess sheets | The workbook contains too many sheets | `Generation of type <message_type> only expects sheets <sheet_names>, but found excess sheets <sheet_names>.` |
+| missing sheet | The workbook is missing a required worksheet | `Missing Sheet <sheet_name>` |
+| missing header | A worksheet is missing a header entry (column) | `Sheet <sheet_name> missing header(s) <header_names>` |
+| duplicate required header | A worksheet contains multiple copies of required header entries (columns) | `Sheet <sheet_name> contains duplicate required header(s) <header_names>` |
+| invalid company prefix | Error with either the company prefix and/or the GTIN (see [IFT Solution Errors](api-IFT-Error-Messages) for formatting guidelines) | `Sheet<sheet_names> has invalid Company Prefix and GTIN pairs (Indicator.CompanyPrefix.ItemRef): [<company_prefix>,<GTIN>].` |
+| duplicate event ids | Duplicate event identifiers were found | `Sheet <sheet_name> contains duplicate event ids <id_list>` |
+| missing field | The row specified is missing a value | `Sheet<sheet_name> row<row_name> missing values <values>` |
 
 ***
 
