@@ -39,6 +39,8 @@ To use the templates simply double-click to open the file and select `File -> Sa
 
 ## Usage
 
+> Please check out our How-To section for a walkthrough of [how to populate the Excel files](how-to-use-excel-templates) with data.
+
 Once you become comfortable with the input file format, you can either modify your downloaded sample (or create it programmatically) and submit it to Excel File Converter. If you have multiple single events to convert to JSON, simply enter the additional events on their corresponding worksheets and submit them to the tool:
 
 For details on uploading data to IFT (integration environment), refer to [submitting a message to IFT](how-to-upload-data-to-IFT).
