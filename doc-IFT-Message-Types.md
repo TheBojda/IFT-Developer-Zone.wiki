@@ -1,7 +1,5 @@
 # IBM Food Trust&trade; Message Types
 
-**Attention: Updates to XML messages will be delivered on May 1, 2018; please refer to [IFT Updates](doc-IFT-Updates) for details.**
-
 To enable supply chain tracking and tracing, the IBM Food Trust&trade; (IFT) solution leverages several message (data) types. Each data type is an XML message in a unique format, derived from GS1 standards.
 
 With the exception of Facility Certificates, each message uploaded to IFT must be in the supported XML format for its data type. The following data types are implemented by the IFT solution:

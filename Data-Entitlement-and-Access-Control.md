@@ -1,7 +1,5 @@
 # Data Entitlement and Access Control
 
-**Attention: This IFT capability is targeted for availability on May 1, 2018.**
-
 The IBM Food Trust™ (IFT) solution provides access control capability for all XML documents (data) uploaded to the network by member organizations. This enables the data submitter to set the access control data entitlement mode for each XML document at the time of submission, as follows: 
 
 **Open** <br>The data is shared with **all other** IFT member organizations, **without restriction**. (e.g. location master data for publicly-known facilities, object master data for publicly available products (GTINs)). 

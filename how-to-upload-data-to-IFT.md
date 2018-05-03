@@ -1,6 +1,6 @@
 # How to upload data 
 
-Contents:
+**Contents**:
 * [Overview](#overview)
 * [Prerequisuites](#prerequisites)
 * [Manual Submission](#manual-submission)

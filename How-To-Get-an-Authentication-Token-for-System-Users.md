@@ -1,18 +1,22 @@
 # How To Get an Authentication Token for System Users
 
-**Attention: This IFT capability is targeted for availability on May 1, 2018.**
-
-## Overview
-
-This document describes the two-step process used by the IBM Food Trust&trade; solution to authenticate **system users**. As a [prerequisite](#prerequisite), a unique **Service ID** must be registered with the solution for each system user. Then an authenticated Organization Administrator will: 1) Retrieve a Cloud IAM `access token` for the system user; and 2) Exchange the Cloud IAM `access token` for a JWT `service token`. The JWT `service token` contains the system user's Service ID and password, which are valid for three hours from issuance, and verified for each API call to ensure data privacy and confidentiality. 
-
-1. [Prerequisite](#prerequisite)
+**Contents**:
+1. [Overview](#overview)
+1. [Prerequisites](#prerequisites)
 1. [Obtaining a Cloud IAM token](#obtain-a-cloud-iam-token)
 1. [Exchange the Cloud IAM token for a Service token](#exchange-the-cloud-iam-token-for-a-service-token)
 1. [Command line example](#command-line-example)
 
-## Prerequisite
-Only an Account Administrator can add system users to IBM Food Trust™ (IFT) for their member organization. (If necessary, a Solution Administrator for the organization can add Account Administrators.) 
+## Overview
+
+This document describes the two-step process used by the IBM Food Trust solution to authenticate **System Users**. As a [prerequisite](#prerequisite), a unique **Service ID** must be registered with the solution for each system user. Then an authenticated **Organization Administrator** will: <br>
+1) Retrieve a Cloud IAM access token for the system user; and <br>
+2) Exchange the Cloud IAM access token for a JWT service token. <br>
+
+The JWT service token contains the system user's Service ID and password, which are valid for three hours from issuance, and verified for each API call to ensure data privacy and confidentiality. 
+
+## Prerequisites
+Only an Account Administrator can add system users to IBM Food Trust (IFT) for their member organization. (If necessary, a Solution Administrator for the organization can add Account Administrators.) 
 
 To register system users, an Account Administrator must create a unique Service ID for each system user and application:
 

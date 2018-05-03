@@ -1,7 +1,5 @@
 # Cryptographic Signing of Data
 
-**Attention: This IFT capability is targeted for availability on May 1, 2018.**
-
 The IBM Food Trust™ (IFT) solution supports a cryptographic signature capability for all submitted XML documents, in order to verify document authenticity and chain of custody. Signing of XML documents should be done using a supported algorithm (RSA-SHA256, ECDSA-SHA256).
 
 The submitter must register public keys for verification of signed data by submitting a key registration document to the IFT solution. (The key registration document should itself be signed using the corresponding private key.)
