@@ -28,9 +28,9 @@ Master Data Types, their corresponding Message Types, and Samples are shown in T
 
 Master Data Type | Message Type | Sample XML Message
 -- | -- | --
-[Master Facility Data](#master-facility-data) | Basic Facility Registration | [MasterData_Facility_Annotated](old_xml_MasterData_Facility_Annotated)
-[Master Item Data](#master-item-data) | Item Data Notification | [MasterData_Item_Annotated](old_xml_MasterData_Item_Annotated)
-[Instance/Lot Master Data (ILMD)](#instancelot-master-data-ilmd) | Object Add or Transformation | [EPCIS_Commission](old_xml_EPCIS_Commission) / [EPCIS_Transformation](old_xml_EPCIS_Transformation)
+[Master Facility Data](#master-facility-data) | Basic Facility Registration | [MasterData_Facility_Annotated](xml_MasterData_Facility_Annotated)
+[Master Item Data](#master-item-data) | Item Data Notification | [MasterData_Item_Annotated](xml_MasterData_Item_Annotated)
+[Instance/Lot Master Data (ILMD)](#instancelot-master-data-ilmd) | Object Add or Transformation | [EPCIS_Commission](xml_EPCIS_Commission) / [EPCIS_Transformation](xml_EPCIS_Transformation)
 
 ### Master Facility Data
 
@@ -81,9 +81,9 @@ Business Transaction Data Types, their corresponding Message Types, and Samples 
 
 Business Transaction Data Type | Message Type | Sample XML Message
 -- | -- | --
-[Purchase Order](#purchase-order-po) | Order | [PurchaseOrder_Annotated](old_xml_PurchaseOrder_Annotated)
-[Despatch Advice](#despatch-advice-da) (Advanced Shipping Notice; ASN) | Despatch Advice | [DespatchAdvice_Annotated](old_xml_DespatchAdvice_Annotated)
-[Receiving Advice](#receiving-advice-ra) | Receiving Advice | [ReceiveAdvice_Annotated](old_xml_ReceiveAdvice_Annotated)
+[Purchase Order](#purchase-order-po) | Order | [PurchaseOrder_Annotated](xml_PurchaseOrder_Annotated)
+[Despatch Advice](#despatch-advice-da) (Advanced Shipping Notice; ASN) | Despatch Advice | [DespatchAdvice_Annotated](xml_DespatchAdvice_Annotated)
+[Receiving Advice](#receiving-advice-ra) | Receiving Advice | [ReceiveAdvice_Annotated](xml_ReceiveAdvice_Annotated)
 
 ### Purchase Order (PO)
 
@@ -148,12 +148,12 @@ Event Data Names, their corresponding EPCIS Event Types, Event Actions, and Samp
 
 Event Data Name | EPCIS Event Type | Event Action | Sample XML Message
 -- | -- | -- | --
-[Commission](#commission) | Object | ADD | [EPCIS_Commission](old_xml_EPCIS_Commission)
-[Decommission](#decommission) | Object | DELETE | [EPCIS_Decommission](old_xml_EPCIS_Decommission)
-[Observation](#observation) | Object | OBSERVE | [EPCIS_Observation](old_xml_EPCIS_Observation)
-[Transformation](#transformation) | Transformation | Transformation | [EPCIS_Transformation](old_xml_EPCIS_Transformation)
-[Aggregation](#aggregation-agg) | Aggregation | ADD | [EPCIS_Aggregation](old_xml_EPCIS_Aggregation)
-[Disaggregation](#disaggregation-disagg) | Aggregation | DELETE | [EPCIS_Disaggregation](old_xml_EPCIS_Disaggregation)
+[Commission](#commission) | Object | ADD | [EPCIS_Commission](xml_EPCIS_Commission)
+[Decommission](#decommission) | Object | DELETE | [EPCIS_Decommission](xml_EPCIS_Decommission)
+[Observation](#observation) | Object | OBSERVE | [EPCIS_Observation](xml_EPCIS_Observation)
+[Transformation](#transformation) | Transformation | Transformation | [EPCIS_Transformation](xml_EPCIS_Transformation)
+[Aggregation](#aggregation-agg) | Aggregation | ADD | [EPCIS_Aggregation](xml_EPCIS_Aggregation)
+[Disaggregation](#disaggregation-disagg) | Aggregation | DELETE | [EPCIS_Disaggregation](xml_EPCIS_Disaggregation)
 
 ### Commission
 

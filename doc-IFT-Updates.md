@@ -6,16 +6,16 @@ This page contains information on data and message updates to IFT.
 * Data Update document for May 1, 2018: [Download](files/updates/IFT_Data_Update_May_2018.docx)
 
 Corresponding to the May 1, 2018 data updates, the annotated XML messages have been updated with explanations for the fields used by IFT:
-* [Master Data Facility (Location)](xml_MasterData_Facility_Annotated)
-* [Master Data Item (Product)](xml_MasterData_Item_Annotated)
-* [Purchase Order](xml_PurchaseOrder_Annotated)
-* [Despatch Advice](xml_DespatchAdvice_Annotated)
-* [Receive Advice](xml_ReceiveAdvice_Annotated)
-* [Commission](xml_EPCIS_Commission)
-* [Decommission](xml_EPCIS_Decommission)
-* [Aggregation](xml_EPCIS_Aggregation)
-* [Disaggregation](xml_EPCIS_Disaggregation)
-* [Observation](xml_EPCIS_Observation)
-* [Transformation](xml_EPCIS_Transformation)
-* [Generic Payload](xml_Payload)
-* [Public Signing Key](xml_PublicSigningKey)
+* Master Data Facility (Location)
+* Master Data Item (Product)
+* Purchase Order
+* Despatch Advice
+* Receive Advice
+* Commission
+* Decommission
+* Aggregation
+* Disaggregation
+* Observation
+* Transformation
+* Generic Payload
+* Public Signing Key
