@@ -134,7 +134,7 @@ Note: For GLNs and GTINs, IFT-generated IDs are also supported.
 Electronic Product Code Information Service (EPCIS) Events correspond to the GS1 EPCIS XML message type, and
 describe trade item observations, transformations, and creation and removal, for both individual and aggregated objects.
 
-The GS1 EPCIS standard is used to codify the event data that members upload to the network. An EPCIS event specifies the What, Where, When and Why of an event, for one or more trade items.
+The [GS1 EPCIS standard](https://www.gs1.org/sites/default/files/docs/epc/EPCIS-Standard-1.2-r-2016-09-29.pdf) is used to codify the event data that members upload to the network. An EPCIS event specifies the What, Where, When and Why of an event, for one or more trade items.
 
 Six EPCIS event types are recognized by IFT (Figure 3):
 
