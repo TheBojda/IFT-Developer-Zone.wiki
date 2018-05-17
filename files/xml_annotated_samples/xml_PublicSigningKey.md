@@ -6,9 +6,9 @@
   <keyMessage>
     <keyID>string</keyID>
     <!--Mandatory: Identifier for this public signing key. Should be unique (within your organization).-->
-    <algorithm>rsa-sha-256</algorithm>
+    <algorithm>rsa-sha256</algorithm>
     <!--Mandatory: Digital signing algorithm that this key should be used with.-->
-    <!--Should be either rsa-sha-256 or ecdsa-sha-256.-->
+    <!--Should be either rsa-sha256 or ecdsa-sha256.-->
     <encodedPublicKey>base64Binary encoded string</encodedPublicKey>
     <!--Mandatory: Encoded public signing key, represented as a base-64 encoded string.-->
   </keyMessage>
