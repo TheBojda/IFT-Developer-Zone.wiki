@@ -33,5 +33,4 @@ You can use the following table to reference the accepted pattern codes specifie
 | FTLPN | urn:ibm:ift:lpn:obj:1234567890123.pallet-12345678 <br> urn:ibm:ift:lpn:obj:`<Company Prefix>.<Serial Reference>` |
 | SSCC_LA | urn:ibm:provenance:ids:supplychain:aggregation:lpn:5012345.xyz123 <br> urn:ibm:provenance:ids:supplychain:`<Document Type>`:lpn:`<Company Prefix>`.* |
 | IFT_ENTITY | urn:ibm:ift:bt:1234567890123.store-123.1234 <br> urn:ibm:ift:bt:`<Company Prefix>.<Location Reference>.<Transaction Id>` |
-| IFT_BIZSTEP |urn:ibm:ift:bv:bizstep:gsf_receiving_dc <br> urn:ibm:ift:bv:bizstep:`<bizStep>` <br> Valid bizSteps = gsf_receiving_dc, gsf_receiving_restaurant, gsf_transporting_restaurant, gsf_transporting_dc, gsf_issue_to_production |
 | IFT_DISPOSITION | urn:ibm:ift:bv:disp:destroyed <br> urn:ibm:ift:bv:disp:`<Disposition>` <br> Valid Dispositions = active, container_closed, damaged, destroyed, dispensed, disposed, encoded, expired, in_progress, in_transit, inactive, no_pedigree_match, non_sellable_other, partially_dispensed, recalled, reserved, retail_sold, returned, sellable_accessible, sellable_not_accessible, stolen, unknown |
