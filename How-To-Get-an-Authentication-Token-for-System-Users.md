@@ -15,6 +15,8 @@ This document describes the two-step process used by the IBM Food Trust&trade; s
 
 The Service token contains the system user's Service ID and password, which are valid for three hours from issuance, and verified for each API call to ensure data privacy and confidentiality. 
 
+> [Check out a video of this process here!](../files/MMO_System_User_Token.mp4)
+
 ## Prerequisite
 >**Only an Account Administrator can add system users to IBM Food Trust (IFT) for their member organization.** (If necessary, a Solution Administrator for the organization can add Account Administrators.) 
 
