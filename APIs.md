@@ -24,6 +24,8 @@ IFT requires an authentication to submit data to the system. Please see [How To 
 
 >**Attention: For compliance with data privacy laws, no data that personally identifies an individual should be submitted to the IBM Food Trust solution.**
 
+>**The invocation of this API sends an XML document to Food Trust which is then stored on blockchain. Users must ensure that no personal data is contained in any free text fields in the submitted XML document, or in any comments.**
+
 
 ### Post Asset XML
 Call the Asset endpoint to submit an XML message to the IFT solution in the [required message format](doc-IFT-Message-Types). For help generating XML messages in the correct format, the [XML Generator](tool-XML-Generator) and [Excel Converter](tool-excel-converter) tools are available.
