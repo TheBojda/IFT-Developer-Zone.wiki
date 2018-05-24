@@ -1,5 +1,5 @@
 # IBM Food Trust&trade; APIs - uploading data
-This document describes how to register an application as an IBM Food Trust (IFT) System User, and configure the application to submit credentials and upload data (assets and certificates) to the IFT solution. 
+This document describes how to register an application as an IBM Food Trust (IFT) System User, and configure the application to submit credentials and upload data (assets and certificates) to the IFT solution. Please refer to [GDPR Section](#gdpr) on ensuring that no personal data is uploaded to IFT as free form text.
 
 ## Summary
 The IBM Food Trust (IFT) APIs enable authenticated (and authorized) end users, including system users and applications, to upload data to the IFT solution network. To successfully upload GS1 Asset XML and Certificate JSON to the IFT solution, authenticated users must submit their credentials with each API call. Once the submitted data is validated and transformed by the solution, the assets and certificates are created on the network and available for transactions with other authorized users.
@@ -22,9 +22,9 @@ IFT requires an authentication to submit data to the system. Please see [How To 
 
 ## IFT API
 
->**Attention: For compliance with General Data Protection Regulation (GDPR), no data that personally identifies an individual should be submitted to the IBM Food Trust solution.**
-
->**The invocation of this API sends an XML document to Food Trust which is then stored on blockchain. Users must ensure that no personal data is contained in any free text fields in the submitted XML document, or in any comments.**
+### GDPR
+The IFT API documented below is the only API that a customer can access that writes data to the Blockchain. The invocation of this API sends an XML document to Food Trust which is then stored on blockchain. 
+>**Users must ensure that no personal data is contained in any free text fields in the submitted XML document, or in any comments.**
 
 
 ### Post Asset XML
