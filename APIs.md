@@ -22,7 +22,7 @@ IFT requires an authentication to submit data to the system. Please see [How To 
 
 ## IFT API
 
->**Attention: For compliance with data privacy laws, no data that personally identifies an individual should be submitted to the IBM Food Trust solution.**
+>**Attention: For compliance with General Data Protection Regulation (GDPR), no data that personally identifies an individual should be submitted to the IBM Food Trust solution.**
 
 >**The invocation of this API sends an XML document to Food Trust which is then stored on blockchain. Users must ensure that no personal data is contained in any free text fields in the submitted XML document, or in any comments.**
 
