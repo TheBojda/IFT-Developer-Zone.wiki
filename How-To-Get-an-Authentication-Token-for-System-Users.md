@@ -75,7 +75,7 @@ Obtain an IBM Cloud IAM token:
 a. The System User copies the following cURL command:
 
 ```bash
-curl -X POST --header 'Content-Type: application/x-www-form-urlencoded' --data 'grant_type=urn:ibm:params:oauth:grant-type:apikey' --data 'apikey=<API_KEY>' https://iam.ng.bluemix.net/oidc/token
+curl -X POST --header "Content-Type: application/x-www-form-urlencoded" --data "grant_type=urn:ibm:params:oauth:grant-type:apikey" --data "apikey=<API_KEY>" https://iam.ng.bluemix.net/oidc/token
 ```
 
 b. The System User replaces `<API_KEY>` with the **apiKey** value from the JSON key file, and runs the command.
@@ -93,6 +93,8 @@ c. The System User receives a response similar to the following example:
 ## Exchange an IBM Cloud IAM token for a Service token
 
 After obtaining an IBM Cloud IAM token, the System User must exchange it for a Service token (an automated process):
+
+> **Windows users:** We recommend using an application such as [Cygwin](https://www.cygwin.com) to run the following curl commands. 
 
 a. The System User copies the following cURL command:
 
