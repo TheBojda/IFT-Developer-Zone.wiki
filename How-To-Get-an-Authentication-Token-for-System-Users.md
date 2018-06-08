@@ -6,6 +6,7 @@
   - [Register a System User](#register-a-system-user)
   - [Obtain an IBM Cloud IAM token](#obtain-an-ibm-cloud-iam-token)
   - [Exchange an IBM Cloud IAM token for a Service token](#exchange-an-ibm-cloud-iam-token-for-a-service-token)
+  - [Troubleshooting](#troubleshooting)
   - [Next Steps](#next-steps)
 
 ## Overview
@@ -100,12 +101,12 @@ a. The System User copies the following cURL command:
 
 **Production Environment**
 ```bash
-curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://fs-identity-proxy.mybluemix.net/exchange_token/v1/organization/{organizationId}
+curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://fs-identity-proxy.mybluemix.net/exchange_token/v1/organization/{ProductionOrganizationId}
 ```
 
 **Integration Environment (existing IFT members)**
 ```bash
-curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://fs-identity-proxy-integration.mybluemix.net/exchange_token/v1/organization/{organizationId}
+curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://fs-identity-proxy-integration.mybluemix.net/exchange_token/v1/organization/{IntegrationOrganizationId}
 ```
 
 b. The System User replaces `IAM_RESP_BODY` with the IBM Cloud IAM JSON object ("access_token" value) returned from the previous [Obtain an IBM Cloud IAM token](#obtain-an-ibm-cloud-iam-token) step.
@@ -139,6 +140,48 @@ Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR...
 ```
 
 A [Typescript code snippet](How-To-Get-an-Authentication-Token-for-System-Users-Code-Sample) is provided.
+
+## Troubleshooting
+If any issues are encountered during the above process, please use the following steps to verify configuration and execution. 
+
+**Issue:** Receiving 404 response when exchanging an IBM Cloud IAM token for a Service token
+
+Example Response: 
+```
+{
+  “ok”: false,
+  “statusCode”: 404,
+  “error”: “User Id: {SERVICE_ID} not found with solution Id: {SOLUTION_ID} and organization Id: {ORGANIZATION_ID}”
+}
+```
+
+**Verification:** 
+
+1) Verify that the Service ID is registered as a System User in the User Management section of the UI. The System ID must be registered seperately in each corresponding zone, such as Production and Integration: 
+
+    <div align='center'><img src="images/User_Management.png" width='85%' height='85%'></div><br>
+
+    If the System ID is not registered successfully in the corresponding zone, please follow the instructions in the [Register a System User](#register-a-system-user) section.
+
+2) Verify the correct zone is being targeted in the CURL command. There are seperate endpoints for Integration and Production:
+
+    **Integration Environment**   
+    URL: https://fs-identity-proxy-integration.mybluemix.net
+
+    Command:
+    ```bash
+    curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://fs-identity-proxy-integration.mybluemix.net/exchange_token/v1/organization/{IntegrationOrganizationId}
+    ```
+    **Production Environment**  
+    URL: https://fs-identity-proxy.mybluemix.net
+
+    Command: 
+    ```bash
+    curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://fs-identity-proxy.mybluemix.net/exchange_token/v1/organization/{ProductionOrganizationId}
+    ```
+
+3) Verify the correct Organization ID is being provided in the CURL command. There are seperate Organization IDs for each corresponding zone. For example, if targeting the Integration zone, you must provide the Integration zone Organization Id.
+
 
 ## Next Steps
 

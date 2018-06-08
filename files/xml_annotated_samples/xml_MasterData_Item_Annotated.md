@@ -1,8 +1,8 @@
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
-<item_data_notification:itemDataNotificationMessage 
-    xmlns:item_data_notification="urn:gs1:ecom:item_data_notification:xsd:3" 
-    xmlns:sh="http://www.unece.org/cefact/namespaces/StandardBusinessDocumentHeader" 
+<item_data_notification:itemDataNotificationMessage
+    xmlns:item_data_notification="urn:gs1:ecom:item_data_notification:xsd:3"
+    xmlns:sh="http://www.unece.org/cefact/namespaces/StandardBusinessDocumentHeader"
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:gs1:ecom:item_data_notification:xsd:3 ../Schemas/gs1/ecom/ItemDataNotification.xsd">
     <sh:StandardBusinessDocumentHeader>
         <sh:HeaderVersion>1.0</sh:HeaderVersion>
@@ -27,7 +27,7 @@
             <!--Don't change-->
             <sh:MultipleType>false</sh:MultipleType>
             <!--Don't change-->
-            <sh:CreationDateAndTime>2004-05-24T18:12:00.000-05:00</sh:CreationDateAndTime>
+            <sh:CreationDateAndTime>2011-04-11T14:58:56.591Z</sh:CreationDateAndTime>
             <!--Mandatory: Time when this message was created-->
         </sh:DocumentIdentification>
     </sh:StandardBusinessDocumentHeader>

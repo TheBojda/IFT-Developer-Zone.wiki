@@ -4,6 +4,7 @@
 
 This page contains information on data and message updates to IFT.
 * Data Update document for May 1, 2018: [Download](files/updates/IFT_Data_Update_May_2018.docx)
+* Data Update document for June 1, 2018: [Download](files/updates/IFT_Data_Update_June_2018.docx)
 
 Corresponding to the May 1, 2018 data updates, the annotated XML messages have been updated with explanations for the fields used by IFT:
 * [Master Data Facility (Location)](xml_MasterData_Facility_Annotated)

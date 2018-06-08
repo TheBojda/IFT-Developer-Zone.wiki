@@ -4,9 +4,13 @@
 const request = require('request-promise');
 const errors  = require('request-promise/errors');
 
-export async function getToken(mmo_host: string, mmo_instance_id: string, apikey: string): Promise<string> {
+export async function getToken(mmo_host: string, 
+                               mmo_instance_id: string, 
+                               mmo_solution_id: string,
+                               mmo_organization_id: string,
+                               apikey: string): Promise<string> {
   const iamTokenData = await getBluemixIamToken(apikey);
-  return await exchangeToken(mmo_host, mmo_instance_id, iamTokenData);
+  return await exchangeToken(mmo_host, mmo_instance_id, mmo_solution_id , mmo_organization_id , iamTokenData);
 }
 
 export function getBluemixIamToken(apikey: string): Promise<BluemixIamToken> {
@@ -38,7 +42,7 @@ export function getBluemixIamToken(apikey: string): Promise<BluemixIamToken> {
 export function exchangeToken(mmo_host: string, 
                               mmo_instance_id: string, 
                               mmo_solution_id: string,
-                              mmo_organization_id: string;
+                              mmo_organization_id: string,
                               iamTokenData: BluemixIamToken): Promise<string> {
   const mmo_endpoint_url = 'https://' + mmo_host + '/' + mmo_instance_id + '/onboarding' +
                            '/v1/iam/exchange_token' +

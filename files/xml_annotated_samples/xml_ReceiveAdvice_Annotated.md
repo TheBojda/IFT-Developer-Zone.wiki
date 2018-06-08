@@ -1,8 +1,8 @@
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
-<receiving_advice:receivingAdviceMessage 
-    xmlns:receiving_advice="urn:gs1:ecom:receiving_advice:xsd:3" 
-    xmlns:sh="http://www.unece.org/cefact/namespaces/StandardBusinessDocumentHeader" 
+<receiving_advice:receivingAdviceMessage
+    xmlns:receiving_advice="urn:gs1:ecom:receiving_advice:xsd:3"
+    xmlns:sh="http://www.unece.org/cefact/namespaces/StandardBusinessDocumentHeader"
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:gs1:ecom:receiving_advice:xsd:3 ../Schemas/gs1/ecom/ReceivingAdvice.xsd">
     <sh:StandardBusinessDocumentHeader>
         <sh:HeaderVersion>1.0</sh:HeaderVersion>
@@ -20,7 +20,7 @@
             <sh:Type>Receiving Advice</sh:Type>
             <!--Identifies this is a RA document -->
             <sh:MultipleType>false</sh:MultipleType>
-            <sh:CreationDateAndTime>2011-04-13T11:45:00.000-05:00</sh:CreationDateAndTime>
+            <sh:CreationDateAndTime>2011-04-11T14:58:56.591Z</sh:CreationDateAndTime>
         </sh:DocumentIdentification>
     </sh:StandardBusinessDocumentHeader>
     <!-- **********************************************************************************
@@ -87,7 +87,7 @@
                 <lineItemNumber>1</lineItemNumber>
                 <quantityReceived measurementUnitCode="KGM">48</quantityReceived>
                 <!-- MANDATORY: How many units arrived -->
-                <!-- Two or three-character codes from UN/CEFACT Recommendation 20.--> 
+                <!-- Two or three-character codes from UN/CEFACT Recommendation 20.-->
                 <!-- Examples: EA (each), LBR (pound), CS (case), KGM (kilogram).-->
                 <!-- See https://www.unece.org/fileadmin/DAM/cefact/recommendations/rec20/rec20_rev3_Annex2e.pdf and-->
                 <!-- https://www.unece.org/fileadmin/DAM/cefact/recommendations/rec20/rec20_rev3_Annex3e.pdf.-->

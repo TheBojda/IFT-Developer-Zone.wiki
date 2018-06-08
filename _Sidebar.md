@@ -7,7 +7,9 @@
         1. [IFT Message Types](doc-IFT-Message-Types)
     1. [Data Entitlement and Access Control](Data-Entitlement-and-Access-Control)
     1. [Cryptographic Signing of Data](Cryptographic-Signing-of-Data)
+        1. [Code Sample](Code-Sample-for-creating-a-signature-header)
     1. [General Data Protection Regulation (GDPR)](General-Data-Protection-Regulation-(GDPR))
+    1. [IFT Message Codes](doc-IFT-Message-Codes)
     1. [IFT Updates](doc-IFT-Updates)
 
 1. **[APIs](APIs)**
@@ -15,13 +17,14 @@
 
 1. **Tools**
     1. [Excel File Converter](tool-Excel-Converter)
-    1. [Validator](tool-Validator)
-    1. [XML Generator](tool-XML-Generator)
+    2. [Validator](tool-Validator)
+    3. [XML Generator](tool-XML-Generator)
 
 1. **How-Tos**
-    1. How do I get an authorization token?
+    1. How do I get an authorization token for system users?
         1. [Version for prior to May 1, 2018](OLD_how-to-get-auth-token)
         1. [Version for post May 1, 2018](How-To-Get-an-Authentication-Token-for-System-Users)
             1. [Code Sample](How-To-Get-an-Authentication-Token-for-System-Users-Code-Sample)
     1. [How to submit a message to production with an authorization token](how-to-upload-data-to-IFT)
     1. [How to use the Excel Template files](how-to-use-excel-templates)
+

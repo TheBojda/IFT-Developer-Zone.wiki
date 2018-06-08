@@ -22,3 +22,5 @@ Clients should ensure the removal of contact information fields from their XML d
     <!--Mandatory: Encoded public signing key, represented as a base-64 encoded string.-->
 </ift:publicSigningKey>
 ```
+
+A [Typescript code snippet](Code-Sample-for-creating-a-signature-header) showing how to generate a signature header is provided.

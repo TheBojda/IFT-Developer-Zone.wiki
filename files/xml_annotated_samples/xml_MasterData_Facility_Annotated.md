@@ -1,8 +1,8 @@
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
-<basic_party_registration:basicPartyRegistrationMessage 
-    xmlns:basic_party_registration="urn:gs1:gdsn:basic_party_registration:xsd:3" 
-    xmlns:sh="http://www.unece.org/cefact/namespaces/StandardBusinessDocumentHeader" 
+<basic_party_registration:basicPartyRegistrationMessage
+    xmlns:basic_party_registration="urn:gs1:gdsn:basic_party_registration:xsd:3"
+    xmlns:sh="http://www.unece.org/cefact/namespaces/StandardBusinessDocumentHeader"
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:gs1:gdsn:basic_party_registration:xsd:3 ../Schemas/gs1/gdsn/BasicPartyRegistration.xsd">
     <sh:StandardBusinessDocumentHeader>
         <sh:HeaderVersion>1.0</sh:HeaderVersion>
@@ -18,7 +18,7 @@
             <sh:TypeVersion>3.1</sh:TypeVersion>
             <sh:InstanceIdentifier>20051101</sh:InstanceIdentifier>
             <sh:Type>basicPartyRegistration</sh:Type>
-            <sh:CreationDateAndTime>2011-03-11T11:00:00.000-05:00</sh:CreationDateAndTime>
+            <sh:CreationDateAndTime>2011-04-11T14:58:56.591Z</sh:CreationDateAndTime>
         </sh:DocumentIdentification>
     </sh:StandardBusinessDocumentHeader>
     <!--Party here refers to a Facility, as well.-->
@@ -69,6 +69,9 @@
             <!--MANDATORY: Role of this facility.-->
             <!--Value from standard GS1 code-list: http://apps.gs1.org/GDD/Pages/clDetails.aspx?semanticURN=urn:gs1:gdd:cl:PartyRoleCode&release=3 -->
             <!--Use partyRoleCode=CORPORATE_IDENTITY for organization's identity/headquarters.-->
+            <!--A value from the IFT custom partyRole code-list can also be used:-->
+            <!--https://github.com/IBM/IFT-Developer-Zone/wiki/doc-IFT-Message-Codes -->
+            <!--Note: The IFT custom code-list includes the standard GS1 code-list as a subset.-->
         </partyRole>
     </party>
 </basic_party_registration:basicPartyRegistrationMessage>

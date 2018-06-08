@@ -18,7 +18,7 @@
             <sh:InstanceIdentifier>100002</sh:InstanceIdentifier>
             <sh:Type>despatchAdvice</sh:Type>
             <sh:MultipleType>false</sh:MultipleType>
-            <sh:CreationDateAndTime>2006-01-10T12:00:01.000-05:00</sh:CreationDateAndTime>
+            <sh:CreationDateAndTime>2011-04-11T14:58:56.591Z</sh:CreationDateAndTime>
         </sh:DocumentIdentification>
     </sh:StandardBusinessDocumentHeader>
     <!-- ********************************************************************************** -->
