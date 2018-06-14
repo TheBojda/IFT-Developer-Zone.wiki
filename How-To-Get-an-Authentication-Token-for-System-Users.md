@@ -6,25 +6,27 @@
   - [Register a System User](#register-a-system-user)
   - [Obtain an IBM Cloud IAM token](#obtain-an-ibm-cloud-iam-token)
   - [Exchange an IBM Cloud IAM token for a Service token](#exchange-an-ibm-cloud-iam-token-for-a-service-token)
+  - [Token Expiration](#token-expiration)
+  - [Code Snippets](#code-snippets)
   - [Troubleshooting](#troubleshooting)
   - [Next Steps](#next-steps)
 
 ## Overview
 
-This document describes how to register and authenticate **System Users** to make API calls to the IBM Food Trust&trade; (IFT) Solution. 
+This document describes how to register and authenticate **System Users** to make API calls to the IBM Food Trust&trade; solution. 
 
-**What is a System User?** - A **System User** in IFT is an automated program that sends or receives data by specifying a serviceId/ApiKey token combination. A System User can be a combination of automated programs, in which case they share the same token. Registering multiple System Users can be useful for managing distinct IFT workloads, such as processing certificates and sending messages (Purchase Orders, Aggregation events, etc.), and to separate information types (logging and metrics information, e.g.) on your local system.
+**What is a System User?** - A **System User** in the IBM Food Trust solution is an automated program that sends or receives data by specifying a serviceId/ApiKey token combination. A System User can be a combination of automated programs, in which case they share the same token. Registering multiple System Users can be useful for managing distinct solution workloads, such as processing certificates and sending messages (Purchase Orders, Aggregation events, etc.), and to separate information types (logging and metrics information, e.g.) on your local system.
 
-**How do I configure a new System User?** - To configure a new System User for IFT, you must first create a new **Service ID** and **API Key** pair. You will then register the System User with IFT by defining its Service ID and API key in the IFT User Management interface. Once registered, the System User will generate a **Service token** in order to make authenticated API calls to IFT, as follows: <br>
-1) The System User will use its API key to request an IBM Cloud IAM token. <br>
-2) The System User will exchange its IBM Cloud IAM token for a Service token, which contains the System User's Service ID and password.<br>
-3) The System User will specify the Service token in the Authorization header of API calls to upload or query IFT data. 
-4) After the Service token expires (3 hours after being issued) the System User will repeat this process to generate a new Service token. 
+**How do I configure a new System User?** - To configure a new System User for IBM Food Trust, you must first create a new **Service ID** and **API Key** pair. You will then register the System User with IBM Food Trust by defining its Service ID and API key in the User Management interface. Once registered, the System User will generate a **Service token** in order to make authenticated API calls to the solution, as follows: <br>
+1) Specify the API key to request an IBM Cloud IAM token. <br>
+2) Exchange the IBM Cloud IAM token for a Service token, which contains the Service ID and password.<br>
+3) Specify the Service token in the Authorization header of API calls to upload or query data. 
+4) Once the Service token expires (3 hours after being issued), repeat this process to generate a new Service token. 
 
 > [**Check out a video of this process here!**](files/MMO_System_User_Token.mp4)
 
 ## Register a System User
-A one-time initial registration is required to allow a new System User to authenticate to the IBM Food Trust (IFT) Solution. Only an Account Administrator for your Organization can register System Users with IFT. The Account Administrator must first create a unique Service ID and API key pair for each System User (and Application), as follows:
+A one-time initial registration is required to allow a new System User to authenticate to the IBM Food Trust solution. Only an Account Administrator for your Organization can register System Users with the solution. The Account Administrator must first create a unique Service ID and API key pair for each System User (and Application), as follows:
 
 1. <em>**Log in**</em> to your [IBM Cloud Resource Dashboard](https://console.bluemix.net/dashboard/apps).
 2. <em>**Navigate**</em> to **Manage** -> **Security > Identity and Access**
@@ -56,8 +58,8 @@ The downloaded API key (JSON) will look similar to the following example:
 
     ```json
     {
-        "name": "IFT API key",
-        "description": "My IFT API key",
+        "name": "Solution API key",
+        "description": "My Solution API key",
         "createdAt": "2018-05-03T16:00+0000",
         "apiKey": "wZvu952...gcci"
     }
@@ -104,7 +106,7 @@ a. The System User copies the following cURL command:
 curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://fs-identity-proxy.mybluemix.net/exchange_token/v1/organization/{ProductionOrganizationId}
 ```
 
-**Integration Environment (existing IFT members)**
+**Integration Environment (existing solution members)**
 ```bash
 curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://fs-identity-proxy-integration.mybluemix.net/exchange_token/v1/organization/{IntegrationOrganizationId}
 ```
@@ -139,7 +141,18 @@ e. In the Authorization header of API calls, the System User specifies the **onb
 Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR...
 ```
 
-A [Typescript code snippet](How-To-Get-an-Authentication-Token-for-System-Users-Code-Sample) is provided.
+## Token Expiration
+
+Both the Cloud IAM and the service tokens carry an expiration time inside their objects. When you request an exchange, the expiration time is copied from the IAM token and applied to the service token, so they will both expire at the same time.
+
+- If an *expired* Cloud IAM token is sent with an exchange token request it will be rejected.
+
+- If an *expired* service token is submitted to an API call, it will be rejected.
+
+## Code Snippets
+The following code snippets create an IBM Cloud IAM token and exchange it for an IBM Food Trust service token; you can copy and use either code snippet to automate this task: 
+* [Java](How-To-Get-an-Authentication-Token-for-System-Users-Java-Code-Sample)
+* [Typescript code snippet](How-To-Get-an-Authentication-Token-for-System-Users-Typescript-Code-Sample)
 
 ## Troubleshooting
 If any issues are encountered during the above process, please use the following steps to verify configuration and execution. 
