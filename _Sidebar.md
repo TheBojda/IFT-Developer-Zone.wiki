@@ -8,7 +8,6 @@
     1. [Data Entitlement and Access Control](Data-Entitlement-and-Access-Control)
     1. [Cryptographic Signing of Data](Cryptographic-Signing-of-Data)
         1. [Code Sample](Code-Sample-for-creating-a-signature-header)
-    1. [General Data Protection Regulation (GDPR)](General-Data-Protection-Regulation-(GDPR))
     1. [IFT Message Codes](doc-IFT-Message-Codes)
     1. [IFT Updates](doc-IFT-Updates)
 
