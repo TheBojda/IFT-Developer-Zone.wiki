@@ -55,7 +55,7 @@ This code automates part of the complete process for [authenticating system user
             // root URL matches the intended environment.
             // Integration: https://fs-identity-proxy-integration.mybluemix.net/exchange_token/v1/organization/{IntegrationOrganizationId}
             // Production: https://fs-identity-proxy.mybluemix.net/exchange_token/v1/organization/{ProductionOrganizationId}
-            String url = config.getAuthRootUrl() + “/exchange_token/v1/organization/” + org_id;
+            String url = config.getAuthRootUrl() + "/exchange_token/v1/organization/" + org_id;
 
             // Call Auth to get a token.
             HttpHeaders headers = new HttpHeaders();
