@@ -24,10 +24,10 @@ Entitlement mode is specified with an **IFT-Entitlement-Mode** header in the dat
 | Private  | None  |
 
 ### Valid Entitlement Mode Headers on Data Submission
- - **Open:** `IFT-Entitlement-Mode: "open"`
- - **Restricted:** `IFT-Entitlement-Mode: "restricted"`
- - **Linked:** `IFT-Entitlement-Mode: "linked"`
- - **Private:** `IFT-Entitlement-Mode: "private"`
+ - **Open:** `IFT-Entitlement-Mode: open`
+ - **Restricted:** `IFT-Entitlement-Mode: restricted`
+ - **Linked:** `IFT-Entitlement-Mode: linked`
+ - **Private:** `IFT-Entitlement-Mode: private`
 
 If no **IFT-Entitlement-Mode** header is provided on data submission, the default mode will be applied based on the XML document type, as described previously in Table 1.
 
