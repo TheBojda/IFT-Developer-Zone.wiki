@@ -56,14 +56,14 @@ A one-time initial registration is required to allow a new System User to authen
 <br>
 The downloaded API key (JSON) will look similar to the following example:
 
-    ```json
+  ```json
     {
         "name": "Solution API key",
         "description": "My Solution API key",
         "createdAt": "2018-05-03T16:00+0000",
         "apiKey": "wZvu952...gcci"
     }
-    ```
+  ```
 
 9. <em>**Log in to IBM Food Trust**</em> as the **Account Administrator** 
 [(Production Environment)](https://food-safety-bc.mybluemix.net/manageUsers)
@@ -127,6 +127,11 @@ curl - X POST - H 'Content-Type: application/json' - d '
 }
 ' https: //fs-identity-proxy.mybluemix.net//exchange_token/v1/organization/38d1...
 ```
+
+**NOTE:** If the Organization ID is unknown for the corresponding zone, it can be found in the `SYSTEM IDS` tab under the `User Management` section of the UI:
+
+ <div align='center'><img src="images/Org-Id.png" width='75%' height='75%'></div><br>
+
 
 d. The System User receives a response similar to the following example:
 ```json
@@ -193,7 +198,7 @@ Example Response:
     curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://fs-identity-proxy.mybluemix.net/exchange_token/v1/organization/{ProductionOrganizationId}
     ```
 
-3) Verify the correct Organization ID is being provided in the CURL command. There are seperate Organization IDs for each corresponding zone. For example, if targeting the Integration zone, you must provide the Integration zone Organization Id.
+3) Verify the correct Organization ID is being provided in the CURL command. There are seperate Organization IDs for each corresponding zone. For example, if targeting the Integration zone, you must provide the Integration zone Organization Id. Again, if the Organization ID is unknown for the corresponding zone, it can be found in the `SYSTEM IDS` tab under the `User Management` section of the UI.
 
 
 ## Next Steps
