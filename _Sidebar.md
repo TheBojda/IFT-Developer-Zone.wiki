@@ -15,7 +15,8 @@
     1. [IFT Error Messages](api-IFT-Error-Messages)
 
 1. **Tools**
-    1. [Excel File Converter](tool-Excel-Converter)
+    1. [Basic Spreadsheet Converter](tool-Basic-Spreadsheet-Converter)
+    2. [Spreadsheet Converter](tool-Spreadsheet-Converter)
     2. [Validator](tool-Validator)
     3. [XML Generator](tool-XML-Generator)
 
