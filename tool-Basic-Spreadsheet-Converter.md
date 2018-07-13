@@ -1,4 +1,4 @@
-# IBM Food Trust&trade; Basic Excel Converter
+# IBM Food Trust&trade; Basic Spreadsheet Converter
 
 **Contents:**
 1. [Overview](#overview)
@@ -14,9 +14,9 @@
 > There are two APIs available for converting Microsoft Excel files for IBM Food Trust -- a "basic" and a "full" converter. The main differences between the two is that one only requires the bare minimum amount of fields to generate the data into JSON, while the other allows for *_every_* XML field to be defined and converts directly to XML.
 > <br/><br/> *_Why are there two?_* <br/>The partial API was developed first as a tool to help users become familiar with the IFT Messages. Over time the need arose to provide a capability for users to submit bulk data via Excel spreadsheets. This necessitated providing every XML field in the Excel Templates.
 
-> *This page is dedicated to the PARTIAL Excel File Converter.* If you need to convert every XML field, please see the [Excel Converter API](Excel-Converter).
+> *This page is dedicated to the PARTIAL Spreadsheet File Converter.* If you need to convert every XML field, please see the [Spreadsheet Converter API](tool-Spreadsheet-Converter).
 
-IBM Food Trust&trade; (IFT) **Excel File Converter** converts Microsoft&reg; Excel&reg; files into JSON format for submission to [IFT XML Generator](tool-XML-Generator). Used together, the tools enable you to easily generate valid IFT messages from Excel files. Two endpoints are provided&mdash;one for generating single messages, and one for generating a logical sequence of supply chain messages (scenario).
+IBM Food Trust&trade; (IFT) **Spreadsheet File Converter** converts Microsoft&reg; Excel&reg; files into JSON format for submission to [IFT XML Generator](tool-XML-Generator). Used together, the tools enable you to easily generate valid IFT messages from Excel files. Two endpoints are provided&mdash;one for generating single messages, and one for generating a logical sequence of supply chain messages (scenario).
 
 To start, download a sample Excel spreadsheet (see below) and review the worksheets and the layout required by Excel File Converter. For either a single message or a scenario, your input file will contain two worksheets&mdash;one for locations and one for products. Together, these two worksheets consist of your **Master Data**, and provide a single source of attributes and values for easy reuse. The worksheets contain drop-down lists to easily select values that Excel File Converter requires. 
 

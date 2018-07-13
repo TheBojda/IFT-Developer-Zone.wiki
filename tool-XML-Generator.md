@@ -9,7 +9,7 @@
 ## Overview
 IBM Food Trust (IFT) XML Generator converts JSON objects into valid XML files for uploading to IFT object storage. XML Generator can create single event XML files, and XML scenarios, which are groups of messages that represent logical supply chain processes. 
 
-Microsoft&reg; Excel files can be submitted to the [Excel File Converter API](tool-excel-converter), which returns them as  JSON Objects for conversion to XML. For details on uploading data to IFT (integration environment), refer to [submitting a message to IFT](how-to-upload-data-to-IFT).
+Microsoft&reg; Excel files can be submitted to the [Basic Excel Converter API](Basic-Excel-Converter), which returns them as  JSON Objects for conversion to XML. For details on uploading data to IFT (integration environment), refer to [submitting a message to IFT](how-to-upload-data-to-IFT).
 
 **Attention**: To comply with data privacy laws, **NO** data that personally identifies an individual can be submitted to IBM Food Trust.
 
