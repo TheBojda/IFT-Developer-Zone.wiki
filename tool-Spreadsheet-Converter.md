@@ -19,41 +19,61 @@ IBM Food Trust&trade; (IFT) **Spreadsheet Converter** converts Microsoft&reg; Ex
 
 To start, download a sample Excel spreadsheet (see below) and review the worksheets and the layout required by Excel File Converter. Your input file may contain multiple worksheets&mdash; including one for locations and one for products. Together, these two worksheets consist of your **Master Data**, and provide a single source of attributes and values for easy reuse. The worksheets contain drop-down lists to easily select values that Excel File Converter requires. 
 
-## Sample Files
+## Sample Spreadsheets
 
-* Single event samples:
-    * [Aggregation](files/excel_converter/samples/single_event/Aggregation.xlsx)
-    * [Disaggregation](files/excel_converter/samples/single_event/Disaggregation.xlsx)
-    * [Commission](files/excel_converter/samples/single_event/Commission.xlsx)
-    * [Decommission](files/excel_converter/samples/single_event/Decommission.xlsx)
-    * [Despatch Advice](files/excel_converter/samples/single_event/DespatchAdvice.xlsx)
-    * [Master Item](files/excel_converter/samples/single_event/Item.xlsx)
-    * [Master Facility](files/excel_converter/samples/single_event/Facility.xlsx)
-    * [Observation](files/excel_converter/samples/single_event/Observation.xlsx)
-    * [Purchase Order](files/excel_converter/samples/single_event/PurchaseOrder.xlsx)
-    * [Transformation](files/excel_converter/samples/single_event/Transformation.xlsx)
-    * [Receive Advice](files/excel_converter/samples/single_event/ReceiveAdvice.xlsx)
+* [Aggregation](files/spreadsheet_converter/samples/Aggregation.xlsx)
+* [Commission](files/spreadsheet_converter/samples/Commission.xlsx)
+* [Decommission](files/spreadsheet_converter/samples/Decommission.xlsx)
+* [Despatch Advice](files/spreadsheet_converter/samples/DespatchAdvice.xlsx)
+* [Disaggregation](files/spreadsheet_converter/samples/Disaggregation.xlsx)
+* [Master Facility](files/spreadsheet_converter/samples/Facility.xlsx)
+* [Master Item](files/spreadsheet_converter/samples/Item.xlsx)
+* [Observation](files/spreadsheet_converter/samples/Observation.xlsx)
+* [Payload](files/spreadsheet_converter/samples/Payload.xlsx)
+* [Purchase Order](files/spreadsheet_converter/samples/PurchaseOrder.xlsx)
+* [Receive Advice](files/spreadsheet_converter/samples/ReceiveAdvice.xlsx)
+* [Transformation](files/spreadsheet_converter/samples/Transformation.xlsx)
 
 
+## Empty Spreadsheet Templates
+
+To use the templates simply double-click to open the file and select `File -> Save As` and select `Excel Workbook (.xslx)` as the extension.
+
+* [Aggregation](files/spreadsheet_converter/templates/Aggregation.xltx)
+* [Commission](files/spreadsheet_converter/templates/Commission.xltx)
+* [Decommission](files/spreadsheet_converter/templates/Decommission.xltx)
+* [Despatch Advice](files/spreadsheet_converter/templates/DespatchAdvice.xltx)
+* [Disaggregation](files/spreadsheet_converter/templates/Disaggregation.xltx)
+* [Master Facility](files/spreadsheet_converter/templates/Facility.xltx)
+* [Master Item](files/spreadsheet_converter/templates/Item.xltx)
+* [Observation](files/spreadsheet_converter/templates/Observation.xltx)
+* [Payload](files/spreadsheet_converter/templates/Payload.xltx)
+* [Purchase Order](files/spreadsheet_converter/templates/PurchaseOrder.xltx)
+* [Receive Advice](files/spreadsheet_converter/templates/ReceiveAdvice.xltx)
+* [Transformation](files/spreadsheet_converter/templates/Transformation.xltx)
+
+## Entitlement Mode
+
+All spreadsheets have an Entitlement Mode worksheet which lets you change the default data access control level.  
+
+To change the default entitlement mode select a new value from the dropdown.  This entitlement mode applies to the entire XML that is generated from a spreadsheet.  
+
+A mode of "none" indicates that an entitlement will not be applied to the generated XML.  When the XML is submitted to IFT Connector without an entitlement mode, the default entitlement is applied.
+
+Please see [data entitlement and access control](Data-Entitlement-and-Access-Control) to learn about Data Entitlement and default access control levels please visit our Documentation section.
+
+Note:  The Data Entitlement documentation discusses setting the entitlement mode via an IFT-Entitlement-Mode header when submitting the XML to IFT Connector.  This takes precedence over setting the entitlement mode in the spreadsheet. 
 
 ## Usage
-
-> Please check out our How-To section for a walkthrough of [how to populate the Excel files](how-to-use-excel-templates) with data.
-
-Once you become comfortable with the input file format, modify your downloaded sample (or create it programmatically) and submit it to Excel File Converter. If you have multiple single events to convert to XML, simply enter the additional events on their corresponding worksheets and submit them to the tool:
-
-For details on uploading data to IFT (integration environment), refer to [submitting a message to IFT](how-to-upload-data-to-IFT).
+Once you become comfortable with the input file format, modify your downloaded sample (or create it programmatically) and submit it to Excel File Converter. If you have multiple single events to convert to XML, simply enter the additional events on their corresponding worksheets and submit them to the API.
 
 **Attention**: To comply with data privacy laws, **NO** data that personally identifies an individual can be submitted to IBM Food Trust.
 
-
 ## Swagger
-tk
-The [Excel File Converter API](https://ift-converter.mybluemix.net/swagger-ui.html#!/Convert/convertFileUsingPOST) is available on Swagger.
+The [Spreadsheet Converter API](https://food.bluemix-test.net/ift/api/converter/swagger-ui.html#!/Convert32Spread32Sheets/bulkUploadUsingPOST) is available on Swagger.
 
 ### Endpoint Prerequisite
-tk
-To submit data to an [Excel File Converter](https://ift-converter.mybluemix.net/swagger-ui.html#!/Convert/convertFileUsingPOST) endpoint, you must include the following Authorization Header:
+To submit data, you must include the following Authorization Header:
 
 | Header | Value |
 | --- | --- |
@@ -61,16 +81,8 @@ To submit data to an [Excel File Converter](https://ift-converter.mybluemix.net/
 
 **Note**: If necessary, refer to the details on [obtaining a valid authentication token](how-to-get-auth-token).
 
-## Single Event Endpoint
-
-To convert one or more single messages to XML, call the following endpoint:
-
-| HTTP Method| Endpoint | Purpose |
-| --- | --- | --- |
-| POST | /fs/bulkupload/v1/upload | Accepts an Excel file representations of a single events, and returns XML|
-
 ## API Responses
-One of three responses is typically returned by calling an **Excel File Converter API** endpoint:
+One of three responses is typically returned by calling an **Spreadsheet Converter API** endpoint:
 
 | Response | Meaning |
 | --- | ---|
@@ -83,33 +95,28 @@ One of three responses is typically returned by calling an **Excel File Converte
 
 **400: Bad Data** - Indicates a problem with the submitted data, with a detailed description.
 
-Any warnings and/or errors are returned in the response body as an array of messages. Here is an example:
+All errors are returned in the response body separated by a new line. Here is an example with multiple errors:
 ```
-{
-  "message": "Conversion Error: Violations to format found.",
-  "errors": [
-    "Sheet<Products> has invalid Company Prefix and GTIN pairs (Indicator.CompanyPrefix.ItemRef): [[ABC, product-123]]."
-  ]
-}
+<BadRequestResponse>
+  <message>
+    [Aggregations][2, 9]: BizTransaction may not be null when associated BizTransaction Type is populated.
+    [Aggregations][2, 11]: Trade Item Description may not be null when associated fields are populated.
+  Aggregation starting with Event ID urn:uuid:6926712e-599f-4c4e-b6e9-8dd888c906bd must have a Trade Item Description populated with Lot and/or Serial populated.</message>
+</BadRequestResponse>
 ```
-
-| Warnings (non-fatal) | Description | Message Format |
-| --- | --- | --- |
-| duplicate header | A worksheet contains multiple copies of header entries (columns) | `Sheet <sheet_name> contains duplicate header(s) <header_names>. Only the last field will be used.` |
-
 
 | Errors (fatal) | Description | Message Format |
 | --- | --- | --- |
-| Excess Sheets | The workbook contains too many sheets | `Generation of type <message_type> only expects sheets <sheet_names>, but found excess sheets <sheet_names>.` |
-| Missing Sheet | The workbook is missing a required worksheet | `Missing Sheet <sheet_name>` |
-| Missing Header | A worksheet is missing a header entry (column) | `Sheet <sheet_name> missing header(s) <header_names>` |
-| Duplicate Required Header | A worksheet contains multiple copies of required header entries (columns) | `Sheet <sheet_name> contains duplicate required header(s) <header_names>` |
-| Invalid Company Prefix | Error with either the company prefix and/or the GTIN (see [IFT Solution Errors](api-IFT-Error-Messages) for formatting guidelines) | `Sheet<sheet_names> has invalid Company Prefix and GTIN pairs (Indicator.CompanyPrefix.ItemRef): [<company_prefix>,<GTIN>].` |
-| Duplicate Event Ids | Duplicate event identifiers were found | `Sheet <sheet_name> contains duplicate event ids <id_list>` |
-| Missing Field | The row specified is missing a value | `Sheet<sheet_name> row<row_name> missing values <values>` |
+| Unrecognized Workbook | IFT Converter is unable to recognize the workbook format | `Uploaded File Error: Could not recognize Spread Sheet Format.` |
+| Missing Sheets | The workbook is missing a required worksheet | `The following required sheets are missing. [sheet_names]` |
+| Unrecognized Sheets | The workbook is missing a required worksheet | `The following sheets are not recognized. [sheet_names]` |
+| Missing Header | A worksheet is missing a header entry (column) | `<sheet_name> sheet has missing headers [header_names]` |
+| Missing Field | The sheet specified is missing a value | `[sheet_name][row, column]: <column_name> may not be null.` |
+| Two Missing Fields | The sheet specified requires that at least one of two values must be populated | `[sheet_name][row, column]: <column_name_1> and <column_name_2> may not both be null.` |
+| Multiple Missing Fields | The sheet specified requires multiple associated values must be populated | `<sheet_name> starting with <primary_key_column> <primary_key_column> must have a <column_name_1> populated with <column_name_2> and/or <column_name_3>.` |
 
 ***
 
 ## Next Steps
 
-Once you have successfully converted your Excel data to XML, you will submit the returned XML files to [IFT Connector](how-to-upload-data-to-IFT) for ingestion into the system.
+Once you have successfully converted your spreadsheet data to XML, you will submit the returned XML files to [IFT Connector](how-to-upload-data-to-IFT) for ingestion into the system.
