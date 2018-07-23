@@ -2,7 +2,8 @@
 
 **Contents:**
 1. [Overview](#overview)
-1. [Sample Files](#sample-files)
+1. [Sample Spreadsheets](#sample-spreadsheets)
+1. [Empty Spreadsheet Templates](#empty-spreadsheet-templates)
 1. [Usage](#usage)
 1. [Swagger API](#swagger)
 1. [API Responses](#api-responses)
