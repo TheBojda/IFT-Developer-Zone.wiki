@@ -23,6 +23,12 @@
       <epc>urn:ibm:ift:product:serial:obj:0614141000000.107346.2016</epc>
     </epcList>
     <!--Optional: List of epcs with which this payload is associated.-->
+    <locationList>
+      <!--Location elements of type: EPC-SGLN or IFT location-with-extension -->
+      <location>urn:epc:id:sgln:0614141.00777.0</location>
+      <location>urn:ibm:ift:location:extension:loc:1234567890123.store-123.toy-department</location>
+    </locationList>
+    <!--Optional: List of locations with which this payload is associated.-->
     <payload>string</payload>
     <!--Mandatory: String-encoded payload.-->
   </payloadMessage>
