@@ -10,6 +10,7 @@
         1. [Code Sample](Code-Sample-for-creating-a-signature-header)
     1. [IFT Message Codes](doc-IFT-Message-Codes)
     1. [IFT Updates](doc-IFT-Updates)
+    1. [Getting Started Checklist](doc-Onboarding-Checklist)
 
 1. **[APIs](APIs)**
     1. [IFT Error Messages](api-IFT-Error-Messages)
