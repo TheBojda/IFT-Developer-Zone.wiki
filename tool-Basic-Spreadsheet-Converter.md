@@ -4,6 +4,7 @@
 1. [Overview](#overview)
 1. [Sample Files](#sample-files)
 1. [Empty Template Files](#empty-template-files)
+1. [Entitlement Mode](#entitlement-mode)
 1. [Usage](#usage)
 1. [Swagger API](#swagger)
 1. [API Responses](#api-responses)
@@ -42,23 +43,33 @@ To use the templates simply double-click to open the file and select `File -> Sa
     * [Receive Advice](files/basic_excel_converter/templates/single_event/IFT_ReceiveAdvice_Template.xltx)
     * [EPCIS Events](files/basic_excel_converter/templates/single_event/IFT_Events_Template.xltx)
 
+## Entitlement Mode
+
+All spreadsheets have an Entitlement Mode dropdown which lets you change the default data access control level.  
+
+To change the default entitlement mode select a new value from the dropdown.  This entitlement mode applies to the entire XML that is generated from a spreadsheet.  
+
+Please see [data entitlement and access control](Data-Entitlement-and-Access-Control) to learn about Data Entitlement and default access control levels please visit our Documentation section.
+
+Note:  The Data Entitlement documentation discusses setting the entitlement mode via an IFT-Entitlement-Mode header when submitting the XML to IFT Connector.  This takes precedence over setting the entitlement mode in the spreadsheet. 
+
 ## Usage
 
 > Please check out our How-To section for a walkthrough of [how to populate the Excel files](how-to-use-excel-templates) with data.
 
-Once you become comfortable with the input file format, you can either modify your downloaded sample (or create it programmatically) and submit it to Excel File Converter. If you have multiple single events to convert to JSON, simply enter the additional events on their corresponding worksheets and submit them to the tool:
+Once you become comfortable with the input file format, you can either modify your downloaded sample (or create it programmatically) and submit it to the Spreadsheet File Converter. If you have multiple single events to convert to JSON, simply enter the additional events on their corresponding worksheets and submit them to the tool:
 
 For details on uploading data to IFT (integration environment), refer to [submitting a message to IFT](how-to-upload-data-to-IFT).
 
 **Attention**: To comply with data privacy laws, **NO** data that personally identifies an individual can be submitted to IBM Food Trust.
 
-**NOTE**: To submit JSON produced by Excel File Converter to XML Generator, you must set the strict mode header (X-Strict-Mode) to `false`, as described in the [XML Generator Usage](tool-XML-Generator#usage) documentation.
+**NOTE**: To submit JSON produced by the Spreadsheet File Converter to XML Generator, you must set the strict mode header (X-Strict-Mode) to `false`, as described in the [XML Generator Usage](tool-XML-Generator#usage) documentation.
 
 ## Swagger
-The [Excel File Converter API](https://ift-converter.mybluemix.net/swagger-ui.html#!/Convert/convertFileUsingPOST) is available on Swagger.
+The [Spreadsheet File Converter API](https://ift-converter.mybluemix.net/swagger-ui.html#!/Convert/convertFileUsingPOST) is available on Swagger.
 
 ### Endpoint Prerequisite
-To submit data to an [Excel File Converter](https://ift-converter.mybluemix.net/swagger-ui.html#!/Convert/convertFileUsingPOST) endpoint, you must include the following Authorization Header:
+To submit data to an [Spreadsheet File Converter](https://ift-converter.mybluemix.net/swagger-ui.html#!/Convert/convertFileUsingPOST) endpoint, you must include the following Authorization Header:
 
 | Header | Value |
 | --- | --- |
@@ -75,12 +86,12 @@ To convert one or more single messages to JSON, call the following endpoint:
 | POST | /fs/scenario/converter/v1/excelSingles | Accepts one or more Excel file representations of single events, and returns JSON for XML Generator|
 
 ## API Responses
-One of three responses is typically returned by calling an **Excel File Converter API** endpoint:
+One of three responses is typically returned by calling an **Spreadsheet File Converter API** endpoint:
 
 | Response | Meaning |
 | --- | ---|
 | 200 | Success|
-| 400 | Error in Excel File |
+| 400 | Error in Spreadsheet File |
 | 401 | User Unauthorized |
 
 ### Error Messages
@@ -117,4 +128,4 @@ Any warnings and/or errors are returned in the response body as an array of mess
 
 ## Next Steps
 
-Once you have successfully converted your Excel data to JSON, you will submit the returned JSON files to [XML Generator](tool-XML-Generator) for conversion to XML.
+Once you have successfully converted your Spreadsheet data to JSON, you will submit the returned JSON files to [XML Generator](tool-XML-Generator) for conversion to XML.

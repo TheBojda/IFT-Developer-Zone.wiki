@@ -18,7 +18,7 @@
 
 IBM Food Trust&trade; (IFT) **Spreadsheet Converter** converts Microsoft&reg; Excel&reg; files into XML format for submission to [IFT Connector](how-to-upload-data-to-IFT). This tool enables you to easily generate valid IFT messages from Excel files. 
 
-To start, download a sample Excel spreadsheet (see below) and review the worksheets and the layout required by Excel File Converter. Your input file may contain multiple worksheets&mdash; including one for locations and one for products. Together, these two worksheets consist of your **Master Data**, and provide a single source of attributes and values for easy reuse. The worksheets contain drop-down lists to easily select values that Excel File Converter requires. 
+To start, download a sample Excel spreadsheet (see below) and review the worksheets and the layout required by the Spreadsheet File Converter. Your input file may contain multiple worksheets&mdash; including one for locations and one for products. Together, these two worksheets consist of your **Master Data**, and provide a single source of attributes and values for easy reuse. The worksheets contain drop-down lists to easily select values that the Spreadsheet File Converter requires. 
 
 ## Sample Spreadsheets
 
@@ -66,12 +66,12 @@ Please see [data entitlement and access control](Data-Entitlement-and-Access-Con
 Note:  The Data Entitlement documentation discusses setting the entitlement mode via an IFT-Entitlement-Mode header when submitting the XML to IFT Connector.  This takes precedence over setting the entitlement mode in the spreadsheet. 
 
 ## Usage
-Once you become comfortable with the input file format, modify your downloaded sample (or create it programmatically) and submit it to Excel File Converter. If you have multiple single events to convert to XML, simply enter the additional events on their corresponding worksheets and submit them to the API.
+Once you become comfortable with the input file format, modify your downloaded sample (or create it programmatically) and submit it to the Spreadsheet File Converter. If you have multiple single events to convert to XML, simply enter the additional events on their corresponding worksheets and submit them to the API.
 
 **Attention**: To comply with data privacy laws, **NO** data that personally identifies an individual can be submitted to IBM Food Trust.
 
 ## Swagger
-The [Spreadsheet Converter API](https://food.bluemix-test.net/ift/api/converter/swagger-ui.html#!/Convert32Spread32Sheets/bulkUploadUsingPOST) is available on Swagger.
+The [Spreadsheet Converter API](https://food.ibm.com/ift/api/converter/swagger-ui.html) is available on Swagger.
 
 ### Endpoint Prerequisite
 To submit data, you must include the following Authorization Header:
@@ -88,7 +88,7 @@ One of three responses is typically returned by calling an **Spreadsheet Convert
 | Response | Meaning |
 | --- | ---|
 | 200 | Success|
-| 400 | Error in Excel File |
+| 400 | Error in Spreadsheet File |
 | 401 | User Unauthorized |
 
 ### Error Messages
