@@ -3,9 +3,9 @@
 When posting data to an IBM Food Trust&trade; endpoint you may receive an error indicating a supplied id value does not match the expected IFT or GS1 identifier patterns.
 
 ```
-<ValidationException>
-      <message>EPCISBody.eventList.aggregationEvents[0].parentID: Type must match one of the following patterns: [EPC_SSCC, EPC_SGTIN, FTLPN, SSCC_LA, SFTPI].  Visit this url to look up the pattern error codes. https://github.com/IBM/IFT-Developer-Zone/wiki/api-IFT-Error-Messages</message>
-</ValidationException>
+{
+  "message": "EPCISBody.eventList.aggregationEvents[0].parentID: Type must match one of the following patterns: [EPC_SSCC, EPC_SGTIN, FTLPN, SSCC_LA, SFTPI].  Visit this url to look up the pattern error codes. https://github.com/IBM/IFT-Developer-Zone/wiki/api-IFT-Error-Messages"
+}
 ```
 
 You can use the following table to reference the accepted pattern codes specified in the error.
