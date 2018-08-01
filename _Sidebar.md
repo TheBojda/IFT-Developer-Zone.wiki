@@ -22,9 +22,7 @@
     3. [XML Generator](tool-XML-Generator)
 
 1. **How-Tos**
-    1. How do I get an authorization token for system users?
-        1. [Version for prior to May 1, 2018](OLD_how-to-get-auth-token)
-        1. [Version for post May 1, 2018](How-To-Get-an-Authentication-Token-for-System-Users)
+    1. [How do I get an authentication token for system users?](How-To-Get-an-Authentication-Token-for-System-Users)
             1. [Java Code Sample](How-To-Get-an-Authentication-Token-for-System-Users-Java-Code-Sample)
             1. [Type Script Code Sample](How-To-Get-an-Authentication-Token-for-System-Users-Typescript-Code-Sample)
     1. [How to submit a message to production with an authorization token](how-to-upload-data-to-IFT)
