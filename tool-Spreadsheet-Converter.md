@@ -11,12 +11,7 @@
 
 ## Overview
 
-> There are two APIs available for natively converting Microsoft Excel files for IBM Food Trust -- a "basic" and a "full" converter. The main differences between the two is that one only requires the bare minimum amount of fields to generate the data into JSON, while the other allows for *_every_* XML field to be defined and converts directly to XML.
-> <br/><br/> *_Why are there two?_* <br/>The basic API was developed first as a tool to help users become familiar with the IBM Food Trust Messages. Over time the need arose to provide a capability for users to submit all data fields via Excel spreadsheets.
-
-> *This page is dedicated to the Spreadsheet Converter.* If you need to the basic converter, please see the [Basic Spreadsheet Converter API](tool-Basic-spreadsheet-Converter).
-
-IBM Food Trust&trade; **Spreadsheet Converter** converts Microsoft&reg; Excel&reg; files into XML format for submission to the [IBM Food Trust API](how-to-upload-data-to-IBMFoodTrust). This tool enables you to easily generate valid IBM Food Trust messages from Excel files. 
+IBM Food Trust&trade; **Spreadsheet Converter** converts Microsoft&reg; Excel&reg; files into XML format for submission to the [IBM Food Trust API](how-to-upload-data-to-IBMFoodTrust). This tool enables you to easily generate valid IBM Food Trust messages from Excel files. A more basic version of conversion is availble which converts Microsoft&reg; Excel&reg; files into a JSON format that can then be sent to the [XML Generator Tool](tool-XML-Generator).
 
 To start, download a sample Excel spreadsheet (see below) and review the worksheets and the layout required by the Spreadsheet File Converter. Your input file may contain multiple worksheets&mdash; including one for locations and one for products. Together, these two worksheets consist of your **Master Data**, and provide a single source of attributes and values for easy reuse. The worksheets contain drop-down lists to easily select values that the Spreadsheet File Converter requires. 
 

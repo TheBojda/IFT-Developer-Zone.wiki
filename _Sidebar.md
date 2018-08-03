@@ -16,10 +16,9 @@
     1. [IBM Food Trust Error Messages](api-Error-Messages)
 
 3. **Tools**
-    1. [Basic Spreadsheet Converter](tool-Basic-Spreadsheet-Converter)
-    2. [Spreadsheet Converter](tool-Spreadsheet-Converter)
-    3. [Validator](tool-Validator)
-    4. [XML Generator](tool-XML-Generator)
+    1. [Spreadsheet Converter](tool-Spreadsheet-Converter)
+    1. [Validator](tool-Validator)
+    1. [XML Generator](tool-XML-Generator)
 
 4. **3rd Party Connections**
     1. SAP Connector **(Post Q1)**
