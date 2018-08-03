@@ -40,7 +40,7 @@
             <!-- Despatch Advice Number: The format for this is urn:epcglobal:cbv:bt:<gln>:<ra-number>
                  where <gln> is the "shipTo" GLN (below) AND  <ra-number> should NOT contain a ":" character.  
                  Reference: https://www.gs1.org/sites/default/files/docs/epc/CBV-Standard-1-2-1-r-2017-05-05.pdf  [Section 8.5.2] -->
-            <!-- IFT Transaction ID format: urn:ibm:ift:bt:<Company Prefix>.<Location Reference>.<Transaction Id>-->
+            <!-- IBM Food Trust Transaction ID format: urn:ibm:ift:bt:<Company Prefix>.<Location Reference>.<Transaction Id>-->
             <!-- where <Company Prefix>.<Location Reference> are for the "shipTo" location-->
         </receivingAdviceIdentification>
         <receivingDateTime>2011-04-13T14:58:56.591Z</receivingDateTime>
@@ -80,8 +80,8 @@
             <!--"PE"=pallet, modular-->
             <logisticUnitIdentification>
                 <sscc>409876506700001010</sscc>
-                <!--MANDATORY: Pallet SSCC or IFT logistic unit ID.-->
-                <!--IFT logistic unit ID: urn:ibm:ift:lpn:obj:<Company Prefix>.<Serial Reference>-->
+                <!--MANDATORY: Pallet SSCC or IBM Food Trust logistic unit ID.-->
+                <!--IBM Food Trust logistic unit ID: urn:ibm:ift:lpn:obj:<Company Prefix>.<Serial Reference>-->
             </logisticUnitIdentification>
             <receivingAdviceLineItem>
                 <lineItemNumber>1</lineItemNumber>

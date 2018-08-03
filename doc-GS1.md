@@ -2,20 +2,19 @@
 
 [Global Standards One (GS1)](https://www.gs1.org) is a not-for-profit global business organization that develops and maintains standards and services for supply chain participants. GS1 standards enable businesses that use divergent processes and procedures to interact and transact with clarity and efficiency. 
 
-GS1 provides a method for registering identifiers for company prefixes, locations, and products. Each registered identifier is a unique ID (UUID) that can be used on any supply chain, worldwide. The following list of [IFT GS1 Identifier Types](#ift-gs1-identifier-types) are commonly used in IBM Food Trust&trade; (IFT); a [complete list of GS1 ID types](https://www.gs1.org/id-keys) is available on the GS1 site.
+GS1 provides a method for registering identifiers for company prefixes, locations, and products. Each registered identifier is a unique ID (UUID) that can be used on any supply chain, worldwide. The following list of [GS1 Identifier Types](#gs1-identifier-types) are commonly used in IBM Food Trust&trade;. A complete list of [GS1 ID types](https://www.gs1.org/id-keys) is available on the GS1 site.
 
-## IFT GS1 Identifier Types
+## GS1 Identifier Types
 
 | Identifier | Description | Examples |
 | --- | --- | --- |
 | GTIN | Global Trade Item Number (products and services) | Milk, mangoes, tomatoes |
 | GLN | Global Location Number (parties and locations) | Businesses, warehouses, retail stores |
-| SGLN | GLN with or without an EPC Extension | Grocery deli department |
 | SSCC | Serial Shipping Container Code or Logistics units | Pallets, containers |
 
 ## GS1 URNs
 
-As shown in Table 1, IBM Food Trust&trade; uses GS1 URNs, which follow the [GS1 Tag Data Standard](https://www.gs1.org/sites/default/files/docs/epc/TDS_1_9_Standard.pdf):
+As shown in Table 1, IBM Food Trust uses GS1 URNs, which follow the [GS1 Tag Data Standard](https://www.gs1.org/sites/default/files/docs/epc/TDS_1_9_Standard.pdf):
  
     Table 1. GS1 URNs
 

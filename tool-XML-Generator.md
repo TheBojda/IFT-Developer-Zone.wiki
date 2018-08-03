@@ -7,14 +7,48 @@
 1. [API Responses](#api-responses)
 
 ## Overview
-IBM Food Trust (IFT) XML Generator converts JSON objects into valid XML files for uploading to IFT object storage. XML Generator can create single event XML files, and XML scenarios, which are groups of messages that represent logical supply chain processes. 
+IBM Food Trust XML Generator converts JSON objects into valid XML files for uploading to IBM Food Trust object storage. XML Generator can create single event XML files, and XML scenarios, which are groups of messages that represent logical supply chain processes. 
 
-Microsoft&reg; Excel files can be submitted to the [Basic Excel Converter API](Basic-Excel-Converter), which returns them as  JSON Objects for conversion to XML. For details on uploading data to IFT (integration environment), refer to [submitting a message to IFT](how-to-upload-data-to-IFT).
+Microsoft&reg; Excel files can be submitted to the [Basic Excel Converter API](tool-Basic-Spreadsheet-Converter), which returns them as  JSON Objects for conversion to XML. For details on uploading data to IBM Food Trust (integration environment), refer to [submitting a message to IBM Food Trust](how-to-upload-data-to-IBMFoodTrust).
 
 **Attention**: To comply with data privacy laws, **NO** data that personally identifies an individual can be submitted to IBM Food Trust.
 
+## Entitlement Mode
+
+All JSON submitted to the endpoints (excluding the scenario endpoint) may contain an optional metadata node where entitlement mode defaults can be overwritten.
+
+JSON with a specified entitlement mode will generate XML with metadata/entitlement mode.  When the XML is submitted to the IBM Food Trust API without an entitlement mode, the default entitlement is applied.
+
+Please see [data entitlement and access control](Data-Entitlement-and-Access-Control) to learn about Data Entitlement and default access control levels please visit our Documentation section.
+
+Note:  The Data Entitlement documentation discusses setting the entitlement mode via an IFT-Entitlement-Mode header when submitting the XML to the IBM Food Trust API.  This takes precedence over setting the entitlement mode in JSON or XML.
+
+Example JSON with Entitlement Mode:
+```
+  {
+    "metaData" : {
+      "entitlementMode" : "open"
+    },
+    "party" : [ {
+      "isPartyActive" : true,
+      "registeringParty" : "1111112222224",
+      "gln" : "1111112222224",
+      "partyAddress" : {
+        "city" : "Newberry Springs",
+        "name" : "Bobs Farm House"
+      },
+      "partyRole" : [ {
+        "partyName" : "Bobs Farm House",
+        "partyRoleCode" : {
+          "value" : "FARM"
+        }
+      } ]
+    } ]
+  }
+``` 
+
 ## Usage
-To submit JSON to the [**XML Generator API**](https://fs-xml-generator.mybluemix.net/swagger-ui.html), the user must be registered and authenticated to the IBM Food Trust solution. The user must also [obtain a valid IFT Authentication token](how-to-get-auth-token) prior to submitting JSON to the XML Generator API.
+To submit JSON to the [**XML Generator API**](https://fs-xml-generator.mybluemix.net/swagger-ui.html), the user must be registered and authenticated to the IBM Food Trust solution. The user must also [obtain a valid IBM Food Trust Authentication token](How-To-Get-an-Authentication-Token-for-System-Users) prior to submitting JSON to the XML Generator API.
 
 **Authorization Header**
 
@@ -58,7 +92,7 @@ The [IBM Food Trust XML Generator API](https://fs-xml-generator.mybluemix.net/sw
 
 
 ## API Responses
-One of three responses is typically returned by calling an **[XML Generator API](#swagger)** endpoint:
+One of three responses is typically returned by calling an **[XML Generator API](#swagger-api)** endpoint:
 
 | Response | Meaning |
 | --- | ---|
@@ -71,4 +105,4 @@ One of three responses is typically returned by calling an **[XML Generator API]
 
 **400: Bad Data** - Indicates a problem with the submitted data, with a detailed description.
 
-For additional error messages, refer to [IFT Error Messages](api-IFT-Error-Messages).
+For additional error messages, refer to [IBM Food Trust Error Messages](api-Error-Messages).

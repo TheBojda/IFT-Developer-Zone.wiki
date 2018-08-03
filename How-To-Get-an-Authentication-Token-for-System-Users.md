@@ -203,5 +203,5 @@ Example Response:
 
 ## Next Steps
 
-Please visit [How To upload data](how-to-upload-data-to-IFT) for details on how to specify the Service token in API calls to IBM Food Trust.
+Please visit [How To upload data](how-to-upload-data-to-IBMFoodTrust) for details on how to specify the Service token in API calls to IBM Food Trust.
 

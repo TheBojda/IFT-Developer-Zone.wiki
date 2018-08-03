@@ -1,4 +1,4 @@
-# IBM Food Trust&trade; (IFT) Error Messages
+# IBM Food Trust&trade; Error Messages
 **Message**:
 `{
   "message": "The processing instruction target matching \"[xX][mM][lL]\" is not allowed."

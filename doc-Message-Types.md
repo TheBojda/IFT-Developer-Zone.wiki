@@ -1,8 +1,8 @@
 # IBM Food Trust&trade; Message Types
 
-To enable supply chain tracking and tracing, the IBM Food Trust&trade; (IFT) solution leverages several message (data) types. Each data type is an XML message in a unique format, derived from GS1 standards.
+To enable supply chain tracking and tracing, the IBM Food Trust&trade; solution leverages several message (data) types. Each data type is an XML message in a unique format, derived from GS1 standards.
 
-With the exception of Facility Certificates, each message uploaded to IFT must be in the supported XML format for its data type. The following data types are implemented by the IFT solution:
+With the exception of Facility Certificates, each message uploaded to IBM Food Trust must be in the supported XML format for its data type. The following data types are implemented by the IBM Food Trust solution:
 
 1. [Master Data](#master-data)
 1. [Business Transactions](#business-transactions)
@@ -15,7 +15,7 @@ These data types, and their associated message types, are explained in the follo
 
 ## Master Data
 
-**Master Data** describes organization facility locations (GLNs or IFT Facility IDs) and trade items (GTINs or IFT Product IDs), and are expected to be largely static. **Three types of Master Data** are supported by IFT (Figure 1):
+**Master Data** describes organization facility locations (GLNs or IBM Food Trust Facility IDs) and trade items (GTINs or IBM Food Trust Product IDs), and are expected to be largely static. **Three types of Master Data** are supported by IBM Food Trust (Figure 1):
 
     Figure 1. Master Data Types  
 
@@ -34,28 +34,28 @@ Master Data Type | Message Type | Sample XML Message
 
 ### Master Facility Data
 
-The **Master Facility Data** XML message type is derived from the GS1 Basic Party Registration XML message type, and describes facility information in IFT.
+The **Master Facility Data** XML message type is derived from the GS1 Basic Party Registration XML message type, and describes facility information in IBM Food Trust.
 
 Master Facility Data is generally uploaded by a facility representative, and consists of the following data points:  
 
-- Facility GLN (Global Location Number) or IFT Facility ID
+- Facility GLN (Global Location Number) or IBM Food Trust Facility ID
 - Facility Address (physical)
 - Facility Type (e.g. farm, warehouse)
 
 ### Master Item Data
 
-The **Master Item Data** XML message type is derived from the GS1 Item Data Notification XML message type, and is used for registering trade items (products) in IFT.
+The **Master Item Data** XML message type is derived from the GS1 Item Data Notification XML message type, and is used for registering trade items (products) in IBM Food Trust.
 
-Master Item Data is class-level master data corresponding to a GTIN (Global Trade Item Number) or IFT Product ID, is generally uploaded by the creator of the trade item in IFT, and consists of the following data points:
+Master Item Data is class-level master data corresponding to a GTIN (Global Trade Item Number) or IBM Food Trust Product ID, is generally uploaded by the creator of the trade item in IBM Food Trust, and consists of the following data points:
 
 - Text description
-- GTIN (or IFT Product ID)
+- GTIN (or IBM Food Trust Product ID)
 - SKU (Stock Keeping Unit)
 
 
 ### Instance/Lot Master Data (ILMD)
 
-**Instance/Lot Master Data (ILMD)** has no message type specific to IFT, unlike Master Facility Data and Master Item Data. For ILMD, IFT uses **[EPCIS Commission](#commission)** and **[EPCIS Transformation](#transformation)** events (i.e. events that lead to the creation of an object), with optional ILMD fields.
+**Instance/Lot Master Data (ILMD)** has no message type specific to IBM Food Trust, unlike Master Facility Data and Master Item Data. For ILMD, IBM Food Trust uses **[EPCIS Commission](#commission)** and **[EPCIS Transformation](#transformation)** events (i.e. events that lead to the creation of an object), with optional ILMD fields.
 
 Instance/Lot Master Data (ILMD) is Master Data corresponding to a specific item lot or item instance, and includes the following data:
 
@@ -69,7 +69,7 @@ When a specific item lot is defined on the network, an LGTIN (GTIN with a preced
 
 ## Business Transactions
 
-Three types of business transactions are recognized by IFT (Figure 2):
+Three types of business transactions are recognized by IBM Food Trust (Figure 2):
 
     Figure 2. Business Transaction Types
 
@@ -87,13 +87,13 @@ Business Transaction Data Type | Message Type | Sample XML Message
 
 ### Purchase Order (PO)
 
-The **Purchase Order (PO)** XML message type corresponds to the GS1 Order XML message type, and describes a specific trade item transaction in IFT.
+The **Purchase Order (PO)** XML message type corresponds to the GS1 Order XML message type, and describes a specific trade item transaction in IBM Food Trust.
 
 Purchase Order Data is generally uploaded by the seller, and includes the following data points:  
 
-- Buyer GLN (or IFT Facility ID)
-- Receiving Facility GLN (or IFT Facility ID)
-- Trade Item GTINs (or IFT Product IDs) and Quantities 
+- Buyer GLN (or IBM Food Trust Facility ID)
+- Receiving Facility GLN (or IBM Food Trust Facility ID)
+- Trade Item GTINs (or IBM Food Trust Product IDs) and Quantities 
 
 ### Despatch Advice (DA)
 
@@ -108,7 +108,7 @@ Despatch Advice Data is generally uploaded by the shipper, and includes the foll
 - Trade Item GTINs and Quantities
 - Purchase Order Identifiers
 
-Note: For GLNs and GTINs, IFT-generated IDs are also supported.
+Note: For GLNs and GTINs, IBM Food Trust-generated IDs are also supported.
 
 ### Receiving Advice (RA)
 
@@ -125,7 +125,7 @@ Receiving Advice Data is generally uploaded by the receiver, and includes the fo
 - Purchase Order Identifiers
 - Despatch Advice Identifiers
 
-Note: For GLNs and GTINs, IFT-generated IDs are also supported.
+Note: For GLNs and GTINs, IBM Food Trust-generated IDs are also supported.
 
 ---
 
@@ -136,7 +136,7 @@ describe trade item observations, transformations, and creation and removal, for
 
 The [GS1 EPCIS standard](https://www.gs1.org/sites/default/files/docs/epc/EPCIS-Standard-1.2-r-2016-09-29.pdf) is used to codify the event data that members upload to the network. An EPCIS event specifies the What, Where, When and Why of an event, for one or more trade items.
 
-Six EPCIS event types are recognized by IFT (Figure 3):
+Six EPCIS event types are recognized by IBM Food Trust (Figure 3):
 
     Figure 3. EPCIS Event Types
 

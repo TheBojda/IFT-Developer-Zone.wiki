@@ -1,7 +1,7 @@
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <ift:payload xmlns:ift="urn:ibm:ift:xsd:1">
-  <!-- XML message to communicate generic string-encoded payloads to IFT.-->
+  <!-- XML message to communicate generic string-encoded payloads to IBM Food Trust.-->
   <!-- NOTE : Comments for a field appear BELOW the field. -->
   <payloadMessage>
     <payloadID>string</payloadID>
@@ -24,7 +24,7 @@
     </epcList>
     <!--Optional: List of epcs with which this payload is associated.-->
     <locationList>
-      <!--Location elements of type: EPC-SGLN or IFT location-with-extension -->
+      <!--Location elements of type: EPC-SGLN or IBM Food Trust location-with-extension -->
       <location>urn:epc:id:sgln:0614141.00777.0</location>
       <location>urn:ibm:ift:location:extension:loc:1234567890123.store-123.toy-department</location>
     </locationList>

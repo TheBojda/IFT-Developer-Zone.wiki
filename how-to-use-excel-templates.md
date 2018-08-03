@@ -2,19 +2,20 @@
 This document explains how to upload data to IBM Food Trust&reg; using Microsoft&reg; Excel&reg; templates.
 
 **Contents:** 
-1. [Overview](#overview)
-1. [Usage instructions](#usage-instructions)
-1. [Templates](#templates)
-    * [Products](#products)
-    * [Facilities](#facilities)
-    * [Purchase Orders](#purchase-orders)
-    * [Despatch Advice](#despatch-advice)
-    * [Receiving Advice](#receiving-advice)
-    * [Events](#events)
+- [How to use Excel&reg; templates](#how-to-use-excelreg-templates)
+    - [Overview](#overview)
+    - [Usage instructions](#usage-instructions)
+    - [Templates](#templates)
+        - [Products](#products)
+        - [Facilities](#facilities)
+        - [Purchase Orders](#purchase-orders)
+        - [Despatch Advice](#despatch-advice)
+        - [Receiving Advice](#receiving-advice)
+        - [Events](#events)
 
 ## Overview
 
-IBM Food Trust (IFT) provides the following Excel templates to facilitate uploading data to the network. Each template is unique, so you must use the template specific to the data type:
+IBM Food Trust provides the following Excel templates to facilitate uploading data to the network. Each template is unique, so you must use the template specific to the data type:
 
 * Products
 * Facilities
@@ -29,13 +30,13 @@ IBM Food Trust (IFT) provides the following Excel templates to facilitate upload
 
 Use the following procedure to upload data in an Excel template:
 
-1. Save the correct template file for your data type from the [Excel Converter](tool-Excel-Converter#empty-template-files) page.
+1. Save the correct template file for your data type from the [Basic Spreadsheet Converter](tool-Basic-spreadsheet-Converter#empty-template-files) page.
 2. Open the template file in MS Excel and save it as an Excel Workbook: (File -> Save As -> File Format: Excel Workbook (.xslx). An Excel Workbook is a collection of one or more worksheets.
 3. To populate data across worksheets, fill them out in the order prescribed by the worksheet titles. For Purchase Orders, for example, enter the data in "Step 1 - Products" first, followed by "Step 2 - Facilities" and "Step 3 - Purchase Orders". Note that some templates only consist of one worksheet.
 
 ## Templates
 
-The IFT templates are available on the [Excel Converter](tool-Excel-Converter#empty-template-files) page. Save the templates to your local system.
+The IBM Food Trust templates are available on the [Basic Spreadsheet Converter](tool-Basic-spreadsheet-Converter#empty-template-files) page. Save the templates to your local system.
 
 ### Products
 
@@ -43,7 +44,7 @@ The IFT templates are available on the [Excel Converter](tool-Excel-Converter#em
 | --- | --- | --- |
 | Item Name | The name or description of the product; this value is used in subsequent worksheets | |
 | Company Prefix&ast; | Company Prefix used to convert from GS1 to EPC formatting | 4-13+ digits | 
-| GTIN or IFT Product ID | Item GTIN or IFT Product Identifier | GTIN: 1234567891011 <br> IFTPI: 0032334.ftpi123 |
+| GTIN or IBM Food Trust Product ID | Item GTIN or IBM Food Trust Product Identifier | GTIN: 1234567891011 <br> IFTPI: 0032334.ftpi123 |
 
 &ast; This field can be omitted from any workbook that does not have an Events worksheet.
 
@@ -57,7 +58,7 @@ The IFT templates are available on the [Excel Converter](tool-Excel-Converter#em
 | City | City that the Facility is based in | | 
 | State | State that the Facility is based in | | 
 | Company Prefix&ast; | Company prefix used to convert from GS1 to EPC formatting | 4-13+ digits | 
-| GLN or IFT Location ID | Facility GLN or IFT Location Identifier | GLN: 1234567891011 <br> IFTLI: 0032334.ftpi123 |
+| GLN or IBM Food Trust Location ID | Facility GLN or IBM Food Trust Location Identifier | GLN: 1234567891011 <br> IFTLI: 0032334.ftpi123 |
 
 &ast; This field can be omitted from any workbook that does not have an Events worksheet.
 

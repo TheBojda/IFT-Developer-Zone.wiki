@@ -35,8 +35,8 @@
         <tradeItemDescription languageCode="en">Ingredient ABC</tradeItemDescription>
         <!--Mandatory: English language description of item-->
         <gtin>40987650000346</gtin>
-        <!--Mandatory: GTIN (global trade identification number) or IFT Product ID for item-->
-        <!--IFT Product ID: urn:ibm:ift:product:class:<Company Prefix>.<Item Reference>-->
+        <!--Mandatory: GTIN (global trade identification number) or IBM Food Trust Product ID for item-->
+        <!--IBM Food Trust Product ID: urn:ibm:ift:product:class:<Company Prefix>.<Item Reference>-->
         <sku>5512123221</sku>
         <!--Mandatory: SKU for item-->
         <dataSource>

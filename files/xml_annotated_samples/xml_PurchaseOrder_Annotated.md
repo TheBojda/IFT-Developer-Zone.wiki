@@ -44,7 +44,7 @@
                  Using this notation allows a supplier to put in a reference to this PO (using the same format) 
                  from other EPCIS events and Business Txn documents.
                  Reference: https://www.gs1.org/sites/default/files/docs/epc/CBV-Standard-1-2-1-r-2017-05-05.pdf  [Section 8.5.2] -->
-            <!-- IFT Transaction ID format: urn:ibm:ift:bt:<Company Prefix>.<Location Reference>.<Transaction Id>-->
+            <!-- IBM Food Trust Transaction ID format: urn:ibm:ift:bt:<Company Prefix>.<Location Reference>.<Transaction Id>-->
             <!-- where <Company Prefix>.<Location Reference> are for the "shipTo" location-->
         </orderIdentification>
         <orderTypeCode>220</orderTypeCode>

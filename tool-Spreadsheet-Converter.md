@@ -12,11 +12,11 @@
 ## Overview
 
 > There are two APIs available for natively converting Microsoft Excel files for IBM Food Trust -- a "basic" and a "full" converter. The main differences between the two is that one only requires the bare minimum amount of fields to generate the data into JSON, while the other allows for *_every_* XML field to be defined and converts directly to XML.
-> <br/><br/> *_Why are there two?_* <br/>The basic API was developed first as a tool to help users become familiar with the IFT Messages. Over time the need arose to provide a capability for users to submit all data fields via Excel spreadsheets.
+> <br/><br/> *_Why are there two?_* <br/>The basic API was developed first as a tool to help users become familiar with the IBM Food Trust Messages. Over time the need arose to provide a capability for users to submit all data fields via Excel spreadsheets.
 
 > *This page is dedicated to the Spreadsheet Converter.* If you need to the basic converter, please see the [Basic Spreadsheet Converter API](tool-Basic-spreadsheet-Converter).
 
-IBM Food Trust&trade; (IFT) **Spreadsheet Converter** converts Microsoft&reg; Excel&reg; files into XML format for submission to [IFT Connector](how-to-upload-data-to-IFT). This tool enables you to easily generate valid IFT messages from Excel files. 
+IBM Food Trust&trade; **Spreadsheet Converter** converts Microsoft&reg; Excel&reg; files into XML format for submission to the [IBM Food Trust API](how-to-upload-data-to-IBMFoodTrust). This tool enables you to easily generate valid IBM Food Trust messages from Excel files. 
 
 To start, download a sample Excel spreadsheet (see below) and review the worksheets and the layout required by the Spreadsheet File Converter. Your input file may contain multiple worksheets&mdash; including one for locations and one for products. Together, these two worksheets consist of your **Master Data**, and provide a single source of attributes and values for easy reuse. The worksheets contain drop-down lists to easily select values that the Spreadsheet File Converter requires. 
 
@@ -59,11 +59,11 @@ All spreadsheets have an Entitlement Mode worksheet which lets you change the de
 
 To change the default entitlement mode select a new value from the dropdown.  This entitlement mode applies to the entire XML that is generated from a spreadsheet.  
 
-A mode of "none" indicates that an entitlement will not be applied to the generated XML.  When the XML is submitted to IFT Connector without an entitlement mode, the default entitlement is applied.
+A mode of "none" indicates that an entitlement will not be applied to the generated XML.  When the XML is submitted to the IBM Food Trust API without an entitlement mode, the default entitlement is applied.
 
 Please see [data entitlement and access control](Data-Entitlement-and-Access-Control) to learn about Data Entitlement and default access control levels please visit our Documentation section.
 
-Note:  The Data Entitlement documentation discusses setting the entitlement mode via an IFT-Entitlement-Mode header when submitting the XML to IFT Connector.  This takes precedence over setting the entitlement mode in the spreadsheet. 
+Note:  The Data Entitlement documentation discusses setting the entitlement mode via an IFT-Entitlement-Mode header when submitting the XML to the IBM Food Trust API.  This takes precedence over setting the entitlement mode in the spreadsheet. 
 
 ## Usage
 Once you become comfortable with the input file format, modify your downloaded sample (or create it programmatically) and submit it to the Spreadsheet File Converter. If you have multiple single events to convert to XML, simply enter the additional events on their corresponding worksheets and submit them to the API.
@@ -80,7 +80,7 @@ To submit data, you must include the following Authorization Header:
 | --- | --- |
 | Authorization | Bearer &lt;token&gt; |
 
-**Note**: If necessary, refer to the details on [obtaining a valid authentication token](how-to-get-auth-token).
+**Note**: If necessary, refer to the details on [obtaining a valid authentication token](How-To-Get-an-Authentication-Token-for-System-Users).
 
 ## API Responses
 One of three responses is typically returned by calling an **Spreadsheet Converter API** endpoint:
@@ -108,7 +108,7 @@ All errors are returned in the response body separated by a new line. Here is an
 
 | Errors (fatal) | Description | Message Format |
 | --- | --- | --- |
-| Unrecognized Workbook | IFT Converter is unable to recognize the workbook format | `Uploaded File Error: Could not recognize Spread Sheet Format.` |
+| Unrecognized Workbook | IBM Food Trust Converter is unable to recognize the workbook format | `Uploaded File Error: Could not recognize Spread Sheet Format.` |
 | Missing Sheets | The workbook is missing a required worksheet | `The following required sheets are missing. [sheet_names]` |
 | Unrecognized Sheets | The workbook is missing a required worksheet | `The following sheets are not recognized. [sheet_names]` |
 | Missing Header | A worksheet is missing a header entry (column) | `<sheet_name> sheet has missing headers [header_names]` |
@@ -120,4 +120,4 @@ All errors are returned in the response body separated by a new line. Here is an
 
 ## Next Steps
 
-Once you have successfully converted your spreadsheet data to XML, you will submit the returned XML files to [IFT Connector](how-to-upload-data-to-IFT) for ingestion into the system.
+Once you have successfully converted your spreadsheet data to XML, you will submit the returned XML files to the [IBM Food Trust API](how-to-upload-data-to-IBMFoodTrust) for ingestion into the system.

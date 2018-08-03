@@ -28,8 +28,8 @@
         <registeringParty>0032334500017</registeringParty>
         <!--MANDATORY: Organization's corporate identity GLN-->
         <gln>0032334500352</gln>
-        <!--MANDATORY: GLN or IFT location id of the party (location) being registered-->
-        <!--IFT location id format: urn:ibm:ift:location:loc:<Company Prefix>.<Location Reference>-->
+        <!--MANDATORY: GLN or IBM Food Trust location id of the party (location) being registered-->
+        <!--IBM Food Trust location id format: urn:ibm:ift:location:loc:<Company Prefix>.<Location Reference>-->
         <partyAddress>
             <!--MANDATORY: This section is Mandatory; However, some of the fields below are optional.-->
             <city>Atlanta</city>
@@ -69,9 +69,9 @@
             <!--MANDATORY: Role of this facility.-->
             <!--Value from standard GS1 code-list: http://apps.gs1.org/GDD/Pages/clDetails.aspx?semanticURN=urn:gs1:gdd:cl:PartyRoleCode&release=3 -->
             <!--Use partyRoleCode=CORPORATE_IDENTITY for organization's identity/headquarters.-->
-            <!--A value from the IFT custom partyRole code-list can also be used:-->
+            <!--A value from the IBM Food Trust custom partyRole code-list can also be used:-->
             <!--https://github.com/IBM/IFT-Developer-Zone/wiki/doc-IFT-Message-Codes -->
-            <!--Note: The IFT custom code-list includes the standard GS1 code-list as a subset.-->
+            <!--Note: The IBM Food Trust custom code-list includes the standard GS1 code-list as a subset.-->
         </partyRole>
     </party>
 </basic_party_registration:basicPartyRegistrationMessage>

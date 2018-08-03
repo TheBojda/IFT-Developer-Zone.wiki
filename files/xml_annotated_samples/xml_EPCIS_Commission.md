@@ -38,9 +38,9 @@
         <!--CompanyPrefix is equal to the CompanyPrefix in GS1 SSCC-->
         <!--SerialReferenceAndExtension is formed by concatenating the first digit (Extension) from GS1 SSCC with SerialRef digits from GS1 SSCC.-->
         <!--GS1 SSCC check digit is dropped.-->
-        <!--IFT IDs-->
-        <!--IFT Product with Serial #: urn:ibm:ift:product:serial:obj:<Company Prefix>.<Item Reference>.<Serial Number>-->
-        <!--IFT Logistic Unit: urn:ibm:ift:lpn:obj:<Company Prefix>.<Serial Reference>-->
+        <!--IBM Food Trust IDs-->
+        <!--IBM Food Trust Product with Serial #: urn:ibm:ift:product:serial:obj:<Company Prefix>.<Item Reference>.<Serial Number>-->
+        <!--IBM Food Trust Logistic Unit: urn:ibm:ift:lpn:obj:<Company Prefix>.<Serial Reference>-->
         <action>ADD</action> 
         <!--MANDATORY. EPCIS action. Don't change-->
         <bizStep>urn:epcglobal:cbv:bizstep:creating_class_instance</bizStep> 
@@ -56,11 +56,11 @@
         <!--General syntax of SGLN: urn:epc:id:sgln:CompanyPrefix.LocationReference.Extension-->
         <!--CompanyPrefix.LocationReference are the first 12 digits of GLN (13th check digit is not included).-->
         <!--Extension can be a single 0 digit (denoting no extension), or can be any number of digits without leading zeros-->
-        <!--IFT Location with Extension ID: urn:ibm:ift:location:extension:loc:<Company Prefix>.<Location Reference>.<Extension>-->
+        <!--IBM Food Trust Location with Extension ID: urn:ibm:ift:location:extension:loc:<Company Prefix>.<Location Reference>.<Extension>-->
         <bizLocation><id>urn:epc:id:sgln:0614141.00888.0</id></bizLocation>
         <!--WHERE-->
         <!--MANDATORY: SGLN (extensible global location number) for the business location where the event occurred.-->
-        <!--See above for SGLN and IFT location formats--> 
+        <!--See above for SGLN and IBM Food Trust location formats--> 
         <bizTransactionList>
           <bizTransaction type="urn:epcglobal:cbv:btt:desadv">urn:epcglobal:cbv:bt:5412345000037:PO3352-DA349875</bizTransaction>
           <!--Additional entries go here-->
@@ -71,7 +71,7 @@
         <!--The example above shows a despatch advice (ASN)-->
         <!--General EPCIS transaction id format: urn:epcglobal:cbv:bt:GLN:TransactionID-->
         <!--See transaction XMLs for TransactionID format.-->
-        <!--IFT transaction id format: urn:ibm:ift:bt:<Company Prefix>.<Location Reference>.<Transaction Id>-->
+        <!--IBM Food Trust transaction id format: urn:ibm:ift:bt:<Company Prefix>.<Location Reference>.<Transaction Id>-->
         <extension>
           <quantityList>
             <quantityElement>
@@ -102,9 +102,9 @@
           <!--From Page 35 of https://www.gs1.org/sites/default/files/docs/epc/CBV-Standard-1-2-1-r-2017-05-05.pdf:-->
           <!--urn:epc:idpat:sgtin:CompanyPrefix.ItemRefAndIndicator.* where -->
           <!--CompanyPrefix.ItemRefAndIndicator is 13 digits as above.-->
-          <!--IFT IDs-->
-          <!--IFT Product with Lot #: urn:ibm:ift:product:lot:class:<Company Prefix>.<Item Reference>.<Lot Number>-->
-          <!--IFT Product without Lot/Serial: urn:ibm:ift:product:class:<Company Prefix>.<Item Reference>-->
+          <!--IBM Food Trust IDs-->
+          <!--IBM Food Trust Product with Lot #: urn:ibm:ift:product:lot:class:<Company Prefix>.<Item Reference>.<Lot Number>-->
+          <!--IBM Food Trust Product without Lot/Serial: urn:ibm:ift:product:class:<Company Prefix>.<Item Reference>-->
 	        <sourceList>
 	          <source type="urn:epcglobal:cbv:sdt:owning_party">urn:epc:id:sgln:0614141.00001.0</source>
             <!--Additional source entries go here.-->

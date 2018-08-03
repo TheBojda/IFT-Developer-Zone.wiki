@@ -1,12 +1,12 @@
-# IBM Food Trust&trade; (IFT) Updates
+# IBM Food Trust&trade; Updates
 
 **Attention: Please pay attention to any availability dates listed on documents.  The document may contain information on updates that are planned to be available at a later date.**
 
-This page contains information on data and message updates to IFT.
-* Data Update document for May 1, 2018: [Download](files/updates/IFT_Data_Update_May_2018.docx)
-* Data Update document for June 1, 2018: [Download](files/updates/IFT_Data_Update_June_2018.docx)
+This page contains information on data and message updates to IBM Food Trust.
+* Data Update document for May 1, 2018: [Download](files/updates/IBMFoodTrust_Data_Update_May_2018.docx)
+* Data Update document for June 1, 2018: [Download](files/updates/IBMFoodTrust_Data_Update_June_2018.docx)
 
-Corresponding to the May 1, 2018 data updates, the annotated XML messages have been updated with explanations for the fields used by IFT:
+Corresponding to the May 1, 2018 data updates, the annotated XML messages have been updated with explanations for the fields used by IBM Food Trust:
 * [Master Data Facility (Location)](xml_MasterData_Facility_Annotated)
 * [Master Data Item (Product)](xml_MasterData_Item_Annotated)
 * [Purchase Order](xml_PurchaseOrder_Annotated)

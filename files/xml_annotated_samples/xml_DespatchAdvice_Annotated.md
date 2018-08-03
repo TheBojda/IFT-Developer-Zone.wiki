@@ -43,7 +43,7 @@
             <!-- Using this notation allows a retailer to put in a reference to this DA (using the same format) -->
             <!-- from other EPCIS events and Business Txn documents (such as RA). -->
             <!-- Reference: https://www.gs1.org/sites/default/files/docs/epc/CBV-Standard-1-2-1-r-2017-05-05.pdf  [Section 8.5.2] -->
-            <!-- IFT Transaction ID format: urn:ibm:ift:bt:<Company Prefix>.<Location Reference>.<Transaction Id>-->
+            <!-- IBM Food Trust Transaction ID format: urn:ibm:ift:bt:<Company Prefix>.<Location Reference>.<Transaction Id>-->
             <!-- where <Company Prefix>.<Location Reference> are for the "shipTo" location-->
             <contentOwner>
                 <gln>4098765000010</gln>
@@ -85,8 +85,8 @@
             <!--"PE"=pallet, modular-->
             <logisticUnitIdentification>
                 <sscc>409876506700001010</sscc>
-                <!--MANDATORY: Pallet SSCC or IFT logistic unit ID.-->
-                <!--General syntax for IFT logistic unit: -->
+                <!--MANDATORY: Pallet SSCC or IBM Food Trust logistic unit ID.-->
+                <!--General syntax for IBM Food Trust logistic unit: -->
                 <!--urn:ibm:ift:lpn:obj:<Company Prefix>.<Serial Reference>-->
             </logisticUnitIdentification>
             <despatchAdviceLineItem>

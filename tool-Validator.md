@@ -7,7 +7,7 @@
 
 ## Overview
 
-IBM Food Trust (IFT) Message Validator checks for errors in the logical data structure of XML messages. Use the tool to validate XML, via either [Postman](https://www.getpostman.com/) or the CURL command, before submitting messages to IFT. 
+IBM Food Trust Message Validator checks for errors in the logical data structure of XML messages. Use the tool to validate XML, via either [Postman](https://www.getpostman.com/) or the CURL command, before submitting messages to IBM Food Trust. 
 Message Validator checks URNs for the correct length and digits, and for the correct check digit on the epc values. For format details, see [GS1 URNs](doc-GS1).
 
 ## Usage
