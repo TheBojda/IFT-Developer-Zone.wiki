@@ -51,7 +51,7 @@ The flows utilize the following variable structure:
 
 ### 1. (subflow) Submit XML
 
-<div align='center'><img src="images/IIB_submit_IFT_xml.png" width='100%' height='100%'></div>
+<div align='center'><img src="images/IIB_subflow_submit_xml.png" width='100%' height='100%'></div>
 
 **Flow highlights:**
 
@@ -61,13 +61,13 @@ The flows utilize the following variable structure:
 
 ### 2. (subflow) IBM Food Trust Authenticate
 
-<div align='center'><img src="images/IIB_authenticate.png" width='100%' height='100%'></div>
+<div align='center'><img src="images/IIB_subflow_authenticate.png" width='100%' height='100%'></div>
 
 **Flow highlights:**
 
 1. Java Compute Node: Check the local environment variable for an existing token expiration value. If one exists, check it against the current time and if it has expired, obtain a new one; otherwise, skip the flow (too many calls to the obtain IBM Cloud IAM Service will be denied)
 2. Compute Node: Back up the existing message since the HTTP Request nodes will overwrite it.
-3. HTTP Request Node: Call the IBM Cloud IAM service and request a token.
+3. Java Compute Node: Call the IBM Cloud IAM service, request a token and store the token in LocalEnvironment Variables.
 4. HTTP Request Node: Call the IBM Food Trust Authentication API and exchange the token for a service token.
 5. Compute Node: Store the service token in a local environment variable.
 6. Compute Node: Restore the original inbound message into the message body.
@@ -75,7 +75,7 @@ The flows utilize the following variable structure:
 
 ### 3. IBM Food Trust Submit XML API Flow
 
-<div align='center'><img src="images/IIB_submit_xml.png" width='100%' height='100%'></div>
+<div align='center'><img src="images/IIB_submit_XML_API.png" width='100%' height='100%'></div>
 
 The flow is configured for HTTP path: `/ift_submit_xml/`
 
