@@ -1,7 +1,7 @@
-# As-is Code Samples
+# Converting data formats - code samples
 
-This page contains downloads that are provided for reference only. They are not required for integrating with IBM Food Trust but provide some examples of how you might leverage various programming languages/technologies to submit data.
+This page contains code samples (zip file) that are provided for reference only. They are not required to integrate your data with IBM Food Trust, but provide examples of how you can leverage various programming languages and technologies to submit data to the solution.
 
 ## Python
 
-A set of Python scripts and JINJA2 templates that convert a sample set of CSV to IBM Food Trust message types. The zip file contains a README file with specific usage details. [DOWNLOAD](files/as-is-code-samples/IBMFoodTrust-python-as-is-sample.zip)
+A set of Python scripts and JINJA2 templates is provided, which convert the sample set of CSV files to IBM Food Trust message types (XML and JSON). The zip file contains a README file with specific usage details. [DOWNLOAD](files/as-is-code-samples/IBMFoodTrust-python-as-is-sample.zip)

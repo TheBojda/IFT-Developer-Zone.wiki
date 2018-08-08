@@ -11,7 +11,7 @@
 
 ## Overview
 
-IBM Food Trust&trade; **Spreadsheet Converter** converts Microsoft&reg; Excel&reg; files into XML format for submission to the [IBM Food Trust API](how-to-upload-data-to-IBMFoodTrust). This tool enables you to easily generate valid IBM Food Trust messages from Excel files. A more basic version of conversion is availble which converts Microsoft&reg; Excel&reg; files into a JSON format that can then be sent to the [XML Generator Tool](tool-XML-Generator).
+IBM Food Trust&trade; **Spreadsheet Converter** converts Microsoft&reg; Excel&reg; files into XML format for submission to the [IBM Food Trust API](how-to-upload-data-to-IBMFoodTrust). This tool enables you to easily generate valid IBM Food Trust messages from Excel files. A more basic version of conversion is available which converts Microsoft&reg; Excel&reg; files into a JSON format that can then be sent to the [XML Generator Tool](tool-XML-Generator).
 
 To start, download a sample Excel spreadsheet (see below) and review the worksheets and the layout required by the Spreadsheet File Converter. Your input file may contain multiple worksheets&mdash; including one for locations and one for products. Together, these two worksheets consist of your **Master Data**, and provide a single source of attributes and values for easy reuse. The worksheets contain drop-down lists to easily select values that the Spreadsheet File Converter requires. 
 
