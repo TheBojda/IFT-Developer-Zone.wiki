@@ -20,10 +20,7 @@
     1. [Validator](tool-Validator)
     1. [XML Generator](tool-XML-Generator)
 
-4. **3rd Party Connections**
-    1. SAP Connector **(Post Q1)**
-
-5. **How-Tos**
+4. **How-Tos**
     1. [How do I get an authentication token for system users?](How-To-Get-an-Authentication-Token-for-System-Users)
         1. [Java Code Sample](How-To-Get-an-Authentication-Token-for-System-Users-Java-Code-Sample)
         2. [Type Script Code Sample](How-To-Get-an-Authentication-Token-for-System-Users-Typescript-Code-Sample)
@@ -31,7 +28,7 @@
     2. [How to submit a message to production with an authorization token](how-to-upload-data-to-IBMFoodTrust)
     3. [How to use the Excel Template files](how-to-use-excel-templates)
 
-6. **[As-is Code Samples](doc-as-is-code-samples)**
+5. **[As-is Code Samples](doc-as-is-code-samples)**
 
-7. [**FAQ**](FAQ)
+6. [**FAQ**](FAQ)
 
