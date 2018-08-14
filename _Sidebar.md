@@ -1,5 +1,5 @@
 # Table of Contents
-1. **Documentation**
+1. **[Home](HOME)**
 
     1. [GS1](doc-GS1)
     2. [IBM Food Trust Components](doc-components)
@@ -13,11 +13,13 @@
     7. [Getting Started Checklist](doc-Onboarding-Checklist)
 
 2. **[APIs](APIs)**
-    1. [IBM Food Trust Error Messages](api-Error-Messages)
+    1. [Connector API](https://fs-connector.mybluemix.net/swagger-ui.html)
+    2. [Converter API](https://food.ibm.com/ift/api/converter/swagger-ui.html)
+    3. [XML Generator API](https://fs-xml-generator.mybluemix.net/swagger-ui.html)
+    4. [API Error Messages](api-Error-Messages)
 
 3. **Tools**
     1. [Spreadsheet Converter](tool-Spreadsheet-Converter)
-    1. [Validator](tool-Validator)
     1. [XML Generator](tool-XML-Generator)
 
 4. **How-Tos**
