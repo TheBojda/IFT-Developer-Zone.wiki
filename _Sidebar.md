@@ -20,6 +20,7 @@
 
 3. **Tools**
     1. [Spreadsheet Converter](tool-Spreadsheet-Converter)
+    1. [Validator](tool-Validator)
     1. [XML Generator](tool-XML-Generator)
 
 4. **How-Tos**
