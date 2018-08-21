@@ -37,10 +37,3 @@ Table 1 displays the IBM Food Trust identifier types and URN formats:
 | Location with Extension | urn:ibm:ift:location:extension:loc:1234567890123.store-123.toy-department <br> urn:ibm:ift:location:extension:loc:`<Company Prefix>.<Location Reference>.<Extension>` |
 | Logistic Unit | urn:ibm:ift:lpn:obj:1234567890123.pallet-12345678 <br> urn:ibm:ift:lpn:obj:`<Company Prefix>.<Serial Reference>` |
 | Business Transaction Identifier | urn:ibm:ift:bt:1234567890123.store-123.1234 <br> urn:ibm:ift:bt:`<Company Prefix>.<Location Reference>.<Transaction Id>` |
-
-## APIs for Generating IBM Food Trust Identifiers
-IBM Food Trust provides the following APIs for generating fully-qualified IBM Food Trust identifier URNs:
-
-[IBM Food Trust Product ID URN Generation API](https://fs-360.mybluemix.net/swagger/#/default/get_api_v0_ibm_ift_id_product__companyPrefix___itemReference_)
-
-[IBM Food Trust Location ID URN Generation API](https://fs-360.mybluemix.net/swagger/#/default/get_api_v0_ibm_ift_id_location__companyPrefix___locationReference_)
