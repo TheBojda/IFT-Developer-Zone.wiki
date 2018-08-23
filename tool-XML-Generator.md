@@ -1,4 +1,4 @@
-# IBM Food Trust&trade; XML Generator
+# XML Generator
 
 **Contents:**
 1. [Overview](#overview)

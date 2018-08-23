@@ -12,10 +12,10 @@
 
 ## Overview
 
-> There are two APIs available for converting Microsoft Excel files for IBM Food Trust -- a "basic" and a "full" converter. The main differences between the two is that one only requires the bare minimum amount of fields to generate the data into JSON, while the other allows for *_every_* XML field to be defined and converts directly to XML.
+> There are two APIs available for converting Microsoft Excel spreadsheet files (.xlsx) for uploading data to IBM Food Trust -- a basic converter and a full converter. Their main difference is the basic version requires completing only a minimum number of fields to generate data **in JSON**, while the full version requires all fields to be defined for conversion **directly to XML**. The Basic version requires the additional step of converting JSON to XML, using the XML Generator tool, before uploading the data.
 > <br/><br/> *_Why are there two?_* <br/>The partial API was developed first as a tool to help users become familiar with the IBM Food Trust Messages. Over time the need arose to provide a capability for users to submit bulk data via Excel spreadsheets. This necessitated providing every XML field in the Excel Templates.
 
-> *This page is dedicated to the PARTIAL Spreadsheet File Converter which has very limited capability.*   For new users or if you need to convert every XML field, please see the [Spreadsheet Converter API](tool-Spreadsheet-Converter).
+> *This page is dedicated to the Basic Spreadsheet File Converter which has very limited capability.*   For new users or if you need to convert every XML field, please see the [Spreadsheet Converter API](tool-Spreadsheet-Converter).
 
 IBM Food Trust&trade; **Spreadsheet File Converter** converts Microsoft&reg; Excel&reg; files into JSON format for submission to [IBM Food Trust XML Generator](tool-XML-Generator). Used together, the tools enable you to easily generate valid IBM Food Trust messages from Excel files. Two endpoints are provided&mdash;one for generating single messages, and one for generating a logical sequence of supply chain messages (scenario).
 
@@ -23,25 +23,25 @@ To start, download a sample Excel spreadsheet (see below) and review the workshe
 
 ## Sample Files
 
-* Single event samples:
-    * [Products](files/basic_excel_converter/samples/BobsFarmHouseSampleProducts.xlsx)
-    * [Facilities](files/basic_excel_converter/samples/BobsFarmHouseSampleFacilities.xlsx)
-    * [Purchase Order](files/basic_excel_converter/samples/BobsFarmHouseSamplePO.xlsx)
-    * [Despatch Advice](files/basic_excel_converter/samples/BobsFarmHouseSampleDA.xlsx)
-    * [Receive Advice](files/basic_excel_converter/samples/BobsFarmHouseSampleRA.xlsx)
-    * [EPCIS Events](files/basic_excel_converter/samples/BobsFarmHouseSampleEvents.xlsx)
+Click on a link to view a completed spreadsheet example: 
 
-## Empty Template Files
+[Products](files/basic_excel_converter/samples/BobsFarmHouseSampleProducts.xlsx)  
+[Facilities](files/basic_excel_converter/samples/BobsFarmHouseSampleFacilities.xlsx)  
+[Purchase Order](files/basic_excel_converter/samples/BobsFarmHouseSamplePO.xlsx)  
+[Despatch Advice](files/basic_excel_converter/samples/BobsFarmHouseSampleDA.xlsx)  
+[Receive Advice](files/basic_excel_converter/samples/BobsFarmHouseSampleRA.xlsx)  
+[EPCIS Events](files/basic_excel_converter/samples/BobsFarmHouseSampleEvents.xlsx)  
 
-To use the templates simply double-click to open the file and select `File -> Save As` and select `Excel Workbook (.xslx)` as the extension.
+## Blank Template Files
 
-* Single event templates:
-    * [Products](files/basic_excel_converter/templates/basic_Products_Template.xltx)
-    * [Facilities](files/basic_excel_converter/templates/basic_Facilities_Template.xltx)
-    * [Purchase Order](files/basic_excel_converter/templates/basic_PurchaseOrder_Template.xltx)
-    * [Despatch Advice](files/basic_excel_converter/templates/basic_DespatchAdvice_Template.xltx)
-    * [Receive Advice](files/basic_excel_converter/templates/basic_ReceiveAdvice_Template.xltx)
-    * [EPCIS Events](files/basic_excel_converter/templates/basic_Events_Template.xltx)
+Click on a blank template and **save the file as `Excel Workbook (.xslx)`** as the extension:
+
+[Products](files/basic_excel_converter/templates/basic_Products_Template.xltx)  
+[Facilities](files/basic_excel_converter/templates/basic_Facilities_Template.xltx)  
+[Purchase Order](files/basic_excel_converter/templates/basic_PurchaseOrder_Template.xltx)  
+[Despatch Advice](files/basic_excel_converter/templates/basic_DespatchAdvice_Template.xltx)  
+[Receive Advice](files/basic_excel_converter/templates/basic_ReceiveAdvice_Template.xltx)  
+[EPCIS Events](files/basic_excel_converter/templates/basic_Events_Template.xltx)  
 
 ## Entitlement Mode
 

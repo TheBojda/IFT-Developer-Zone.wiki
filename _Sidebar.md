@@ -12,16 +12,16 @@
     6. [IBM Food Trust Updates](doc-IBMFoodTrust-Updates)
     7. [Getting Started Checklist](doc-Onboarding-Checklist)
 
-2. **[APIs](APIs)**
-    1. [Connector API](https://fs-connector.mybluemix.net/swagger-ui.html)
-    2. [Converter API](https://food.ibm.com/ift/api/converter/swagger-ui.html)
-    3. [XML Generator API](https://fs-xml-generator.mybluemix.net/swagger-ui.html)
-    4. [API Error Messages](api-Error-Messages)
-
-3. **Tools**
+2. **[Data conversion tools](tools)**
     1. [Spreadsheet Converter](tool-Spreadsheet-Converter)
-    1. [Validator](tool-Validator)
     1. [XML Generator](tool-XML-Generator)
+    1. [XML Validator](tool-XML-Validator)
+
+3. **[APIs](APIs)**
+    1. [Connector API](https://fs-connector.mybluemix.net/swagger-ui.html)
+    1. [Converter API](https://food.ibm.com/ift/api/converter/swagger-ui.html)
+    1. [XML Generator API](https://fs-xml-generator.mybluemix.net/swagger-ui.html)
+    1. [API Error Messages](api-Error-Messages)
 
 4. **How-Tos**
     1. [How do I get an authentication token for system users?](How-To-Get-an-Authentication-Token-for-System-Users)
@@ -30,8 +30,8 @@
         3. [IBM Integration Bus (IIB)](How-To-Get-an-Authentication-Token-for-System-Users-IIB-Sample)
     2. [How to submit a message to production with an authorization token](how-to-upload-data-to-IBMFoodTrust)
     3. [How to use the Excel Template files](how-to-use-excel-templates)
+    4. [How to assign user roles](user-roles-and-authorizations)
 
 5. **[As-is Code Samples](doc-as-is-code-samples)**
 
 6. [**FAQ**](FAQ)
-

@@ -1,4 +1,4 @@
-# IBM Food Trust&trade; Spreadsheet Converter
+# Spreadsheet Converter
 
 **Contents:**
 1. [Overview](#overview)
@@ -17,6 +17,8 @@ To start, download a sample Excel spreadsheet (see below) and review the workshe
 
 ## Sample Spreadsheets
 
+Click any sample link to view or save the spreadsheet file:  
+
 * [Aggregation](files/spreadsheet_converter/samples/Aggregation.xlsx)
 * [Commission](files/spreadsheet_converter/samples/Commission.xlsx)
 * [Decommission](files/spreadsheet_converter/samples/Decommission.xlsx)
@@ -33,7 +35,7 @@ To start, download a sample Excel spreadsheet (see below) and review the workshe
 
 ## Empty Spreadsheet Templates
 
-To use the templates simply double-click to open the file and select `File -> Save As` and select `Excel Workbook (.xslx)` as the extension.
+Click any template link to save the spreadsheet file; select `Excel Workbook (.xslx)` as the extension:
 
 * [Aggregation](files/spreadsheet_converter/templates/Aggregation.xltx)
 * [Commission](files/spreadsheet_converter/templates/Commission.xltx)
