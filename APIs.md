@@ -63,6 +63,9 @@ For additional error messages, refer to [IBM Food Trust Solution Errors](api-Err
 ### Post Certificate JSON
 Call the Certificate endpoint to send certificate JSON to the IBM Food Trust solution in the [required message format](doc-Message-Types#certificate-data)
 
+#### Swagger
+The IBM Food Trust Certificate API endpoint is documented in [Swagger](https://fs-certificate-management.mybluemix.net/v2/swagger/):
+
 | HTTP Verb | Endpoint | Purpose |
 | --- | --- | --- |
 | POST | `/fs/connector/v1/assets/certificates` | Sends certificate JSON to IBM Food Trust |
