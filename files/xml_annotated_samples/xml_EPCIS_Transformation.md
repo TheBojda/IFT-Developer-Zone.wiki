@@ -31,7 +31,7 @@
         <!--MANDATORY that either inputEPCList or inputQuantityList (see below) be present.-->
         <!--List of instance-level objects (SSCC, SGTIN) which are input to transformation.--> 
         <!--LGTINs and other class-level objects go in quantityList (see below)-->
-        <!--General SGTIN syntax: urn:epc:id:sgtin:CompanyPrefix.ItemRefAndIndicator.SerialNumber-->
+        <!--General SGTIN syntax: urn:epc:id:sgtin:CompanyPrefix.IndicatorDigitAndItemRef.SerialNumber-->
         <!--CompanyPrefix.ItemRefAndIndicator ahould have 13 digits (without counting dots).-->
         <!--CompanyPrefix is equal to the CompanyPrefix derived from GTIN-14.-->
         <!--ItemRefAndIndicator is formed by concatenating the first digit (Indicator) from GTIN-14 with ItemRef digits from GTIN-14.-->
@@ -65,7 +65,7 @@
         <!--MANDATORY that either inputEPCList or inputQuantityList be present.-->
         <!--List of class-level objects like LGTINS (GTIN+lot) which are input to the transformation, along with quantity and unit of measure.-->
         <!--LGTINs should be constructed to be as unique as possible; by concatenating time/date of creation with object id, e.g.-->
-        <!--General LGTIN syntax: urn:epc:class:lgtin:CompanyPrefix.ItemRefAndIndicator.Lot-->
+        <!--General LGTIN syntax: urn:epc:class:lgtin:CompanyPrefix.IndicatorDigitAndItemRef.Lot-->
         <!--CompanyPrefix.ItemRefAndIndicator ahould have 13 digits (without counting dots).-->
         <!--CompanyPrefix is equal to the CompanyPrefix derived from GTIN.-->
         <!--ItemRefAndIndicator is formed by concatenating the first digit (Indicator) from GTIN with ItemRef digits from GTIN.-->
