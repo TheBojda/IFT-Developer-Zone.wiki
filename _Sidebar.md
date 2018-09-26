@@ -19,6 +19,7 @@
 
 3. **[APIs](APIs)**
     1. [Connector API](https://fs-connector.mybluemix.net/swagger-ui.html)
+    1. [Certificate API](https://fs-certificate-management.mybluemix.net/v2/swagger/)
     1. [Converter API](https://food.ibm.com/ift/api/converter/swagger-ui.html)
     1. [XML Generator API](https://fs-xml-generator.mybluemix.net/swagger-ui.html)
     1. [API Error Messages](api-Error-Messages)
