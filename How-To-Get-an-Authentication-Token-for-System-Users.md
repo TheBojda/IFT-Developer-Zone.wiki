@@ -7,7 +7,7 @@
   - [Obtain an IBM Cloud IAM token](#obtain-an-ibm-cloud-iam-token)
   - [Exchange an IBM Cloud IAM token for a Service token](#exchange-an-ibm-cloud-iam-token-for-a-service-token)
   - [Token Expiration](#token-expiration)
-  - [Code Snippets](#code-snippets)
+  - [Code Samples](#code-samples)
   - [Troubleshooting](#troubleshooting)
   - [Next Steps](#next-steps)
 
@@ -15,7 +15,7 @@
 
 This document describes how to register and authenticate **System Users** to make API calls to the IBM Food Trust&trade; solution. 
 
-**What is a System User?** - A **System User** in the IBM Food Trust solution is an automated program that sends or receives data by specifying a serviceId/ApiKey token combination. A System User can be a combination of automated programs, in which case they share the same token. Registering multiple System Users can be useful for managing distinct solution workloads, such as processing certificates and sending messages (Purchase Orders, Aggregation events, etc.), and to separate information types (logging and metrics information, e.g.) on your local system.
+**What is a System User?** - A **System User** in the IBM Food Trust solution is an automated program that sends or receives data by specifying a serviceId/Api Key token combination. A System User can be a combination of automated programs, in which case they share the same token. Registering multiple System Users can be useful for managing distinct solution workloads, such as processing certificates and sending messages (Purchase Orders, Aggregation events, etc.), and to separate information types (logging and metrics information, e.g.) on your local system.
 
 **How do I configure a new System User?** - To configure a new System User for IBM Food Trust, you must first create a new **Service ID** and **API Key** pair. You will then register the System User with IBM Food Trust by defining its Service ID and API key in the User Management interface. Once registered, the System User will generate a **Service token** in order to make authenticated API calls to the solution, as follows: <br>
 1) Specify the API key to request an IBM Cloud IAM token. <br>
@@ -154,9 +154,10 @@ Both the Cloud IAM and the service tokens carry an expiration time inside their 
 
 - If an *expired* service token is submitted to an API call, it will be rejected.
 
-## Code Snippets
-The following code snippets create an IBM Cloud IAM token and exchange it for an IBM Food Trust service token; you can copy and use either code snippet to automate this task: 
+## Code Samples
+The following code samples create an IBM Cloud IAM token and exchange it for an IBM Food Trust service token; you can leverage them to help you automate this task in your environment: 
 * [Java](How-To-Get-an-Authentication-Token-for-System-Users-Java-Code-Sample)
+* [IBM Integration Bus (IIB)](How-To-Get-an-Authentication-Token-for-System-Users-IIB-Sample)
 * [Typescript code snippet](How-To-Get-an-Authentication-Token-for-System-Users-Typescript-Code-Sample)
 
 ## Troubleshooting
@@ -175,21 +176,14 @@ Example Response:
 
 **Verification:** 
 
-1) Verify that the Service ID is registered as a System User in the User Management section of the UI. The System ID must be registered seperately in each corresponding zone, such as Production and Integration: 
+1) Verify that the Service ID is registered as a System User in the User Management section of the UI. The System ID must be registered separately in each corresponding zone, such as Production and Integration: 
 
     <div align='center'><img src="images/User_Management.png" width='85%' height='85%'></div><br>
 
     If the System ID is not registered successfully in the corresponding zone, please follow the instructions in the [Register a System User](#register-a-system-user) section.
 
-2) Verify the correct zone is being targeted in the CURL command. There are seperate endpoints for Integration and Production:
+2) Verify the correct zone is being targeted in the CURL command. There are separate endpoints for Integration and Production:
 
-    **Integration Environment**   
-    URL: https://fs-identity-proxy-integration.mybluemix.net
-
-    Command:
-    ```bash
-    curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://fs-identity-proxy-integration.mybluemix.net/exchange_token/v1/organization/{IntegrationOrganizationId}
-    ```
     **Production Environment**  
     URL: https://fs-identity-proxy.mybluemix.net
 
@@ -197,8 +191,15 @@ Example Response:
     ```bash
     curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://fs-identity-proxy.mybluemix.net/exchange_token/v1/organization/{ProductionOrganizationId}
     ```
+    **Integration Environment**   
+    URL: https://fs-identity-proxy-integration.mybluemix.net
 
-3) Verify the correct Organization ID is being provided in the CURL command. There are seperate Organization IDs for each corresponding zone. For example, if targeting the Integration zone, you must provide the Integration zone Organization Id. Again, if the Organization ID is unknown for the corresponding zone, it can be found in the `SYSTEM IDS` tab under the `User Management` section of the UI.
+    Command:
+    ```bash
+    curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://fs-identity-proxy-integration.mybluemix.net/exchange_token/v1/organization/{IntegrationOrganizationId}
+    ```
+
+3) Verify the correct Organization ID is being provided in the CURL command. There are separate Organization IDs for each corresponding zone. For example, if targeting the Integration zone, you must provide the Integration zone Organization Id. Again, if the Organization ID is unknown for the corresponding zone, it can be found in the `SYSTEM IDS` tab under the `User Management` section of the UI.
 
 
 ## Next Steps
