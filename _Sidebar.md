@@ -14,6 +14,8 @@
 
 2. **[Data conversion tools](tools)**
     1. [Spreadsheet Converter](tool-Spreadsheet-Converter)
+        1. [Sample spreadsheet files](https://github.ibm.com/FoodSafety/developer-zone/wiki/tool-Spreadsheet-Converter#sample-spreadsheets)
+        1. [Empty spreadsheet template files](https://github.ibm.com/FoodSafety/developer-zone/wiki/tool-Spreadsheet-Converter#empty-spreadsheet-templates)
     1. [XML Generator](tool-XML-Generator)
     1. [XML Validator](tool-XML-Validator)
 
