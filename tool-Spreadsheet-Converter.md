@@ -4,6 +4,7 @@
 1. [Overview](#overview)
 1. [Sample Spreadsheets](#sample-spreadsheets)
 1. [Empty Spreadsheet Templates](#empty-spreadsheet-templates)
+1. [Spreadsheet Documentation](#spreadsheet-documentation)
 1. [Usage](#usage)
 1. [Swagger API](#swagger)
 1. [API Responses](#api-responses)
@@ -11,13 +12,17 @@
 
 ## Overview
 
-IBM Food Trust&trade; **Spreadsheet Converter** converts Microsoft&reg; Excel&reg; files into XML format for submission to the [IBM Food Trust API](how-to-upload-data-to-IBMFoodTrust). This tool enables you to easily generate valid IBM Food Trust messages from Excel files. A more basic version of conversion is available which converts Microsoft&reg; Excel&reg; files into a JSON format that can then be sent to the [XML Generator Tool](tool-XML-Generator).
+IBM Food Trust&trade; **Spreadsheet Converter** converts Microsoft&reg; Excel&reg; files into XML format for submission to the [IBM Food Trust API](how-to-upload-data-to-IBMFoodTrust). This tool enables you to easily generate valid IBM Food Trust messages from Excel files. This service converts content directly from a spreadsheet file to an IBM Food Trust message type in XML format. The template files also contain each XML field that is available in the message type. 
 
-To start, download a sample Excel spreadsheet (see below) and review the worksheets and the layout required by the Spreadsheet File Converter. Your input file may contain multiple worksheets&mdash; including one for locations and one for products. Together, these two worksheets consist of your **Master Data**, and provide a single source of attributes and values for easy reuse. The worksheets contain drop-down lists to easily select values that the Spreadsheet File Converter requires. 
+**Attention:** The earlier version of the spreadsheet converter converts only a subset of XML fields to an intermediary JSON format, which then must be sent to the [XML Generator API](tool-XML-Generator) to achieve the same results. This earlier API remains available, but will soon be deprecated; the documentation remains available [here](tool-Basic-Spreadsheet-Converter). 
+
+To start, download a sample Excel spreadsheet (or a blank template) below, and review the worksheets and the layout required by the Spreadsheet File Converter. Your input file may contain multiple worksheets&mdash; including one for locations and one for products. Together, these two worksheets consist of your **Master Data**, and provide a single source of attributes and values for easy reuse. The worksheets contain drop-down lists to easily select values that the Spreadsheet File Converter requires. 
+
+
 
 ## Sample Spreadsheets
 
-Click any sample link to view or save the spreadsheet file:  
+Click any sample link to view or save the spreadsheet file: 
 
 * [Aggregation](files/spreadsheet_converter/samples/Aggregation.xlsx)
 * [Commission](files/spreadsheet_converter/samples/Commission.xlsx)
@@ -27,7 +32,7 @@ Click any sample link to view or save the spreadsheet file:
 * [Master Facility](files/spreadsheet_converter/samples/Facility.xlsx)
 * [Master Item](files/spreadsheet_converter/samples/Item.xlsx)
 * [Observation](files/spreadsheet_converter/samples/Observation.xlsx)
-* [Payload](files/spreadsheet_converter/samples/Payload.xlsx)
+* [Payloads](files/spreadsheet_converter/samples/Payloads.xlsx)
 * [Purchase Order](files/spreadsheet_converter/samples/PurchaseOrder.xlsx)
 * [Receive Advice](files/spreadsheet_converter/samples/ReceiveAdvice.xlsx)
 * [Transformation](files/spreadsheet_converter/samples/Transformation.xlsx)
@@ -45,20 +50,43 @@ Click any template link to save the spreadsheet file; select `Excel Workbook (.x
 * [Master Facility](files/spreadsheet_converter/templates/Facility.xltx)
 * [Master Item](files/spreadsheet_converter/templates/Item.xltx)
 * [Observation](files/spreadsheet_converter/templates/Observation.xltx)
-* [Payload](files/spreadsheet_converter/templates/Payload.xltx)
+* [Payloads](files/spreadsheet_converter/templates/Payloads.xltx)
 * [Purchase Order](files/spreadsheet_converter/templates/PurchaseOrder.xltx)
 * [Receive Advice](files/spreadsheet_converter/templates/ReceiveAdvice.xltx)
 * [Transformation](files/spreadsheet_converter/templates/Transformation.xltx)
 
+## Spreadsheet Documentation
+
+The workbooks below provide field-by-field details for each of the spreadsheet workbooks accepted by IBM Food Trust. They include detailed field descriptions, required formats, examples, requirements, Instance/Lot Master Data (ILMD), etc. Each table entry contains the collection of documentation files for each IBM Food Trust message type. Since a lot of fields are similar across certain message types, we have grouped them together into spreadsheets to help you locate the documentation you need faster.
+
+Many of these workbooks contain a level column that represents groupings. Level 1 represents a new event or transaction.  Anything above a level 1 represents an array. For example, the aggregation description workbook from below contains level 1’s and level 2’s. In order to populate an aggregation template workbook with one aggregation event and three trade items you would first populate all the required level 1 cells on the first workbook row. The first trade item description, quantity, and quantity uom cells (all level 2) would be populated on the first workbook row to represent the first trade item.  To populate the second trade item you would create a new row, do not populate the level 1 cells, and populate the level 2 trade item description, quantity, and quantity uom cells. You would then create another row and populate the level 2 cells for the third trade item. Adding a new row and populating the required level 1 cells would create a new aggregation event. You can view what this layout looks like in the sample spreadsheets located above.
+
+
+| Message Type | Data Field Descriptions |
+| --- | ---|
+| Aggregation | - [Aggregation specific fields](files/spreadsheet_converter/documentation/spreadsheet_help_aggregation.xlsx) <br> - [Entitlement Mode ](files/spreadsheet_converter/documentation/spreadsheet_help_entitlement_mode.xlsx) <br> - [Item related fields](files/spreadsheet_converter/documentation/spreadsheet_help_item_related_fields.xlsx) <br> - [Facility related fields](files/spreadsheet_converter/documentation/spreadsheet_help_facility_related_fields.xlsx)|
+| Commission | - [Commission specific fields](files/spreadsheet_converter/documentation/spreadsheet_help_commission.xlsx) <br> - [Entitlement Mode](files/spreadsheet_converter/documentation/spreadsheet_help_entitlement_mode.xlsx) <br> - [Item related fields](files/spreadsheet_converter/documentation/spreadsheet_help_item_related_fields.xlsx) <br> - [Facility related fields](files/spreadsheet_converter/documentation/spreadsheet_help_facility_related_fields.xlsx) <br> - [ILMD](files/spreadsheet_converter/documentation/spreadsheet_help_ilmd.xlsx) |
+| Decommission | - [Decommission specific fields](files/spreadsheet_converter/documentation/spreadsheet_help_decommission.xlsx) <br> - [Entitlement Mode](files/spreadsheet_converter/documentation/spreadsheet_help_entitlement_mode.xlsx) <br> - [Item related fields](files/spreadsheet_converter/documentation/spreadsheet_help_item_related_fields.xlsx) <br> - [Facility related fields](files/spreadsheet_converter/documentation/spreadsheet_help_facility_related_fields.xlsx) |
+| Despatch Advice | - [Despatch Advice specific fields](files/spreadsheet_converter/documentation/spreadsheet_help_despatch_advice.xlsx) <br> - [Entitlement Mode](files/spreadsheet_converter/documentation/spreadsheet_help_entitlement_mode.xlsx) <br> - [Item related fields](files/spreadsheet_converter/documentation/spreadsheet_help_item_related_fields.xlsx) <br> - [Facility related fields](files/spreadsheet_converter/documentation/spreadsheet_help_facility_related_fields.xlsx) |
+| Disaggregation | - [Disaggregation specific fields](files/spreadsheet_converter/documentation/spreadsheet_help_disaggregation.xlsx) <br> - [Entitlement Mode](files/spreadsheet_converter/documentation/spreadsheet_help_entitlement_mode.xlsx) <br> - [Item related fields](files/spreadsheet_converter/documentation/spreadsheet_help_item_related_fields.xlsx) <br> - [Facility related fields](files/spreadsheet_converter/documentation/spreadsheet_help_facility_related_fields.xlsx)|
+| Master Facility | - [Master Facility specific fields](files/spreadsheet_converter/documentation/spreadsheet_help_facilities.xlsx) <br> - [Entitlement Mode](files/spreadsheet_converter/documentation/spreadsheet_help_entitlement_mode.xlsx) |
+| Master Item | - [Master Item ](files/spreadsheet_converter/documentation/spreadsheet_help_items.xlsx) <br> - [Entitlement Mode](files/spreadsheet_converter/documentation/spreadsheet_help_entitlement_mode.xlsx) |
+| Observation | - [Observation specific fields](files/spreadsheet_converter/documentation/spreadsheet_help_observation.xlsx) <br> - [Entitlement Mode](files/spreadsheet_converter/documentation/spreadsheet_help_entitlement_mode.xlsx) <br> - [Item related fields](files/spreadsheet_converter/documentation/spreadsheet_help_item_related_fields.xlsx) <br> - [Facility related fields](files/spreadsheet_converter/documentation/spreadsheet_help_facility_related_fields.xlsx) |
+| Payloads | - [Payload specific fields](files/spreadsheet_converter/documentation/spreadsheet_help_payload.xlsx) <br> - [Entitlement Mode](files/spreadsheet_converter/documentation/spreadsheet_help_entitlement_mode.xlsx) <br> - [Item related fields](files/spreadsheet_converter/documentation/spreadsheet_help_item_related_fields.xlsx) |
+| Purchase Order | - [Purchase Order specific fields](files/spreadsheet_converter/documentation/spreadsheet_help_purchase_order.xlsx) <br> - [Entitlement Mode](files/spreadsheet_converter/documentation/spreadsheet_help_entitlement_mode.xlsx) <br> - [Item related fields](files/spreadsheet_converter/documentation/spreadsheet_help_item_related_fields.xlsx) <br> - [Facility related fields](files/spreadsheet_converter/documentation/spreadsheet_help_facility_related_fields.xlsx) |
+| Receive Advice | - [Receive Advice specific fields](files/spreadsheet_converter/documentation/spreadsheet_help_receiving_advice.xlsx) <br> - [Entitlement Mode](files/spreadsheet_converter/documentation/spreadsheet_help_entitlement_mode.xlsx) <br> - [Item related fields](files/spreadsheet_converter/documentation/spreadsheet_help_item_related_fields.xlsx) <br> - [Facility related fields](files/spreadsheet_converter/documentation/spreadsheet_help_facility_related_fields.xlsx) |
+| Transformation | - [Transformation specific fields](files/spreadsheet_converter/documentation/spreadsheet_help_transformation.xlsx) <br> - [Entitlement Mode](files/spreadsheet_converter/documentation/spreadsheet_help_entitlement_mode.xlsx) <br> - [Item related fields](files/spreadsheet_converter/documentation/spreadsheet_help_item_related_fields.xlsx) <br> - [Facility related fields](files/spreadsheet_converter/documentation/spreadsheet_help_facility_related_fields.xlsx) <br> - [ILMD](files/spreadsheet_converter/documentation/spreadsheet_help_ilmd.xlsx) |
+
+
 ## Entitlement Mode
 
-All spreadsheets have an Entitlement Mode worksheet which lets you change the default data access control level.  
+All spreadsheets have an [entitlement mode worksheet](files/spreadsheet_converter/documentation/spreadsheet_help_entitlement_mode.xlsx) which lets you change the default data access control level.  
 
 To change the default entitlement mode select a new value from the dropdown.  This entitlement mode applies to the entire XML that is generated from a spreadsheet.  
 
 A mode of "none" indicates that an entitlement will not be applied to the generated XML.  When the XML is submitted to the IBM Food Trust API without an entitlement mode, the default entitlement is applied.
 
-Please see [data entitlement and access control](Data-Entitlement-and-Access-Control) to learn about Data Entitlement and default access control levels please visit our Documentation section.
+Please see [data entitlement and access control](Data-Entitlement-and-Access-Control) to learn about Data Entitlement and default access control levels for each IBM Food Trust message type.
 
 Note:  The Data Entitlement documentation discusses setting the entitlement mode via an IFT-Entitlement-Mode header when submitting the XML to the IBM Food Trust API.  This takes precedence over setting the entitlement mode in the spreadsheet. 
 
@@ -105,7 +133,7 @@ All errors are returned in the response body separated by a new line. Here is an
 
 | Errors (fatal) | Description | Message Format |
 | --- | --- | --- |
-| Unrecognized Workbook | IBM Food Trust Converter is unable to recognize the workbook format | `Uploaded File Error: Could not recognize Spread Sheet Format.` |
+| Unrecognized Workbook | IBM Food Trust Converter is unable to recognize the workbook format.  You will receive this error if you attempt to submit a spreadsheet from the deprecated IBM Food Trust Basic Converter. | `Uploaded File Error: Could not recognize Spread Sheet Format.` |
 | Missing Sheets | The workbook is missing a required worksheet | `The following required sheets are missing. [sheet_names]` |
 | Unrecognized Sheets | The workbook is missing a required worksheet | `The following sheets are not recognized. [sheet_names]` |
 | Missing Header | A worksheet is missing a header entry (column) | `<sheet_name> sheet has missing headers [header_names]` |
