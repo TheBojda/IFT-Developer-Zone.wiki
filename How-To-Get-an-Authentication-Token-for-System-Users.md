@@ -102,20 +102,31 @@ After obtaining an IBM Cloud IAM token, the System User must exchange it for a S
 a. The System User copies the following cURL command:
 
 **Production Environment**
+
+North America:
 ```bash
 curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://food.ibm.com/ift/api/identity-proxy/exchange_token/v1/organization/{ProductionOrganizationId}
 ```
+EU: 
+```bash
+curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://eu.food.ibm.com/ift/api/identity-proxy/exchange_token/v1/organization/{ProductionOrganizationId}
+```
 
-**Integration/Sandbox Environment (existing solution members)**
+**Sandbox Environment**
+
+North America:
 ```bash
 curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://sandbox.food.ibm.com/ift/api/identity-proxy/exchange_token/v1/organization/{IntegrationOrganizationId}
 ```
+> There is no EU Sandbox environment at this time.
 
 b. The System User replaces `IAM_RESP_BODY` with the IBM Cloud IAM JSON object ("access_token" value) returned from the previous [Obtain an IBM Cloud IAM token](#obtain-an-ibm-cloud-iam-token) step.
 
 c. The System User replaces `{organizationId}` with the Organization ID and runs the command:
 
 **Example:** (expanded JSON)
+
+North America:
 ```bash
 curl - X POST - H 'Content-Type: application/json' - d '
 {
@@ -127,6 +138,7 @@ curl - X POST - H 'Content-Type: application/json' - d '
 }
 ' https://food.ibm.com/ift/api/identity-proxy/exchange_token/v1/organization/38d1...
 ```
+> If in EU, ensure that the URL starts with `https://eu.food.ibm.com/`
 
 **NOTE:** If the Organization ID is unknown for the corresponding zone, it can be found in the `SYSTEM IDS` tab under the `User Management` section of the UI:
 
@@ -188,9 +200,17 @@ Example Response:
     Base URL: https://food.ibm.com
 
     Command: 
+    
+    North America: 
     ```bash
     curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://food.ibm.com/ift/api/identity-proxy/exchange_token/v1/organization/{ProductionOrganizationId}
     ```
+
+    EU: 
+    ```bash
+    curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://eu.food.ibm.com/ift/api/identity-proxy/exchange_token/v1/organization/{ProductionOrganizationId}
+    ```
+
     **Integration Environment**   
     Base URL: https://sandbox.food.ibm.com/ift/api/identity-proxy/exchange_token/v1/
 
