@@ -27,11 +27,11 @@ Sample config.properties file:
    iftEnvironment=INTEGRATION
    iftCloudIAMURL=https://iam.ng.bluemix.net/oidc/token
    iftIntegrationOrgId=9dd5c...a1
-   iftIntegrationAuthURL=https://fs-identity-proxy-integration.mybluemix.net/exchange_token/v1/organization/
+   iftIntegrationAuthURL=https://sandbox.food.ibm.com/ift/api/identity-proxy/exchange_token/v1/organization/
    iftProductionOrgId=2af3b...d3
-   iftProductionAuthURL=https://fs-identity-proxy.mybluemix.net/exchange_token/v1/organization/
-   iftIntegrationURL=https://fs-connector-integration.mybluemix.net/fs/connector/v1/assets
-   iftProductionURL=https://fs-connector.mybluemix.net/ift/api/connector/fs/connector/v1/assets
+   iftProductionAuthURL=https://food.ibm.com/ift/api/identity-proxy/exchange_token/v1/organization/
+   iftIntegrationURL=https://sandbox.food.ibm.com/ift/api/connector/v1/assets
+   iftProductionURL=https://food.ibm.com/ift/api/connector/v1/assets
 
 ```
 

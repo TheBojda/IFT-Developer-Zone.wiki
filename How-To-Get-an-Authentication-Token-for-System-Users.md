@@ -66,8 +66,8 @@ The downloaded API key (JSON) will look similar to the following example:
   ```
 
 9. <em>**Log in to IBM Food Trust**</em> as the **Account Administrator** 
-[(Production Environment)](https://food-safety-bc.mybluemix.net/manageUsers)
-[(Integration Environment)](https://food-safety-bc-integration.mybluemix.net/manageUsers). Navigate to **System IDs** and click **Add System ID**. Enter a unique name for the new System ID, and the Service ID string that you saved in step 5:
+[(Production Environment)](https://food.ibm.com/manageUsers)
+[(Integration/Sandbox Environment)](https://sandbox.food.ibm.com/manageUsers). Navigate to **System IDs** and click **Add System ID**. Enter a unique name for the new System ID, and the Service ID string that you saved in step 5:
 <div align='center'><img src="images/MMO-auth_6.png" width='75%' height='75%'></div>
 
 ## Obtain an IBM Cloud IAM token
@@ -103,12 +103,12 @@ a. The System User copies the following cURL command:
 
 **Production Environment**
 ```bash
-curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://fs-identity-proxy.mybluemix.net/exchange_token/v1/organization/{ProductionOrganizationId}
+curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://food.ibm.com/ift/api/identity-proxy/exchange_token/v1/organization/{ProductionOrganizationId}
 ```
 
-**Integration Environment (existing solution members)**
+**Integration/Sandbox Environment (existing solution members)**
 ```bash
-curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://fs-identity-proxy-integration.mybluemix.net/exchange_token/v1/organization/{IntegrationOrganizationId}
+curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://sandbox.food.ibm.com/ift/api/identity-proxy/exchange_token/v1/organization/{IntegrationOrganizationId}
 ```
 
 b. The System User replaces `IAM_RESP_BODY` with the IBM Cloud IAM JSON object ("access_token" value) returned from the previous [Obtain an IBM Cloud IAM token](#obtain-an-ibm-cloud-iam-token) step.
@@ -125,7 +125,7 @@ curl - X POST - H 'Content-Type: application/json' - d '
 	"expires_in": 3600,
 	"expiration": 1525367304
 }
-' https: //fs-identity-proxy.mybluemix.net//exchange_token/v1/organization/38d1...
+' https://food.ibm.com/ift/api/identity-proxy/exchange_token/v1/organization/38d1...
 ```
 
 **NOTE:** If the Organization ID is unknown for the corresponding zone, it can be found in the `SYSTEM IDS` tab under the `User Management` section of the UI:
@@ -185,18 +185,18 @@ Example Response:
 2) Verify the correct zone is being targeted in the CURL command. There are separate endpoints for Integration and Production:
 
     **Production Environment**  
-    URL: https://fs-identity-proxy.mybluemix.net
+    Base URL: https://food.ibm.com
 
     Command: 
     ```bash
-    curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://fs-identity-proxy.mybluemix.net/exchange_token/v1/organization/{ProductionOrganizationId}
+    curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://food.ibm.com/ift/api/identity-proxy/exchange_token/v1/organization/{ProductionOrganizationId}
     ```
     **Integration Environment**   
-    URL: https://fs-identity-proxy-integration.mybluemix.net
+    Base URL: https://sandbox.food.ibm.com/ift/api/identity-proxy/exchange_token/v1/
 
     Command:
     ```bash
-    curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://fs-identity-proxy-integration.mybluemix.net/exchange_token/v1/organization/{IntegrationOrganizationId}
+    curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://sandbox.food.ibm.com/ift/api/identity-proxy/exchange_token/v1/organization/{IntegrationOrganizationId}
     ```
 
 3) Verify the correct Organization ID is being provided in the CURL command. There are separate Organization IDs for each corresponding zone. For example, if targeting the Integration zone, you must provide the Integration zone Organization Id. Again, if the Organization ID is unknown for the corresponding zone, it can be found in the `SYSTEM IDS` tab under the `User Management` section of the UI.

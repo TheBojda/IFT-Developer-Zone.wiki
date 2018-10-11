@@ -27,7 +27,7 @@ In either case, the user (human, system or application) uploading the data must 
 ## Prerequisites
 To upload data (XML messages) to IBM Food Trust, the user (human, system or application) must have a valid [IBMid](https://www.ibm.com/account/us-en/signup/register.html). Each IBMid must also be registered with IBM Food Trust, by the Organization Administrator: 
 
-1. **Register human users**: Register the user's IBMid (email address) with IBM Food Trust, at [Manage Users Dashboard](https://food-safety-bc.mybluemix.net/manageUsers).
+1. **Register human users**: Register the user's IBMid (email address) with IBM Food Trust, at [Manage Users Dashboard](https://food.ibm.com/manageUsers).
 
 2. **Register system users and applications**: Obtain a ServiceId for each system user, as described in the Prerequisite section in [How To Get an Authentication Token for System Users](How-To-Get-an-Authentication-Token-for-System-Users).
 
@@ -35,7 +35,7 @@ To upload data (XML messages) to IBM Food Trust, the user (human, system or appl
 Use the following steps to manually (using the Swagger API) upload data to IBM Food Trust. An authenticated and registered user ID (human users only) is required. Each successfully submitted XML message creates an asset on the network:
 
 1. Sign in to IBM with your [IBMid](https://www.ibm.com/account/us-en/signup/register.html).
-2. Connect to the Swagger [IBM Food Trust API](https://fs-connector.mybluemix.net/swagger-ui.html#/).
+2. Connect to the Swagger [IBM Food Trust API](https://food.ibm.com/ift/api/connector/swagger-ui.html).
 3. Expand the **Assets** **POST /fs/connector/v1/assets** API.
 4. From your local system, copy the XML message file contents (e.g. EPCIS event, Purchase Order, Receive Advice or Despatch Advice); then paste the contents into the **Create Asset** API Parameters **asset** field. 
 5. At the bottom of the API, upload the XML message (data) by clicking the **Try it out!** button.
@@ -49,7 +49,7 @@ If necessary, follow the process to [obtain a valid token](How-To-Get-an-Authent
 Complete the following process to configure a system user or application (authenticated ServiceId) to automatically upload data to IBM Food Trust:
 
 1. Retrieve a token for the ServiceId from IBM Food Trust Authentication.
-1. Start a POST request to: `https://fs-connector.mybluemix.net/fs/connector/v1/assets`
+1. Start a POST request to: `https://food.ibm.com/ift/api/connector/fs/connector/v1/assets`
 1. Paste the token in the **Authorization Header**, as follows: `Bearer` &lt;token&gt;.
 1. Submit the XML message to IBM Food Trust.
 1. Receive a new Asset ID from IBM Food Trust, which indicates a successful POST and upload of data.
@@ -59,7 +59,7 @@ Complete the following process to configure a system user or application (authen
 The following command line example POST request uses the cURL command to send the XML message file **EPCIS_Observation.xml** to the IBM Food Trust service (URL). The user's Bearer (onboarding) token is specified:
 
 ```powershell
-$ curl -X POST --header 'Content-Type: application/xml' --header 'Accept: application/json' --header 'Authorization: Bearer <ONBOARDING_TOKEN>' -d @EPCIS_Observation.xml 'https://fs-connector.mybluemix.net/fs/connector/v1/assets'
+$ curl -X POST --header 'Content-Type: application/xml' --header 'Accept: application/json' --header 'Authorization: Bearer <ONBOARDING_TOKEN>' -d @EPCIS_Observation.xml 'https://food.ibm.com/ift/api/connector/fs/connector/v1/assets'
 ```
 
 A successful POST returns the following message containing a list of the asset ids created:
