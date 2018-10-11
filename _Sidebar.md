@@ -11,6 +11,7 @@
     5. [IBM Food Trust Message Codes](doc-Message-Codes)
     6. [IBM Food Trust Updates](doc-IBMFoodTrust-Updates)
     7. [Getting Started Checklist](doc-Onboarding-Checklist)
+        1. [Firewall Settings](doc-firewall-settings)
 
 2. **[Data conversion tools](tools)**
     1. [Spreadsheet Converter](tool-Spreadsheet-Converter)
