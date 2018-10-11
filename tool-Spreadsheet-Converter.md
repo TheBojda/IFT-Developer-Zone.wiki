@@ -29,7 +29,7 @@ Click any sample link to view or save the sample spreadsheet file:
 * [Despatch Advice](files/spreadsheet_converter/samples/DespatchAdvice.xlsx)
 * [Disaggregation](files/spreadsheet_converter/samples/Disaggregation.xlsx)
 * [Master Facility](files/spreadsheet_converter/samples/Facility.xlsx)
-* [Master Item](files/spreadsheet_converter/samples/Item.xlsx)
+* [Master Product](files/spreadsheet_converter/samples/Product.xlsx)
 * [Observation](files/spreadsheet_converter/samples/Observation.xlsx)
 * [Payloads](files/spreadsheet_converter/samples/Payloads.xlsx)
 * [Purchase Order](files/spreadsheet_converter/samples/PurchaseOrder.xlsx)
@@ -47,7 +47,7 @@ Click any template link to save the blank spreadsheet file; select `Excel Workbo
 * [Despatch Advice](files/spreadsheet_converter/templates/DespatchAdvice.xltx)
 * [Disaggregation](files/spreadsheet_converter/templates/Disaggregation.xltx)
 * [Master Facility](files/spreadsheet_converter/templates/Facility.xltx)
-* [Master Item](files/spreadsheet_converter/templates/Item.xltx)
+* [Master Product](files/spreadsheet_converter/templates/Product.xltx)
 * [Observation](files/spreadsheet_converter/templates/Observation.xltx)
 * [Payloads](files/spreadsheet_converter/templates/Payloads.xltx)
 * [Purchase Order](files/spreadsheet_converter/templates/PurchaseOrder.xltx)
@@ -78,7 +78,7 @@ Click any sample link to view or save the sample spreadsheet file:
 | Despatch Advice | - [Despatch Advice specific fields](files/spreadsheet_converter/documentation/spreadsheet_help_despatch_advice.xlsx) <br> - [Entitlement Modes](files/spreadsheet_converter/documentation/spreadsheet_help_entitlement_mode.xlsx) <br> - [Product related fields](files/spreadsheet_converter/documentation/spreadsheet_help_item_related_fields.xlsx) <br> - [Facility related fields](files/spreadsheet_converter/documentation/spreadsheet_help_facility_related_fields.xlsx) |
 | Disaggregation | - [Disaggregation specific fields](files/spreadsheet_converter/documentation/spreadsheet_help_disaggregation.xlsx) <br> - [Entitlement Modes](files/spreadsheet_converter/documentation/spreadsheet_help_entitlement_mode.xlsx) <br> - [Product related fields](files/spreadsheet_converter/documentation/spreadsheet_help_item_related_fields.xlsx) <br> - [Facility related fields](files/spreadsheet_converter/documentation/spreadsheet_help_facility_related_fields.xlsx)|
 | Master Facility | - [Master Facility specific fields](files/spreadsheet_converter/documentation/spreadsheet_help_facilities.xlsx) <br> - [Entitlement Modes](files/spreadsheet_converter/documentation/spreadsheet_help_entitlement_mode.xlsx) |
-| Master Item | - [Master Item ](files/spreadsheet_converter/documentation/spreadsheet_help_items.xlsx) <br> - [Entitlement Modes](files/spreadsheet_converter/documentation/spreadsheet_help_entitlement_mode.xlsx) |
+| Master Product | - [Master Product ](files/spreadsheet_converter/documentation/spreadsheet_help_items.xlsx) <br> - [Entitlement Modes](files/spreadsheet_converter/documentation/spreadsheet_help_entitlement_mode.xlsx) |
 | Observation | - [Observation specific fields](files/spreadsheet_converter/documentation/spreadsheet_help_observation.xlsx) <br> - [Entitlement Modes](files/spreadsheet_converter/documentation/spreadsheet_help_entitlement_mode.xlsx) <br> - [Product related fields](files/spreadsheet_converter/documentation/spreadsheet_help_item_related_fields.xlsx) <br> - [Facility related fields](files/spreadsheet_converter/documentation/spreadsheet_help_facility_related_fields.xlsx) |
 | Payloads | - [Payload specific fields](files/spreadsheet_converter/documentation/spreadsheet_help_payload.xlsx) <br> - [Entitlement Modes](files/spreadsheet_converter/documentation/spreadsheet_help_entitlement_mode.xlsx) <br> - [Product related fields](files/spreadsheet_converter/documentation/spreadsheet_help_item_related_fields.xlsx) |
 | Purchase Order | - [Purchase Order specific fields](files/spreadsheet_converter/documentation/spreadsheet_help_purchase_order.xlsx) <br> - [Entitlement Modes](files/spreadsheet_converter/documentation/spreadsheet_help_entitlement_mode.xlsx) <br> - [Product related fields](files/spreadsheet_converter/documentation/spreadsheet_help_item_related_fields.xlsx) <br> - [Facility related fields](files/spreadsheet_converter/documentation/spreadsheet_help_facility_related_fields.xlsx) |
