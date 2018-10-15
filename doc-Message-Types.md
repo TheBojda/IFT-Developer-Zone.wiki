@@ -8,6 +8,8 @@ With the exception of Facility Certificates, each message uploaded to IBM Food T
 1. [Business Transactions](#business-transactions)
 1. [EPCIS Events](#epcis-events)
 1. [Certificate Data](#certificate-data)
+1. [Payload Data](#payload)
+1. [Cryptographic Signing](#cryptographic-signing)
 
 These data types, and their associated message types, are explained in the following sections.
 
@@ -237,3 +239,15 @@ The following example shows facility certificate metadata (JSON):
     "scope": "Something"
 }
 ```
+
+## Payload
+
+Submit generic string-encoded payloads can be submitted to IBM Food Trust. 
+
+An annotated sample of [the XML payload can be found here.](xml_Payload)
+
+## Cryptographic Signing
+
+Submit encoded public signing keys to IBM Food Trust with an XML format. Detailed information can be found on the [Cryptographic Data page](Cryptographic-Signing-of-Data).
+
+An annotated sample of [the XML payload can be found here.](xml_PublicSigningKey)
