@@ -77,8 +77,13 @@ Obtain an IBM Cloud IAM token:
 
 a. The System User copies the following cURL command:
 
+North America:
 ```bash
 curl -X POST --header "Content-Type: application/x-www-form-urlencoded" --data "grant_type=urn:ibm:params:oauth:grant-type:apikey" --data "apikey=<API_KEY>" https://iam.ng.bluemix.net/oidc/token
+```
+EU:
+```bash
+curl -X POST --header "Content-Type: application/x-www-form-urlencoded" --data "grant_type=urn:ibm:params:oauth:grant-type:apikey" --data "apikey=<API_KEY>" https://iam.eu-gb.bluemix.net/oidc/token
 ```
 
 b. The System User replaces `<API_KEY>` with the **apiKey** value from the JSON key file, and runs the command.
