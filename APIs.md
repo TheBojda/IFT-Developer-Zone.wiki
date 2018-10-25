@@ -31,7 +31,7 @@ The IBM Food Trust API documented below is the only API that a customer can acce
 Call the Asset endpoint to submit an XML message to the IBM Food Trust solution in the [required message format](doc-Message-Types). For help generating XML messages in the correct format, the [XML Generator](tool-XML-Generator) and [Spreadsheet Converter](tool-Spreadsheet-Converter) tools are available.
 
 #### Swagger
-The IBM Food Trust API endpoints are documented in [Swagger](https://fs-connector.mybluemix.net/swagger-ui.html):
+The IBM Food Trust API endpoints are documented in [Swagger](https://food.ibm.com/ift/api/connector/swagger-ui.html):
 
 | HTTP Method| Endpoint | Purpose |
 | --- | --- | --- |
@@ -53,7 +53,7 @@ One of three responses is typically returned by this endpoint:
 | 401 | User Unauthorized |
 
 ##### Error Responses
- * 401: User Unauthorized.  A 401 response indicates a problem with the credentials (username/password/client_id) submitted to the endpoint. Ensure that the correct credentials for a System ID, created using the [Manage Users Dashboard](https://food-safety-bc.mybluemix.net/manageUsers), are submitted.
+ * 401: User Unauthorized.  A 401 response indicates a problem with the credentials (username/password/client_id) submitted to the endpoint. Ensure that the correct credentials for a System ID, created using the [Manage Users Dashboard](https://food.ibm.com/manageUsers), are submitted.
 * 400: Bad Data.  A  400 response indicates a problem with the uploaded data. The response includes a detailed description of the problem.
 
 For additional error messages, refer to [IBM Food Trust Solution Errors](api-Error-Messages).
@@ -64,7 +64,7 @@ For additional error messages, refer to [IBM Food Trust Solution Errors](api-Err
 Call the Certificate endpoint to send certificate JSON to the IBM Food Trust solution in the [required message format](doc-Message-Types#certificate-data)
 
 #### Swagger
-The IBM Food Trust Certificate API endpoint is documented in [Swagger](https://fs-certificate-management.mybluemix.net/v2/swagger/):
+The IBM Food Trust Certificate API endpoint is documented in [Swagger](https://food.ibm.com/ift/api/cert-mgmt/v2/swagger/):
 
 | HTTP Verb | Endpoint | Purpose |
 | --- | --- | --- |
@@ -84,7 +84,7 @@ One of three responses is typically returned by the Certificate endpoint:
 | 401 | User Unauthorized |
 
 ##### Error Responses
- * 401: User Unauthorized.  A 401 response indicates a problem with the credentials (username/password/client_id) submitted to the endpoint. Ensure that the correct credentials for a System ID, created using the [Manage Users Dashboard](https://food-safety-bc.mybluemix.net/manageUsers), were submitted.
+ * 401: User Unauthorized.  A 401 response indicates a problem with the credentials (username/password/client_id) submitted to the endpoint. Ensure that the correct credentials for a System ID, created using the [Manage Users Dashboard](https://food.ibm.com/manageUsers), were submitted.
 * 400: Bad Data.  A  400 response indicates a problem with the uploaded data. The response includes a detailed description of the problem.
 
 For additional error messages, refer to [IBM Food Trust Solution Errors](api-Error-Messages).

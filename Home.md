@@ -25,6 +25,6 @@ To successfully upload data to IBM Food Trust, you must meet the following prere
 - Your Organization and your Account Administrator are registered with IBM Food Trust. 
 - You are registered with IBM Food Trust and assigned to the **Onboarding Team Member** role.
 - You are familiar with using REST APIs to send data programmatically. 
-- You are familiar with the [IBM Food Trust Connector API](https://fs-connector-integration.mybluemix.net/swagger-ui.html).
+- You are familiar with the [IBM Food Trust Connector API](https://food.ibm.com/ift/api/connector/swagger-ui.html).
 
 IBM Food Trust is based on GS1 standards; understanding the [GS1 Business Data Model](http://apps.gs1.org/GDD/_layouts/help.aspx?Lcid=1033&Key=WSSEndUser&ShowNav=true) can facilitate the data upload process.

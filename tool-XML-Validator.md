@@ -12,7 +12,7 @@ Message Validator checks URNs for the correct length and digits, and for the cor
 
 ## Usage
 
-To submit XML to the Message Validator (https://fs-validator.mybluemix.net), the user must be registered and authenticated to the IBM Food Trust solution. The user must also [obtain a valid authentication token](How-To-Get-an-Authentication-Token-for-System-Users) prior to submission.
+To submit XML to the Message Validator (https://food.ibm.com/ift/api/validator), the user must be registered and authenticated to the IBM Food Trust solution. The user must also [obtain a valid authentication token](How-To-Get-an-Authentication-Token-for-System-Users) prior to submission.
 
 **Authorization Header**
 

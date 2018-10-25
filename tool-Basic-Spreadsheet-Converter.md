@@ -66,10 +66,10 @@ For details on uploading data to IBM Food Trust (integration environment), refer
 **NOTE**: To submit JSON produced by the Spreadsheet File Converter to XML Generator, you must set the strict mode header (X-Strict-Mode) to `false`, as described in the [XML Generator Usage](tool-XML-Generator#usage) documentation.
 
 ## Swagger
-The [Spreadsheet File Converter API](https://ift-converter.mybluemix.net/swagger-ui.html#!/Convert/convertFileUsingPOST) is available on Swagger.
+The [Basic Spreadsheet File Converter API](https://food.ibm.com/ift/api/basic-converter/swagger-ui.html) is available on Swagger.
 
 ### Endpoint Prerequisite
-To submit data to an [Spreadsheet File Converter](https://ift-converter.mybluemix.net/swagger-ui.html#!/Convert/convertFileUsingPOST) endpoint, you must include the following Authorization Header:
+To submit data to an [Basic Spreadsheet File Converter](https://food.ibm.com/ift/api/basic-converter/swagger-ui.html) endpoint, you must include the following Authorization Header:
 
 | Header | Value |
 | --- | --- |

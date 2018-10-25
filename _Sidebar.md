@@ -21,10 +21,10 @@
     1. [XML Validator](tool-XML-Validator)
 
 3. **[APIs](APIs)**
-    1. [Connector API](https://fs-connector.mybluemix.net/swagger-ui.html)
-    1. [Certificate API](https://fs-certificate-management.mybluemix.net/v2/swagger/)
+    1. [Connector API](https://food.ibm.com/ift/api/connector/swagger-ui.html)
+    1. [Certificate API](https://food.ibm.com/ift/api/cert-mgmt/v2/swagger/)
     1. [Converter API](https://food.ibm.com/ift/api/converter/swagger-ui.html)
-    1. [XML Generator API](https://fs-xml-generator.mybluemix.net/swagger-ui.html)
+    1. [XML Generator API](https://food.ibm.com/ift/api/xml-generator/swagger-ui.html)
     1. [API Error Messages](api-Error-Messages)
 
 4. **How-Tos**

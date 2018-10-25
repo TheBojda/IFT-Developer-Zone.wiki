@@ -48,7 +48,7 @@ Example JSON with Entitlement Mode:
 ``` 
 
 ## Usage
-To submit JSON to the [**XML Generator API**](https://fs-xml-generator.mybluemix.net/swagger-ui.html), the user must be registered and authenticated to the IBM Food Trust solution. The user must also [obtain a valid IBM Food Trust Authentication token](How-To-Get-an-Authentication-Token-for-System-Users) prior to submitting JSON to the XML Generator API.
+To submit JSON to the [**XML Generator API**](https://food.ibm.com/ift/api/xml-generator/swagger-ui.html), the user must be registered and authenticated to the IBM Food Trust solution. The user must also [obtain a valid IBM Food Trust Authentication token](How-To-Get-an-Authentication-Token-for-System-Users) prior to submitting JSON to the XML Generator API.
 
 **Authorization Header**
 
@@ -72,7 +72,7 @@ The following header and value are required for Strict Mode:
 
 
 ## Swagger API
-The [IBM Food Trust XML Generator API](https://fs-xml-generator.mybluemix.net/swagger-ui.html) provides the following endpoints for generating XML:
+The [IBM Food Trust XML Generator API](https://food.ibm.com/ift/api/xml-generator/swagger-ui.html) provides the following endpoints for generating XML:
 
 | HTTP Method| Endpoint | Purpose | Sample |
 | --- | --- | ---| --- |
