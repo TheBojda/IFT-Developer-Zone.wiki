@@ -26,6 +26,18 @@ IBM Food Trust requires an authentication to submit data to the system. Please s
 The IBM Food Trust API documented below is the only API that a customer can access that writes data to the Blockchain. The invocation of this API sends an XML document to Food Trust which is then stored on blockchain. 
 >**Users must ensure that no personal data is contained in any free text fields in the submitted XML document, or in any comments.**
 
+### User-Agent request header
+When submitting requests programatically to IBM Food Trust APIs, it is recommended that the User-Agent request header is set to a string with the organization name.  Optionally, the program name and version can be added to the string.
+
+Example using organization name:
+```
+User-Agent: OrganizationName
+```
+
+Example using organization name, program name, and program version:
+```
+User-Agent: OrganizationName-ProgramName/1.0
+```
 
 ### Post Asset XML
 Call the Asset endpoint to submit an XML message to the IBM Food Trust solution in the [required message format](doc-Message-Types). For help generating XML messages in the correct format, the [XML Generator](tool-XML-Generator) and [Spreadsheet Converter](tool-Spreadsheet-Converter) tools are available.
