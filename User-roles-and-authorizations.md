@@ -1,32 +1,47 @@
-# User roles and authorizations
-The IBM Food Trust solution assigns predefined **Roles** that grant human users **Authorization** to execute specific network tasks on behalf of their **Organization**. Assigning roles enables **Account Administrators** to easily control the level of access provided to each individual user in their Organization.
+# User roles
+IBM Food Trust provides static **Roles** that grant human users authorization to execute network tasks on behalf of their **Organization**. Assigning roles enables **Account Administrators** to easily control the level of access provided to each individual user in their Organization.
 
 When **Onboarding** new human users to the IBM Food Trust solution, an Account Administrator for your Organization must assign one or more Roles to each user. Before assigning roles, the following prerequisites must be met: 
 
-* Your Organization and your Account Administrator must be onboarded to IBM Food Trust.
-* Each user being onboarded must have a registered IBMid: https://w3id.sso.ibm.com.
+* Your Organization and your Account Administrator **must be onboarded** to IBM Food Trust.
+* Each user being onboarded **must have a registered IBMid**: https://w3id.sso.ibm.com.
 
-**Note**: System users are not assigned Roles in IBM Food Trust.
+**Note**: System users are not assigned roles in IBM Food Trust.
 
-## Roles
+## Roles and authorizations
 
-The IBM Food Trust solution provides the following predefined user roles:
+IBM Food Trust **Roles** and **Authorizations** are detailed below (Table 1). Each IBM Food Trust human user can be assigned to multiple roles; system users are not assigned to roles. Note that ONLY the Account Administrator role inherits authorizations granted by other roles, as described in the table. 
 
-**Account Owner** - Specific human user who can: Manage Organization account settings and subscriptions (Membership). 
+Table 1. IBM Food Trust Roles and Authorizations
 
-**Account Administrator** - Specific human user who can: a) Add, Delete, and Modify users; b) Modify Organization settings.
+| User Role | Authorizations | Module* |
+| --------- | ------------- | ------ |
+| **(All registered users)**  | View Organization's IBM Food Trust home page           | Home |
+|                             | Read and Download all data uploaded by user's Organization | Data |
+|                             | Read all data shared with user's Organization          | Trace |  
+|                             | View Organization's IBM Food Trust usage               | Activity |  
+|                             | Read Certificates owned by user's Organization         | Certificates |
+|                             | Read Certificates shared with user's Organization      | Certificates |
+|                             |                                                        |              |
+| **Onboarding Team Member**  | Upload data for user's Organization                    | Data         |
+|                             | Create Products and Facilities                         | Onboarding   |             
+|                             | Create Product Scenarios                               | Onboarding   |
+|                             | Bulk Upload Product Scenario data                      | Onboarding   |
+|                             | Select or Change Organization's Data Access Control Policy       | Onboarding   |
+|                             |                                                        |              |
+|  **Certificate Manager**    | Create and Modify certificates for user's Organization | Certificates |
+|                             |                                                        |              |
+|  **Account Administrator**  | Create and Modify human users and system users         | Users        |
+|                             | Assign and Modify user roles                           | Users        |
+|                             |                                                        |              |
+|  **Account Owner**          | Purchase and Renew subscriptions to IBM Food Trust Modules | Membership   |   
+|                             |                                                        |              |
 
-**Certifications Manager** - Specific human user who can: Add, Delete, and Modify Certifications (Certificates and related documents). 
+**&#42; Subscriptions required for optional modules**
 
-**Food Safety Team Member** - General human user who can: a) View data (with Organization-level authorization); b) Trace products; c) View certifications.
+## Procedure - Add or Modify Role assignments
 
-**Onboarding Team Member** - Specific human user who can: a) Create product scenarios; b) Upload data.
-
-**Note**: Only the Organization that owns (uploads) data can grant access to the data to another Organization.
-
-## Procedure - Add or Modify Roles 
-
-An Account Administrator for your Organization can Add or Modify Roles:
+An **Account Administrator** for your Organization can Add or Modify User Role assignments:
 
 1. Log in to the IBM Food Trust UI, as Account Administrator.
 1. Select the User Management component.
