@@ -8,7 +8,7 @@
 2. [Certificate API](https://food.ibm.com/ift/api/cert-mgmt/v2/swagger/)
 3. [Converter API](https://food.ibm.com/ift/api/converter/swagger-ui.html)
 4. [XML Generator API](https://food.ibm.com/ift/api/xml-generator/swagger-ui.html)
-5. [Trace API](https://github.com/IBM/IFT-Developer-Zone/wiki/Trace-API)
+5. [Trace API](https://food.ibm.com/ift/api/outbound/api-docs/)
 
 **Attention:** To authenticate to the **Connector, Converter, and XML Generator APIs** as a human user, simply click the **Authenticate here first** link at the top of the Swagger page. 
 
