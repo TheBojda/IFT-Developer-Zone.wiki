@@ -7,7 +7,7 @@ The **Trace API** allows authorized users (human and system) to retrieve trace i
 1. [Prerequisites](#Prerequisites)
 2. [Getting Started](#getting-started)
 3. [Swagger](#swagger)
-4. [Trace API](#iftapioutboundv1trace)
+4. [Trace API](#api-endpoint)
    1. [Parameters](#parameters)
    2. [Example Query](#example-query)
    3. [Response Model](#response-model)
