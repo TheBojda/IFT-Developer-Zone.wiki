@@ -25,7 +25,7 @@
     1. [Certificate API](https://food.ibm.com/ift/api/cert-mgmt/v2/swagger/)
     1. [Converter API](https://food.ibm.com/ift/api/converter/swagger-ui.html)
     1. [XML Generator API](https://food.ibm.com/ift/api/xml-generator/swagger-ui.html)
-    1. [Trace API](https://github.com/IBM/IFT-Developer-Zone/wiki/Trace-API)
+    1. [Trace API](https://github.ibm.com/FoodSafety/developer-zone/wiki/Trace-API)
     1. [API Error Messages](api-Error-Messages)
 
 4. **How-Tos**

@@ -1,3 +1,5 @@
+# IBM Confidential - This is under development and represents current work in progress.  Subject to change as it is being developed! - IBM Confidential
+
 # Welcome to the IBM Food Trust&trade; Trace API
 
 The **Trace API** allows authorized users (human and system) to retrieve trace information from **IBM Food Trust&trade;** for events, products, locations, and associated data.
@@ -7,7 +9,7 @@ The **Trace API** allows authorized users (human and system) to retrieve trace i
 1. [Prerequisites](#Prerequisites)
 2. [Getting Started](#getting-started)
 3. [Swagger](#swagger)
-4. [Trace API](#api-endpoint)
+4. [Trace API](#iftapioutboundv1trace)
    1. [Parameters](#parameters)
    2. [Example Query](#example-query)
    3. [Response Model](#response-model)
