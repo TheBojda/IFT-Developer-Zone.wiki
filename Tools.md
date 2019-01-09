@@ -10,7 +10,7 @@ Depending on the task, you will call a specific API to run the tool:
 
 1. [Spreadsheet Converter API](https://food.ibm.com/ift/api/converter/swagger-ui.html)
 1. [XML Generator API](https://food.ibm.com/ift/api/xml-generator/swagger-ui.html)
-1. [XML Validator](https://food.ibm.com/ift/api/validator)
+1. [XML Validator](tool-XML-Validator)
 
 When you are done, you will use the [Connector API](https://fs-connector.mybluemix.net/swagger-ui.html) to upload your data to IBM Food Trust.
     
