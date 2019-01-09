@@ -41,7 +41,7 @@
         <!--List of child instance-level objects (SSCC, SGTIN) that are being disaggregated from parent object.--> 
         <!--LGTINs and other class-level objects go in childQuantityList (see below)-->
         <!--General SGTIN syntax: urn:epc:id:sgtin:CompanyPrefix.IndicatorDigitAndItemRef.SerialNumber-->
-        <!--CompanyPrefix.ItemRefAndIndicator ahould have 13 digits (without counting dots).-->
+        <!--CompanyPrefix.ItemRefAndIndicator should have 13 digits (without counting dots).-->
         <!--CompanyPrefix is equal to the CompanyPrefix derived from GTIN-14.-->
         <!--ItemRefAndIndicator is formed by concatenating the first digit (Indicator) from GTIN-14 with ItemRef digits from GTIN-14.-->
         <!--GTIN-14 check digit is dropped.--> 
@@ -107,7 +107,7 @@
           <!--List of child class-level objects like LGTINS (GTIN+lot) along with their quantity and unit of measure.-->
           <!--LGTINs should be constructed to be as unique as possible; by concatenating time/date of creation with object id, e.g.-->
           <!--General LGTIN syntax: urn:epc:class:lgtin:CompanyPrefix.IndicatorDigitAndItemRef.Lot-->
-          <!--CompanyPrefix.ItemRefAndIndicator ahould have 13 digits (without counting dots).-->
+          <!--CompanyPrefix.ItemRefAndIndicator should have 13 digits (without counting dots).-->
           <!--CompanyPrefix is equal to the CompanyPrefix derived from GTIN.-->
           <!--ItemRefAndIndicator is formed by concatenating the first digit (Indicator) from GTIN with ItemRef digits from GTIN.-->
           <!--GTIN check digit is dropped.-->
