@@ -13,7 +13,7 @@ You can use the following table to reference the accepted pattern codes specifie
 | Code | Example and Syntax |
 | --- | --- | 
 | EPC-SSCC | `urn:epc:id:sscc:5012345.0678901234` <br> `urn:epc:id:sscc:<CompanyPrefix>.<SerialRefAndExtension>`(17 Digits) |
-| EPC-SGTIN | `urn:epc:id:sgtin:0614141.107346.2017` <br> `urn:epc:id:sgtin:0614141.107346.2017` <br> `urn:epc:id:sgtin:<CompanyPrefix>.<IndicatorDigit><ItemRef>.<SerialNumber>`(13 Digits + Serial Number)|
+| EPC-SGTIN | `urn:epc:id:sgtin:0614141.107346.2017` <br> `urn:epc:id:sgtin:<CompanyPrefix>.<IndicatorDigit><ItemRef>.<SerialNumber>`(13 Digits + Serial Number)|
 | EPC-SGLN |  `urn:epc:id:sgln:0614141.00777.0` <br> `urn:epc:id:sgln:<CompanyPrefix>.<LocationReference>.<Extension>`(12 Digits + Extension)  |
 | EPC-LGTIN | `urn:epc:class:lgtin:0614141.107346.101` <br> `urn:epc:class:lgtin:<CompanyPrefix>.<IndicatorDigit><ItemRef>.<Lot>`(13 digits + Lot)|
 | EPC-GTIN |  `urn:epc:idpat:sgtin:0614141.107346.*` <br> `urn:epc:idpat:sgtin:<CompanyPrefix>.<ItemRefAndIndicator>.*`(13 Digits + '*')|
