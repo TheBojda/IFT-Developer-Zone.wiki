@@ -13,7 +13,7 @@
     7. [Getting Started Checklist](doc-Onboarding-Checklist)
         1. [Firewall Settings](doc-firewall-settings)
 
-2. **[Data conversion tools](tools)**
+2. **[Tools](tools)**
     1. [Spreadsheet Converter](tool-Spreadsheet-Converter)
         1. [Sample spreadsheet files](tool-Spreadsheet-Converter#sample-spreadsheets)
         1. [Empty spreadsheet template files](tool-Spreadsheet-Converter#empty-spreadsheet-templates)
@@ -27,15 +27,22 @@
     1. [XML Generator API](https://food.ibm.com/ift/api/xml-generator/swagger-ui.html)
     1. [API Error Messages](api-Error-Messages)
 
-4. **How-Tos**
+4. **3rd Party Connections**
+    1. SAP Connector **(Post Q1)**
+
+5. **How-Tos**
     1. [How do I get an authentication token for system users?](How-To-Get-an-Authentication-Token-for-System-Users)
         1. [Java Code Sample](How-To-Get-an-Authentication-Token-for-System-Users-Java-Code-Sample)
         2. [Type Script Code Sample](How-To-Get-an-Authentication-Token-for-System-Users-Typescript-Code-Sample)
         3. [IBM Integration Bus (IIB)](How-To-Get-an-Authentication-Token-for-System-Users-IIB-Sample)
-    2. [How to submit a message to production with an authorization token](how-to-upload-data-to-IBMFoodTrust)
-    3. [How to use the Excel Template files](how-to-use-excel-templates)
-    4. [How to assign user roles](user-roles-and-authorizations)
+    2. [Human user authentication via Swagger](Human-user-authentication-via-Swagger)
+    3. [How to submit a message to production with an authorization token](how-to-upload-data-to-IBMFoodTrust)
+    4. [How to use the Excel Template files](how-to-use-excel-templates)
+    5. [How to assign user roles](user-roles-and-authorizations)
+    6. [How to use the Certificate Manager](how-to-use-the-certificate-manager)
+    7. [Uploading Test Data](Uploading-Test-Data)
 
-5. **[As-is Code Samples](doc-as-is-code-samples)**
+6. **[As-is Code Samples](doc-as-is-code-samples)**
 
-6. [**FAQ**](FAQ)
+7. [**FAQ**](FAQ)
+
