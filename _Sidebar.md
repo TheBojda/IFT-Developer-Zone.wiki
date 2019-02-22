@@ -17,18 +17,16 @@
     1. [Spreadsheet Converter](tool-Spreadsheet-Converter)
         1. [Sample spreadsheet files](tool-Spreadsheet-Converter#sample-spreadsheets)
         1. [Empty spreadsheet template files](tool-Spreadsheet-Converter#empty-spreadsheet-templates)
-    1. [XML Generator](tool-XML-Generator)
-    1. [XML Validator](tool-XML-Validator)
 
 3. **[APIs](APIs)**
     1. [Connector API](https://food.ibm.com/ift/api/connector/swagger-ui.html)
     1. [Certificate API](https://food.ibm.com/ift/api/cert-mgmt/v2/swagger/)
     1. [Converter API](https://food.ibm.com/ift/api/converter/swagger-ui.html)
-    1. [XML Generator API](https://food.ibm.com/ift/api/xml-generator/swagger-ui.html)
     1. [API Error Messages](api-Error-Messages)
 
-4. **3rd Party Connections**
-    1. SAP Connector **(Post Q1)**
+4. **Deprecated Tools and APIs**
+    1. [XML Generator](tool-XML-Generator)
+    1. [XML Validator](tool-XML-Validator)
 
 5. **How-Tos**
     1. [How do I get an authentication token for system users?](How-To-Get-an-Authentication-Token-for-System-Users)
@@ -42,7 +40,5 @@
     6. [How to use the Certificate Manager](how-to-use-the-certificate-manager)
     7. [Uploading Test Data](Uploading-Test-Data)
 
-6. **[As-is Code Samples](doc-as-is-code-samples)**
-
-7. [**FAQ**](FAQ)
+6. [**FAQ**](FAQ)
 

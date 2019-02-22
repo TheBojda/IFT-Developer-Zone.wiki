@@ -1,5 +1,7 @@
 # XML Generator
 
+**Usage of XML Generator is deprecated and functionality will be restricted.**
+
 **Contents:**
 1. [Overview](#overview)
 1. [Usage](#usage)
@@ -8,8 +10,6 @@
 
 ## Overview
 IBM Food Trust XML Generator converts JSON objects into valid XML files for uploading to IBM Food Trust object storage. XML Generator can create single event XML files, and XML scenarios, which are groups of messages that represent logical supply chain processes. 
-
-Microsoft&reg; Excel files can be submitted to the [Basic Excel Converter API](tool-Basic-Spreadsheet-Converter), which returns them as  JSON Objects for conversion to XML. For details on uploading data to IBM Food Trust (integration environment), refer to [submitting a message to IBM Food Trust](how-to-upload-data-to-IBMFoodTrust).
 
 **Attention**: To comply with data privacy laws, **NO** data that personally identifies an individual can be submitted to IBM Food Trust.
 

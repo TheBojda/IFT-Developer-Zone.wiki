@@ -1,4 +1,5 @@
 # XML Validator
+**Usage of XML Validator is deprecated and functionality will be restricted.**
 
 **Contents:**
 1. [Overview](#overview)
