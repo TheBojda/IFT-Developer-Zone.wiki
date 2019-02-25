@@ -91,7 +91,7 @@ Business Transaction Data Type | Message Type | Sample XML Message
 
 The **Purchase Order (PO)** XML message type corresponds to the GS1 Order XML message type, and describes a specific trade item transaction in IBM Food Trust.
 
-Purchase Order Data is generally uploaded by the seller, and includes the following data points:  
+Purchase Order Data is generally uploaded by the buyer, and includes the following data points:  
 
 - Buyer GLN (or IBM Food Trust Facility ID)
 - Receiving Facility GLN (or IBM Food Trust Facility ID)
