@@ -35,10 +35,9 @@
         3. [IBM Integration Bus (IIB)](How-To-Get-an-Authentication-Token-for-System-Users-IIB-Sample)
     2. [Human user authentication via Swagger](Human-user-authentication-via-Swagger)
     3. [How to submit a message to production with an authorization token](how-to-upload-data-to-IBMFoodTrust)
-    4. [How to use the Excel Template files](how-to-use-excel-templates)
-    5. [How to assign user roles](user-roles-and-authorizations)
-    6. [How to use the Certificate Manager](how-to-use-the-certificate-manager)
-    7. [Uploading Test Data](Uploading-Test-Data)
+    4. [How to assign user roles](user-roles-and-authorizations)
+    5. [How to use the Certificate Manager](how-to-use-the-certificate-manager)
+    6. [Uploading Test Data](Uploading-Test-Data)
 
 6. [**FAQ**](FAQ)
 
