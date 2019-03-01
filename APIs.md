@@ -40,7 +40,7 @@ User-Agent: OrganizationName-ProgramName/1.0
 ```
 
 ### Post Asset XML
-Call the Asset endpoint to submit an XML message to the IBM Food Trust solution in the [required message format](doc-Message-Types). For help generating XML messages in the correct format, the [XML Generator](tool-XML-Generator) and [Spreadsheet Converter](tool-Spreadsheet-Converter) tools are available.
+Call the Asset endpoint to submit an XML message to the IBM Food Trust solution in the [required message format](doc-Message-Types). For help generating XML messages using a spreadsheet, the [Spreadsheet Converter](tool-Spreadsheet-Converter) tool is available.
 
 #### Swagger
 The IBM Food Trust API endpoints are documented in [Swagger](https://food.ibm.com/ift/api/connector/swagger-ui.html):

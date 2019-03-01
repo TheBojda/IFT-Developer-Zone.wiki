@@ -7,16 +7,14 @@
 1. [Connector API](https://food.ibm.com/ift/api/connector/swagger-ui.html)
 2. [Certificate API](https://food.ibm.com/ift/api/cert-mgmt/v2/swagger/)
 3. [Converter API](https://food.ibm.com/ift/api/converter/swagger-ui.html)
-4. [XML Generator API](https://food.ibm.com/ift/api/xml-generator/swagger-ui.html)
-5. [Trace API](https://food.ibm.com/ift/api/outbound/api-docs/)
 
-**Attention:** To authenticate to the **Connector, Converter, and XML Generator APIs** as a human user, simply click the **Authenticate here first** link at the top of the Swagger page. 
+**Attention:** To authenticate to the **Connector, and Converter APIs** as a human user, simply click the **Authenticate here first** link at the top of the Swagger page. 
 
-For the **Certificate** and **Trace** APIs, follow the steps below to authenticate as a human user:
+For the **Certificate** APIs, follow the steps below to authenticate as a human user:
 
-## Certificate and Trace API Authentication (Google Chrome)
+## Certificate API Authentication (Google Chrome)
 
-For the **Certificate** API and the **Trace API**, human users authenticate as follows:
+For the **Certificate** API, human users authenticate as follows:
 
 Open "Google Chrome" and log in to the UI in the desired IBM Food Trust zone.
 
