@@ -5,7 +5,6 @@
 **Contents:**
 1. [Overview](#overview)
 1. [Usage](#usage)
-1. [Swagger API](#swagger-api)
 1. [API Responses](#api-responses)
 
 ## Overview
@@ -70,29 +69,8 @@ The following header and value are required for Strict Mode:
 | --- | --- |
 | X-Strict-Mode | Boolean (default = true) |
 
-
-## Swagger API
-The [IBM Food Trust XML Generator API](https://food.ibm.com/ift/api/xml-generator/swagger-ui.html) provides the following endpoints for generating XML:
-
-| HTTP Method| Endpoint | Purpose | Sample |
-| --- | --- | ---| --- |
-| POST | /do/xml-gen/v1/xml/aggregation | Create Aggregation XML | [here](files/xml_generator/defaults/Aggregation.json) |
-| POST | /do/xml-gen/v1/xml/basicPartyRegistration | Create Master Facility XML | [here](files/xml_generator/defaults/BasicPartyRegistration.json) |
-| POST | /do/xml-gen/v1/xml/despatchAdvice | Create Despatch Advice XML | [here](files/xml_generator/defaults/DespatchAdvice.json) |
-| POST | /do/xml-gen/v1/xml/disaggregation | Create Disaggregation XML | [here](files/xml_generator/defaults/Disaggregation.json) |
-| POST | /do/xml-gen/v1/xml/epcis | Create XML for multiple EPCIS events |  [here](files/xml_generator/defaults/LargeEpcisPartial.json) |
-| POST | /do/xml-gen/v1/xml/itemDataNotification | Create Master Data Item XML | [here](files/xml_generator/defaults/ItemDataNotification.json)|
-| POST | /do/xml-gen/v1/xml/objectAdd | Create EPCIS Object Add XML | [here](files/xml_generator/defaults/ObjectAdd.json) |
-| POST | /do/xml-gen/v1/xml/objectDelete | Create EPCIS Object Delete XML | [here](files/xml_generator/defaults/ObjectDelete.json) |
-| POST | /do/xml-gen/v1/xml/objectObserve | Create EPCIS Object Observe XML | [here](files/xml_generator/defaults/ObjectObserve.json) |
-| POST | /do/xml-gen/v1/xml/purchaseOrder | Create Purchase Order XML | [here](files/xml_generator/defaults/PurchaseOrder.json) |
-| POST | /do/xml-gen/v1/xml/receivingAdvice | Create Receiving Advice XML | [here](files/xml_generator/defaults/ReceivingAdvice.json) |
-| POST | /do/xml-gen/v1/xml/transformation | Create Transformation XML| [here](files/xml_generator/defaults/Transformation.json) |
-| POST | /do/xml-gen/v1/xml/scenario | Create a group of XML messages for a scenario | [here](files/xml_generator/scenario.json) |
-
-
 ## API Responses
-One of three responses is typically returned by calling an **[XML Generator API](#swagger-api)** endpoint:
+One of three responses is typically returned:
 
 | Response | Meaning |
 | --- | ---|
