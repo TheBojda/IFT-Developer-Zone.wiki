@@ -7,7 +7,7 @@ This information is stored in a `Certification` object and linked to a `Facility
 ## Getting Started
 Expand the application menu and select "Certificates".
 
-![](images/cert-mgmt/menu.png)
+![](menu.png)
 
 The Certificate Management module is displayed.
 
