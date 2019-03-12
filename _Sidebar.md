@@ -1,43 +1,46 @@
-# Table of Contents
-1. **[Home](HOME)**
+## IBM Food Trust Developer Docs
 
-    1. [GS1](doc-GS1)
-    2. [IBM Food Trust Components](doc-components)
-        1. [IBM Food Trust IDs](doc-IBMFoodTrust-ID-(identifiers))
-        2. [IBM Food Trust Message Types](doc-Message-Types)
-    3. [Data Entitlement and Access Control](Data-Entitlement-and-Access-Control)
-    4. [Cryptographic Signing of Data](Cryptographic-Signing-of-Data)
-        1. [Code Sample](Code-Sample-for-creating-a-signature-header)
-    5. [IBM Food Trust Message Codes](doc-Message-Codes)
-    6. [IBM Food Trust Updates](doc-IBMFoodTrust-Updates)
-    7. [Getting Started Checklist](doc-Onboarding-Checklist)
-        1. [Firewall Settings](doc-firewall-settings)
+**[WELCOME!](HOME)**  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Modules](modules)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Membership](membership)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Updates](doc-IBMFoodTrust-Updates) 
 
-2. **[Tools](tools)**
-    1. [Spreadsheet Converter](tool-Spreadsheet-Converter)
-        1. [Sample spreadsheet files](tool-Spreadsheet-Converter#sample-spreadsheets)
-        1. [Empty spreadsheet template files](tool-Spreadsheet-Converter#empty-spreadsheet-templates)
+**LEARN**  
+    &nbsp;&nbsp;&nbsp;&nbsp;[GS1](doc-GS1)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Components](doc-components)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Identifiers](doc-IBMFoodTrust-ID-(identifiers))  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Message Types](doc-Message-Types)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Message Codes](doc-Message-Codes)  
 
-3. **[APIs](APIs)**
-    1. [Connector API](https://food.ibm.com/ift/api/connector/swagger-ui.html)
-    1. [Certificate API](https://food.ibm.com/ift/api/cert-mgmt/v2/swagger/)
-    1. [Converter API](https://food.ibm.com/ift/api/converter/swagger-ui.html)
-    1. [API Error Messages](api-Error-Messages)
+**ONBOARDING**  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Onboarding Overview](doc-Onboarding-Checklist)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Access Control](Data-Entitlement-and-Access-Control)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Cryptographic Signatures](Cryptographic-Signing-of-Data)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Signature Header](Code-Sample-for-creating-a-signature-header)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Firewall Settings](doc-firewall-settings)  
 
-4. **Deprecated Tools and APIs**
-    1. [XML Generator](tool-XML-Generator)
-    1. [XML Validator](tool-XML-Validator)
+**HOW-TO**  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Authenticate Human Users](Human-user-authentication-via-Swagger)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Authenticate System Users](How-To-Get-an-Authentication-Token-for-System-Users)  
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Java Code Sample](How-To-Get-an-Authentication-Token-for-System-Users-Java-Code-Sample)
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Typescript Code Sample](How-To-Get-an-Authentication-Token-for-System-Users-Typescript-Code-Sample)
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[IBM Integration Bus (IIB)](How-To-Get-an-Authentication-Token-for-System-Users-IIB-Sample)
+    &nbsp;&nbsp;&nbsp;&nbsp;[Assign User Roles](User-roles-and-authorizations)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Submit Messages](how-to-upload-data-to-IBMFoodTrust)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Convert Spreadsheets](tool-Spreadsheet-Converter)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Convert Data](doc-as-is-code-samples)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Manage Certificates](how-to-use-the-certificate-manager)  
 
-5. **How-Tos**
-    1. [How do I get an authentication token for system users?](How-To-Get-an-Authentication-Token-for-System-Users)
-        1. [Java Code Sample](How-To-Get-an-Authentication-Token-for-System-Users-Java-Code-Sample)
-        2. [Type Script Code Sample](How-To-Get-an-Authentication-Token-for-System-Users-Typescript-Code-Sample)
-        3. [IBM Integration Bus (IIB)](How-To-Get-an-Authentication-Token-for-System-Users-IIB-Sample)
-    2. [Human user authentication via Swagger](Human-user-authentication-via-Swagger)
-    3. [How to submit a message to production with an authorization token](how-to-upload-data-to-IBMFoodTrust)
-    4. [How to assign user roles](user-roles-and-authorizations)
-    5. [How to use the Certificate Manager](how-to-use-the-certificate-manager)
-    6. [Uploading Test Data](Uploading-Test-Data)
+**[APIs](APIs)**  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Connector API](https://food.ibm.com/ift/api/connector/swagger-ui.html)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Converter API](https://food.ibm.com/ift/api/converter/swagger-ui.html)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Certificates API](https://food.ibm.com/ift/api/cert-mgmt/v2/swagger/)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[API Error Codes](API-Error-Codes)  
 
-6. [**FAQ**](FAQ)
+[**FAQ**](FAQ)  
 
+[**GET SUPPORT**](https://www.ibm.com/mysupport/s/topic/0TO500000001y2FGAQ/food-trust?language=en_US&productId=01t50000004XBJaAAO)
+
+**DEPRECATED TOOLS**  
+    &nbsp;&nbsp;&nbsp;&nbsp;[XML Generator](tool-XML-Generator)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[XML Validator](tool-XML-Validator) 
