@@ -1,6 +1,6 @@
 # Upload Test Data
 
-IBM Food Trust allows users to create and use test namespaces for IBM Food Trust data.  Using a test namespace delineates the uploaded data as test data, which can later be deleted by IBM Food Trust Support upon request.
+IBM Food Trust&trade; allows users to create and use test namespaces for IBM Food Trust data.  Using a test namespace delineates the uploaded data as test data, which can later be deleted by IBM Food Trust Support upon request.
 
 ## Namespace
 
