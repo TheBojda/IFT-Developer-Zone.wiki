@@ -27,4 +27,4 @@ To use a test namespace, the IFT-Test-Namespace header **must be** added to the 
 
 ## Related Topics:
 
-- Support page: How to upload IBM Food Trust XMLs with test data: http://www.ibm.com/support/docview.wss?uid=ibm10794887
+- Support page: How to upload IBM Food Trust XML with test data: http://www.ibm.com/support/docview.wss?uid=ibm10794887
