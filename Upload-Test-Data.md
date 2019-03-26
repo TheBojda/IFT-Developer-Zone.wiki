@@ -15,10 +15,6 @@ When using a mix of production data and test namespaces the user may want to con
 
 To use a test namespace the IFT-Test-Namespace header **must be** added to the REST request on any data uploaded to IBM Food Trust.  The IFT-Test-Namespace header value will be the name of the test namespace that its desired to use.  If the name space does not already exist IBM Food Trust will create the namespace.
 
-Fig 1. Example using a HTTP Client:
-
-![How to test](images/test.jpg)
-
 ## How it Works
 
 * A test namespace can be used to delineate test data from production data.
