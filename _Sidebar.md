@@ -30,6 +30,7 @@
     &nbsp;&nbsp;&nbsp;&nbsp;[Convert Spreadsheets](tool-Spreadsheet-Converter)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Convert Data](doc-as-is-code-samples)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Manage Certificates](how-to-use-the-certificate-manager)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Upload Test Data](upload-test-data)  
 
 **[APIs](APIs)**  
     &nbsp;&nbsp;&nbsp;&nbsp;[Connector API](https://food.ibm.com/ift/api/connector/swagger-ui.html)  
