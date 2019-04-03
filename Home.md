@@ -29,7 +29,7 @@ As a **Supply Chain Expert**, you will complete the following onboarding tasks f
 As a **Data Integration Expert**, you will complete the following onboarding tasks for your Organization ([Onboarding Team Member](https://food.ibm.com/manageUsers?=)) role required.
 
 1. Collect the XML Document Models created by your Supply Chain Experts.
-2. Collect the [GS-1 Identifiers](doc-GS1) for the Headquarters (Prefixes), Products (GTINs and URNs), and Facilities (GLNs) identified in your XML Document Models. (If necessary, you can request [IBM Food Trust Identifiers](Identifiers) in the [Onboarding Module](https://food.ibm.com/self-guided-onboarding)).
+2. Collect the [GS-1 Identifiers](doc-GS1) for the Headquarters (Prefixes), Products (GTINs and URNs), and Facilities (GLNs) identified in your XML Document Models. (If necessary, you can request [IBM Food Trust Identifiers](doc-IBMFoodTrust-ID-(identifiers)) in the [Onboarding Module](https://food.ibm.com/self-guided-onboarding)).
 3. Register your [Prefixes and Headquarters](https://food.ibm.com/self-guided-onboarding/manage-data/headquarters), [Products](https://food.ibm.com/self-guided-onboarding/manage-data/products), and [Facilities](https://food.ibm.com/self-guided-onboarding/manage-data/facilities) with IBM Food Trust.
 4. Map your supply chain data to your XML document models. 
 5. Upload your XML data using the [IBM Food Trust Connector API](https://food.ibm.com/ift/api/connector/swagger-ui.html).
