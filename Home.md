@@ -13,7 +13,7 @@ Depending on your role as [Business User](#Business-User), [Supply Chain Expert]
 As a **Business User**, you will complete the following onboarding tasks for your Organization ([Account Owner](https://food.ibm.com/manageUsers?=) role required):
 
 1. [Register your Organization](https://www.ibm.com/us-en/marketplace/food-trust/purchase) with IBM Food Trust.
-2. Subscribe to additional [IBM Food Trust Modules](https://food.ibm.com/account-summary) on [IBM Marketplace](https://www.ibm.com/us-en/marketplace/food-trust/purchase)
+2. Subscribe to additional [IBM Food Trust Modules](https://food.ibm.com/account-summary) on [IBM Marketplace](https://www.ibm.com/us-en/marketplace/food-trust/purchase).
 3. [Register your users](https://food.ibm.com/manageUsers), including assigning them to their required [roles](User-roles-and-authorizations).
 
 ### Supply Chain Expert
