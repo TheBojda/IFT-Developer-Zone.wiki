@@ -8,4 +8,4 @@ To onboard your **Organization** to **IBM Food Trust&trade;**, you must meet the
 
 **Business Transaction Documents** - Upload the [Purchase Orders, Despatch Advice (Advanced Shipping Notice), and Receive Advice](Message-Types#business-transactions) documents that reference your Products and Facilities, to IBM Food Trust. 
 
-**EPCIS Events** - Upload the [EPCIS Events](doc-Message-Types#epcis-events) (Commission, Decommission, Aggregation, Disaggregation, Transformation, and Observation) that reference your Products, Facilities, and Business Transaction Documents, to IBM Food Trust.
+**EPCIS Events** - Upload the [EPCIS Events](Message-Types#epcis-events) (Commission, Decommission, Aggregation, Disaggregation, Transformation, and Observation) that reference your Products, Facilities, and Business Transaction Documents, to IBM Food Trust.
