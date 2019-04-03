@@ -1,30 +1,39 @@
+# Welcome to the **IBM Food Trust**&trade; wiki!
 
-<!--
- *********************************************************************
- * Licensed Materials - Property of IBM
- * Restricted Materials of IBM
- * 5900-A1Y
- *
- * © Copyright IBM Corp. 2018 All Rights Reserved.
- *
- * US Government Users Restricted Rights - Use, duplication or
- * disclosure restricted by GSA ADP Schedule Contract with IBM Corp.
- *********************************************************************
--->
+This wiki contains prerequisites and instructions for your **Organization** to onboard and get started using IBM Food Trust. If at any time you need more help, just click the [Get Support](https://www.ibm.com/mysupport/s/topic/0TO500000001y2FGAQ/food-trust?language=en_US&productId=01t50000004XBJaAAO) link.
 
-# Welcome to the **IBM Food Trust**&trade; developer-zone wiki!
+## Onboarding
 
-This wiki contains prerequisites and instructions for developers to get started uploading data to the IBM 
-Food Trust solution. Use the **Table of Contents** on the right to navigate to any topic.
+Depending on your role as [Business User](#Business-User), [Supply Chain Expert](#Supply-Chain-Expert), or [Data Integration Expert](#Data-Integration-Expert), you will complete the following tasks to onboard your Organization to IBM Food Trust. 
 
-## Prerequisites
+**Prerequisite**: All IBM Food Trust users must have a registered [IBM ID](https://w3id.sso.ibm.com).
 
-To successfully upload data to IBM Food Trust, you must meet the following prerequisites:
+### Business User
 
-- Your Organization has subscribed to one or more IBM Food Trust components.
-- Your Organization and your Account Administrator are registered with IBM Food Trust. 
-- You are registered with IBM Food Trust and assigned to the **Onboarding Team Member** role.
-- You are familiar with using REST APIs to send data programmatically. 
-- You are familiar with the [IBM Food Trust Connector API](https://food.ibm.com/ift/api/connector/swagger-ui.html).
+As a **Business User**, you will complete the following onboarding tasks for your Organization ([Account Owner](https://food.ibm.com/manageUsers?=) role required):
 
-IBM Food Trust is based on GS1 standards; understanding the [GS1 Business Data Model](http://apps.gs1.org/GDD/_layouts/help.aspx?Lcid=1033&Key=WSSEndUser&ShowNav=true) can facilitate the data upload process.
+1. [Register your Organization](https://www.ibm.com/us-en/marketplace/food-trust/purchase) with IBM Food Trust.
+2. Subscribe to additional [IBM Food Trust Modules](https://food.ibm.com/account-summary) on [IBM Marketplace](https://www.ibm.com/us-en/marketplace/food-trust/purchase)
+3. [Register your users](https://food.ibm.com/manageUsers), including assigning them to their required [roles](User-roles-and-authorizations).
+
+### Supply Chain Expert
+
+As a **Supply Chain Expert**, you will complete the following onboarding tasks for your Organization ([Onboarding Team Member](https://food.ibm.com/manageUsers?=) role required):
+
+1. Model your supply chain processes using your preferred method, such as the [Product Scenarios Builder](https://food.ibm.com/self-guided-onboarding/process-maps/maps).
+2. Save the results of your modeling in XML format&mdash;the Product Scenarios Builder does this for you. [Sample XML Document Models](doc-Message-Types) are also provided.
+3. Pass your XML Document Models to your Organization's Data Integration Experts. 
+
+### Data Integration Expert
+
+As a **Data Integration Expert**, you will complete the following onboarding tasks for your Organization ([Onboarding Team Member](https://food.ibm.com/manageUsers?=)) role required.
+
+1. Collect the XML Document Models created by your Supply Chain Experts.
+2. Collect the [GS-1 Identifiers](doc-GS1) for the Headquarters (Prefixes), Products (GTINs and URNs), and Facilities (GLNs) identified in your XML Document Models. (If necessary, you can request [IBM Food Trust Identifiers](Identifiers) in the [Onboarding Module](https://food.ibm.com/self-guided-onboarding)).
+3. Register your [Prefixes and Headquarters](https://food.ibm.com/self-guided-onboarding/manage-data/headquarters), [Products](https://food.ibm.com/self-guided-onboarding/manage-data/products), and [Facilities](https://food.ibm.com/self-guided-onboarding/manage-data/facilities) with IBM Food Trust.
+4. Map your supply chain data to your XML document models. 
+5. Upload your XML data using the [IBM Food Trust Connector API](https://food.ibm.com/ift/api/connector/swagger-ui.html).
+
+### Related Information 
+
+- End-to-End Organization [Onboarding Steps](doc-Onboarding-Checklist)

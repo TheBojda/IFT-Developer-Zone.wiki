@@ -1,31 +1,35 @@
-# Onboarding checklist 
+# Onboarding Steps
 
-The onboarding checklist (attached .xls file) helps you prepare for and track the integration of your food supply chain data with the IBM Food Trust solution. The checklist contains the steps that most organizations engage in during the onboarding process. Get started by downloading the checklist file at the bottom of this page, which contains links to the specific procedures for each step.
+This page describes the end-to-end steps required to onboard your **Organization** to **IBM Food Trust&trade;**. For role-specific onboarding tasks, review the [Welcome](home) page. 
 
-<hr/>
+Onboarding your organization to IBM Food Trust consists of the following steps:
 
-### [Download .xls Checklist](files/onboarding_checklist/Onboarding-Checklist.xlsx)
+1. Get Started
+    - Review the [Welcome](home) page (for role-specific tasks)
+    - Build your [Onboarding Team](https://food.ibm.com/self-guided-onboarding/team) (authorize users to upload data)
+    - [Enable access to IBM Food Trust](firewall-settings) (check firewalls)
+    - Select your [Data Access Control Policy](https://food.ibm.com/self-guided-onboarding/manage-data/access-control) (authorize data sharing)
+    - Invite your supply chain business partners (who you will share data with)
+2. Map Your Processes
+    - Model your supply chain processes ([Product Scenario Builder](https://food.ibm.com/self-guided-onboarding/process-maps/maps) available)
+    - Identify data points (facilities, products, POs, DAs, RAs) on your supply chain
+    - Identify and record your Facility and Product [GS1 identifiers](doc-GS1)
+    - If necessary, request Facility and Product [IBM Food Trust Identifiers](identifiers)
+    - Map your supply-chain processes to corresponding [EPCIS Events](Message-Types#epcis-events)
 
-<hr/>
+3. Map Your Data
+    - [Review XML message formats (data types)](Message-Types)
+    - Map supply chain data to IBM Food Trust messages
+    - [XML Generation](tool-Spreadsheet-Converter)
+    - [Convert EPCIS events to XML](Message-Types#epcis-events)
 
-The onboarding checklist (.xls file attached) includes the following categories:
-1. Introduction to IBM Food Trust
-    - Introduction to Blockchain, GS1, and IBM Food Trust
-    - Data security clearances
-2. Process Mapping
-    - Identifying and mapping products
-    - Choosing a Data Access Control strategy
-    - Identifying initial solution partners
-3. Data Mapping
-    - IBM Food Trust Message education
-    - Mapping data elements from the backend to IBM Food Trust Messages
-    - XML Generation
-4. Data Integration Preparation
-    - Company and user accounts set-up
-    - Manual message submission
-    - Working with Food Trust APIs
+4. Prepare Data Integration
+    - [Manual message submission](how-to-upload-data-to-IBMFoodTrust)
+    - [Automate Data Upload](APIs)
+
 5. Client Code Completion
     - Automatic (programmatic) message submission
+
 6. Quality Assurance
     - End-to-end process mapping validation
 
