@@ -15,13 +15,13 @@ Onboarding your organization to IBM Food Trust consists of the following steps:
     - Identify data points (facilities, products, POs, DAs, RAs) on your supply chain
     - Identify and record your Facility and Product [GS1 Identifiers](doc-GS1)
     - If necessary, request Facility and Product [IBM Food Trust Identifiers](identifiers)
-    - Map your supply-chain processes to corresponding [EPCIS Events](Message-Types#epcis-events)
+    - Map your supply-chain processes to corresponding [EPCIS Events](doc-IFT-Message-Types#epcis-events)
 
 3. Map Your Data
-    - [Review XML message formats (data types)](Message-Types)
+    - [Review XML message formats (data types)](doc-IFT-Message-Types)
     - Map supply chain data to IBM Food Trust messages
     - [XML Generation](tool-Spreadsheet-Converter)
-    - [Convert EPCIS events to XML](Message-Types#epcis-events)
+    - [Convert EPCIS events to XML](doc-IFT-Message-Types#epcis-events)
 
 4. Prepare Data Integration
     - [Manual message submission](how-to-upload-data-to-IBMFoodTrust)
