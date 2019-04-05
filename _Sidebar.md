@@ -8,7 +8,7 @@
 **ONBOARDING**  
     &nbsp;&nbsp;&nbsp;&nbsp;[Onboarding Steps](doc-Onboarding-Checklist)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Data Requirements](data-requirements)  
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Data Types](Message-Types)  
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Data Types](doc-IFT-Message-Types)  
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Supplier Data](supplier-data)  
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Test Data](test-data)  
 
