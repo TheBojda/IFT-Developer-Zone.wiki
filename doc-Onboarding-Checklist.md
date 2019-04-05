@@ -7,9 +7,8 @@ Onboarding your organization to IBM Food Trust consists of the following steps:
 1. Get Started
     - Review the [Welcome](home) page (for role-specific tasks)
     - Build your [Onboarding Team](https://food.ibm.com/self-guided-onboarding/team) (authorize users to upload data)
-    - [Enable access to IBM Food Trust](firewall-settings) (check firewalls)
-    - Select your [Data Access Control Policy](https://food.ibm.com/self-guided-onboarding/manage-data/access-control) (authorize data sharing)
     - Invite your supply chain business partners (who you will share data with)
+
 2. Map Your Processes
     - Model your supply chain processes ([a Product Scenario Builder](https://food.ibm.com/self-guided-onboarding/process-maps/maps) is available)
     - Identify data points (facilities, products, POs, DAs, RAs) on your supply chain
@@ -26,8 +25,10 @@ Onboarding your organization to IBM Food Trust consists of the following steps:
 4. Prepare Data Integration
     - [Manual message submission](how-to-upload-data-to-IBMFoodTrust)
     - [Automate Data Upload](APIs)
+    - Select your [Data Access Control Policy](https://food.ibm.com/self-guided-onboarding/manage-data/access-control) (authorize data sharing)
 
 5. Client Code Completion
+    - [Enable access to IBM Food Trust](firewall-settings) (check firewalls)
     - Automatic (programmatic) message submission
 
 6. Quality Assurance
