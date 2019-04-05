@@ -8,7 +8,6 @@ This wiki contains prerequisites and instructions for your **Organization** to o
 
 To start onboarding your organization to IBM Food Trust, you must meet the following prerequisites:
 
-1. You have an <a href='#' onclick="window.open('https://www.ibm.com/us-en/marketplace/food-trust/purchase', '_blank', 'toolbar=0,location=0,menubar=0,width=1000,height=600,top=100,left=800,cellpadding=2');" target="IBM Cloud">IBM Marketplace</a>
 1. You have an [IBMid](https://www.ibm.com/account/us-en/signup/register.html).
 2. Your **Organization** has joined [IBM Food Trust](https://www.ibm.com/us-en/marketplace/food-trust/purchase).
 3. You are a registered user assigned to the IBM Food Trust [Account Administrator](https://food.ibm.com/manageUsers?=) role for your organization.
