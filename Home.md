@@ -31,7 +31,7 @@ As a **Business User**, you will complete the following onboarding tasks for you
 As a **Supply Chain Expert**, you will complete the following onboarding tasks for your Organization ([Onboarding Team Member](https://food.ibm.com/manageUsers?=) role required):
 
 1. Model your supply chain processes using your preferred method, such as the [Product Scenarios Builder](https://food.ibm.com/self-guided-onboarding/process-maps/maps).
-2. Save the results of your modeling in XML format&mdash;the Product Scenarios Builder does this for you. [Sample XML Document Models](Message-Types) are also provided.
+2. Save the results of your modeling in XML format&mdash;the Product Scenarios Builder does this for you. [Sample XML Document Models](doc-IFT-Message-Types) are also provided.
 3. Pass your XML Document Models to your Organization's Data Integration Experts. 
 
 ### Data Integration Expert
