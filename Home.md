@@ -2,6 +2,14 @@
 
 This wiki contains prerequisites and instructions for your **Organization** to onboard and get started using IBM Food Trust. If at any time you need more help, just click the [Get Support](https://www.ibm.com/mysupport/s/topic/0TO500000001y2FGAQ/food-trust?language=en_US&productId=01t50000004XBJaAAO) link.
 
+## Prerequisites
+
+To start onboarding your organization to IBM Food Trust, you must meet the following prerequisites:
+
+1. You have an [IBMid](https://www.ibm.com/account/us-en/signup/register.html).
+2. Your **Organization** has joined [IBM Food Trust](https://www.ibm.com/us-en/marketplace/food-trust/purchase).
+3. You are a registered user assigned to the IBM Food Trust [Account Administrator](https://food.ibm.com/manageUsers?=) role for your organization.
+
 ## Onboarding
 
 Depending on your role as [Business User](#Business-User), [Supply Chain Expert](#Supply-Chain-Expert), or [Data Integration Expert](#Data-Integration-Expert), you will complete the following tasks to onboard your Organization to IBM Food Trust. 
