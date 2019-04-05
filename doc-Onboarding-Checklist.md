@@ -11,9 +11,9 @@ Onboarding your organization to IBM Food Trust consists of the following steps:
     - Select your [Data Access Control Policy](https://food.ibm.com/self-guided-onboarding/manage-data/access-control) (authorize data sharing)
     - Invite your supply chain business partners (who you will share data with)
 2. Map Your Processes
-    - Model your supply chain processes ([Product Scenario Builder](https://food.ibm.com/self-guided-onboarding/process-maps/maps) available)
+    - Model your supply chain processes ([a Product Scenario Builder](https://food.ibm.com/self-guided-onboarding/process-maps/maps) is available)
     - Identify data points (facilities, products, POs, DAs, RAs) on your supply chain
-    - Identify and record your Facility and Product [GS1 identifiers](doc-GS1)
+    - Identify and record your Facility and Product [GS1 Identifiers](doc-GS1)
     - If necessary, request Facility and Product [IBM Food Trust Identifiers](identifiers)
     - Map your supply-chain processes to corresponding [EPCIS Events](Message-Types#epcis-events)
 
