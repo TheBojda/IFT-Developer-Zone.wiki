@@ -2,7 +2,7 @@
 
 This wiki contains prerequisites and instructions for your **Organization** to onboard and get started using IBM Food Trust. If at any time you need more help, just click the [Get Support](https://www.ibm.com/mysupport/s/topic/0TO500000001y2FGAQ/food-trust?language=en_US&productId=01t50000004XBJaAAO) link.
 
-(**Usage Tip** - Right-click on remote links to open a new tab or window.)
+(**Usage Tip** - Right-click on remote links to open targets in a new tab or window.)
 
 ## Prerequisites
 
