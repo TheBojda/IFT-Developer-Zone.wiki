@@ -7,7 +7,7 @@
     <sh:StandardBusinessDocumentHeader>
         <sh:HeaderVersion>1.0</sh:HeaderVersion>
         <sh:Sender>
-            <!-- Retailer Information : Ex. Walmart -->
+            <!-- Retailer Information : Ex. SuperStore -->
             <sh:Identifier Authority="GS1"/>
         </sh:Sender>
         <sh:Receiver>
