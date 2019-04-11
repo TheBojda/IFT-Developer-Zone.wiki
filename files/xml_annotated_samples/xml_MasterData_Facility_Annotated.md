@@ -63,7 +63,7 @@
         <partyRole>
             <!--MANDATORY: The section below describes the role that this location/facility is playing.-->
             <!--For example, whether this is a DC or a store or corporate-identity, etc.-->
-            <partyName>Walmart</partyName>
+            <partyName>SuperStore</partyName>
             <!--MANDATORY: Name of the owning entity.-->
             <partyRoleCode>DISTRIBUTOR</partyRoleCode>
             <!--MANDATORY: Role of this facility.-->
