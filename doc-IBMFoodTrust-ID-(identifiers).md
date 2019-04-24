@@ -30,10 +30,10 @@ Table 1 displays the IBM Food Trust identifier types and URN formats:
     Table 1. IBM Food Trust Identifiers Summary Table
 |  Element  | Example and Syntax |
 | --- | --- |
-| Product |urn:ibm:ift:product:class:1234567890123.product.123 <br> urn:ibm:ift:product:class:`<Company Prefix>.<Item Reference>` |
-| Product with Lot # | urn:ibm:ift:product:lot:class:1234567890123.product.123.lot4 <br> urn:ibm:ift:product:lot:class:`<Company Prefix>.<Item Reference>.<Lot Number>` |
-| Product with Serial # | urn:ibm:ift:product:serial:obj:1234567890123.product.123.serialnumber.4567 <br> urn:ibm:ift:product:serial:obj:`<Company Prefix>.<Item Reference>.<Serial Number>` |
-| Location | urn:ibm:ift:location:loc:1234567890123.store.123 <br> urn:ibm:ift:location:loc:`<Company Prefix>.<Location Reference>` |
-| Location with Extension | urn:ibm:ift:location:extension:loc:1234567890123.store.123.toydepartment <br> urn:ibm:ift:location:extension:loc:`<Company Prefix>.<Location Reference>.<Extension>` |
-| Logistic Unit | urn:ibm:ift:lpn:obj:1234567890123.pallet.12345678 <br> urn:ibm:ift:lpn:obj:`<Company Prefix>.<Serial Reference>` |
-| Business Transaction Identifier | urn:ibm:ift:bt:1234567890123.store.123.1234 <br> urn:ibm:ift:bt:`<Company Prefix>.<Location Reference>.<Transaction Id>` |
+| Product |urn:ibm:ift:product:class:1234567890123.product_123 <br> urn:ibm:ift:product:class:`<Company Prefix>.<Item Reference>` |
+| Product with Lot # | urn:ibm:ift:product:lot:class:1234567890123.product_123.lot4 <br> urn:ibm:ift:product:lot:class:`<Company Prefix>.<Item Reference>.<Lot Number>` |
+| Product with Serial # | urn:ibm:ift:product:serial:obj:1234567890123.product_123.serialnumber_4567 <br> urn:ibm:ift:product:serial:obj:`<Company Prefix>.<Item Reference>.<Serial Number>` |
+| Location | urn:ibm:ift:location:loc:1234567890123.store_123 <br> urn:ibm:ift:location:loc:`<Company Prefix>.<Location Reference>` |
+| Location with Extension | urn:ibm:ift:location:extension:loc:1234567890123.store_123.toydepartment <br> urn:ibm:ift:location:extension:loc:`<Company Prefix>.<Location Reference>.<Extension>` |
+| Logistic Unit | urn:ibm:ift:lpn:obj:1234567890123.pallet_12345678 <br> urn:ibm:ift:lpn:obj:`<Company Prefix>.<Serial Reference>` |
+| Business Transaction Identifier | urn:ibm:ift:bt:1234567890123.store_123.1234 <br> urn:ibm:ift:bt:`<Company Prefix>.<Location Reference>.<Transaction Id>` |
