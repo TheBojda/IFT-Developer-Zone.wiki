@@ -2,7 +2,7 @@
 
 The Trace API allows you to retrieve information from IBM Food Trust&trade; for events, products, locations, and associated data.
 
-**Attention**: The <a href="files/Trace.API.documentation.pdf" target="_blank">Trace API Documentation (April 2019) PDF</a>  file is provided as a supplement to this page, and includes detailed examples. 
+**Attention**: The <a href="files/trace_api/Trace_API.pdf" target="_blank">Trace API Documentation (April 2019) PDF</a>  file is provided as a supplement to this page, and includes detailed examples. 
 
 # Contents
 
