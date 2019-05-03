@@ -29,10 +29,12 @@
     &nbsp;&nbsp;&nbsp;&nbsp;[Connector API](https://food.ibm.com/ift/api/connector/swagger-ui.html)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Converter API](https://food.ibm.com/ift/api/converter/swagger-ui.html)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Certificates API](https://food.ibm.com/ift/api/cert-mgmt/v2/swagger/)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Trace API](https://food.ibm.com/ift/api/outbound/api-docs/#/)  
     &nbsp;&nbsp;&nbsp;&nbsp;[API Error Codes](API-Error-Codes)  
 
 **REFERENCE**  
     &nbsp;&nbsp;&nbsp;&nbsp;[GS1](doc-GS1)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Trace API](trace-api)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Authentication](doc-components)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Identifiers](doc-IBMFoodTrust-ID-(identifiers))   
     &nbsp;&nbsp;&nbsp;&nbsp;[Message Codes](doc-Message-Codes)  
