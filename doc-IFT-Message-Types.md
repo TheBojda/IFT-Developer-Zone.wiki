@@ -250,9 +250,7 @@ The following example shows facility certificate metadata (JSON):
 
 ## Payload
 
-Submit generic string-encoded payloads can be submitted to IBM Food Trust. 
-
-An annotated sample of [the XML payload can be found here.](xml_Payload)
+Generic string-encoded payloads can be submitted to IBM Food Trust. An annotated sample of [the XML payload can be found here.](xml_Payload)
 
 ## Cryptographic Signing
 
