@@ -25,7 +25,7 @@
         </epcList>
         <!--WHAT-->
         <!--MANDATORY, but can be empty, if quantityList (see below) is present-->
-        <!--List of commissioned instance-level objects (SSCC, SGTIN).--> 
+        <!--List of commissioned instance-level objects (SSCC, SGTIN, FTLPN, SFTPI).--> 
         <!--LGTINs and other class-level objects go in quantityList (see below)-->
         <!--General SGTIN syntax: urn:epc:id:sgtin:CompanyPrefix.IndicatorDigitAndItemRef.SerialNumber-->
         <!--CompanyPrefix.ItemRefAndIndicator should have 13 digits (without counting dots).-->
@@ -52,14 +52,14 @@
         <!--OPTIONAL. From Section 7.2.3 of https://www.gs1.org/sites/default/files/docs/epc/CBV-Standard-1-2-r-2016-09-29.pdf-->
         <!--The condition of the objects after this event.-->
         <readPoint><id>urn:epc:id:sgln:0614141.00777.0</id></readPoint>
-        <!--OPTIONAL: SGLN for point at which the commissioning occurred. Used if multiple facilities GLNs (look below for the Mandatory GLN).-->
+        <!--OPTIONAL: SGLN, FTLI, or SFTLI for point at which the commissioning occurred. Used if multiple facilities GLNs (look below for the Mandatory GLN).-->
         <!--General syntax of SGLN: urn:epc:id:sgln:CompanyPrefix.LocationReference.Extension-->
         <!--CompanyPrefix.LocationReference are the first 12 digits of GLN (13th check digit is not included).-->
         <!--Extension can be a single 0 digit (denoting no extension), or can be any number of digits without leading zeros-->
         <!--IBM Food Trust Location with Extension ID: urn:ibm:ift:location:extension:loc:<Company Prefix>.<Location Reference>.<Extension>-->
         <bizLocation><id>urn:epc:id:sgln:0614141.00888.0</id></bizLocation>
         <!--WHERE-->
-        <!--MANDATORY: SGLN (extensible global location number) for the business location where the event occurred.-->
+        <!--MANDATORY: SGLN (extensible global location number), FTLI, or SFTLI for the business location where the event occurred.-->
         <!--See above for SGLN and IBM Food Trust location formats--> 
         <bizTransactionList>
           <bizTransaction type="urn:epcglobal:cbv:btt:desadv">urn:epcglobal:cbv:bt:5412345000037:PO3352-DA349875</bizTransaction>
