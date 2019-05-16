@@ -1,4 +1,3 @@
-```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <epcis:EPCISDocument 
   xmlns:epcis="urn:epcglobal:epcis:xsd:1" 
@@ -66,7 +65,7 @@
         <readPoint>
           <id>urn:epc:id:sgln:0614141.00777.0</id>
         </readPoint>
-        <!--OPTIONAL: SGLN for point at which aggregation occurred. Used if multiple facilities GLNs (look below for the Mandatory GLN).-->
+        <!--OPTIONAL: SGLN, FTLI, or SFTLI for point at which aggregation occurred. Used if multiple facilities GLNs (look below for the Mandatory GLN).-->
         <!--General syntax of SGLN: urn:epc:id:sgln:CompanyPrefix.LocationReference.Extension-->
         <!--CompanyPrefix.LocationReference are the first 12 digits of GLN (13th check digit is not included).-->
         <!--Extension can be a single 0 digit (denoting no extension), or can be any number of digits without leading zeros-->
@@ -75,7 +74,7 @@
           <id>urn:epc:id:sgln:0614141.00888.0</id>
         </bizLocation>
         <!--WHERE-->
-        <!--MANDATORY: SGLN (extensible global location number) for the business location where the event occurred.-->
+        <!--MANDATORY: SGLN (extensible global location number), FTLI, or SFTLI for the business location where the event occurred.-->
         <!--See above for SGLN and IBM Food Trust location formats-->
         <bizTransactionList>
           <bizTransaction type="urn:epcglobal:cbv:btt:po">urn:epcglobal:cbv:bt:5412345000037:PO3352</bizTransaction>
@@ -145,4 +144,3 @@
     </EventList>
   </EPCISBody>
 </epcis:EPCISDocument>
-```
