@@ -11,6 +11,7 @@
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Data Types](doc-IFT-Message-Types)  
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Supplier Data](supplier-data)  
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Test Data](test-data)  
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Payload Data](payload-data)  
 
 **HOW-TO**  
     &nbsp;&nbsp;&nbsp;&nbsp;[Authenticate Human Users](Human-user-authentication-via-Swagger)  
