@@ -33,7 +33,7 @@
         <partyAddress>
             <!--MANDATORY: This section is Mandatory; However, some of the fields below are optional.-->
             <city>Atlanta</city>
-            <!--MANDATORY-->
+            <!--MANDATORY, but can be left empty.-->
             <countryCode>840</countryCode>
             <!--MANDATORY: ISO 3166-1 numeric-3 code https://en.wikipedia.org/wiki/ISO_3166-1_numeric.-->
             <!--Numeric-3 country codes offer script-independence, and are consistent with GDSN 3.1.-->
@@ -41,7 +41,7 @@
             <name>Mondial Distribution</name>
             <!--MANDATORY: Name of the facility-->
             <postalCode>07654</postalCode>
-            <!--MANDATORY - Null postal code value accepted -->
+            <!--MANDATORY, but can be left empty.-->
             <!--OPTIONAL (BEGIN): THE FIELDS BELOW ARE OPTIONAL.-->
             <languageOfThePartyCode>en</languageOfThePartyCode>
             <!--ISO 639-1 alpha-2 code https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes.-->
