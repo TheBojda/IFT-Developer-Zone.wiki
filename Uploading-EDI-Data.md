@@ -1,4 +1,4 @@
-# Uploading EDI Data
+# Upload EDI Data
 
 The **EDI Data Upload API** is provided for food product suppliers to upload **Advanced Shipping Notice (ASN)** (aka Despatch Advice) EDI data to IBM Food Trust. 
 
