@@ -21,7 +21,6 @@
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[IBM Integration Bus (IIB)](How-To-Get-an-Authentication-Token-for-System-Users-IIB-Sample)
     &nbsp;&nbsp;&nbsp;&nbsp;[Assign User Roles](User-roles-and-authorizations)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Upload Data](how-to-upload-data-to-IBMFoodTrust)  
-    &nbsp;&nbsp;&nbsp;&nbsp;[Upload EDI Data](Uploading-EDI-Data)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Automate Data Upload](APIs)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Convert Spreadsheets](tool-Spreadsheet-Converter)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Convert Data](doc-as-is-code-samples)  
