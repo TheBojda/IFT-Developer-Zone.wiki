@@ -118,4 +118,5 @@
       </ObjectEvent>
     </EventList>
   </EPCISBody>
+</epcis:EPCISDocument>
 ```

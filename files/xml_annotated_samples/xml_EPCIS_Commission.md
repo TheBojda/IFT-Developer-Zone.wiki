@@ -131,6 +131,7 @@
           </ilmd>
           <!--OPTIONAL in general: Master data associated with the created item instances or lots.-->
           <!--Expiration/sell-by/best-before dates are especially important from a query perspective, and should be included wherever applicable.-->
+          <!--Dates must follow ISO 8601 format yyyy-mm-dd and dates with times must follow ISO 8601 format in UTC time.-->
           <!--ILMD applies to all objects in epcList and quantityList (SGTIN/LGTIN/SSCC/...)--> 
           <!--ILMD should include one or more elements from Section 9.2 in:-->
           <!--https://www.gs1.org/sites/default/files/docs/epc/CBV-Standard-1-2-1-r-2017-05-05.pdf-->
