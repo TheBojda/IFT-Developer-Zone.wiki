@@ -10,7 +10,7 @@ Data Type | Description | Standard
 [Business Transactions](#business-transactions) | Purchase Order (PO), Despatch Advice (DA/ASN), and Receive Advice documents | [GS1 XML Standard](https://www.gs1.org/standards/gs1-xml/3-3)
 [EPCIS Events](#epcis-events) | Product: Observation, Transformation, Commission, Decommission, Aggregation, and Disaggregation events. | [GS1 EPCIS Standard](https://www.gs1.org/sites/default/files/docs/epc/EPCIS-Standard-1.2-r-2016-09-29.pdf)
 [Certificate Data](#certificate-data) | Facility inspection and audit certificates and related documents | N/A
-[Payload Data](#payload) | Generic string-encoded payloads | IBM Food Trust
+[Payload Data](payload-data) | Generic string-encoded payloads | IBM Food Trust
 [Cryptographic Signing](#cryptographic-signing) | Encoded public signing keys | IBM Food Trust
 
 These data types, and their associated message types, are explained in the following sections.
