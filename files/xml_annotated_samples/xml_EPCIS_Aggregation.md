@@ -4,7 +4,6 @@
   xmlns:epcis="urn:epcglobal:epcis:xsd:1" 
   xmlns:example="http://ns.example.com/epcis" 
   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" creationDate="2005-07-11T11:30:47.0Z" schemaVersion="1.2">
-  <!--Note: Shipping of goods from supplier to retailer is currently mandated to be an Aggregation event.-->
   <!--When an Aggregation event is used to represent shipping of goods from supplier to retailer:-->
   <!--1. parentID should be an SSCC-->
   <!--2. childEPCs and/or childQuantityList should be non-empty-->
