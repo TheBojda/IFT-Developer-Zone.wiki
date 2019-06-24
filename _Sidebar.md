@@ -30,7 +30,7 @@
     &nbsp;&nbsp;&nbsp;&nbsp;[Connector API](https://food.ibm.com/ift/api/connector/swagger-ui.html)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Converter API](https://food.ibm.com/ift/api/converter/swagger-ui.html)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Certificates API](https://food.ibm.com/ift/api/cert-mgmt/v2/swagger/)  
-    &nbsp;&nbsp;&nbsp;&nbsp;[Trace API](https://food.ibm.com/ift/api/outbound/api-docs/#/)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Trace API](https://food.ibm.com/ift/api/swagger-ui/?urls.primaryName=Trace%20V2)  
     &nbsp;&nbsp;&nbsp;&nbsp;[API Error Codes](API-Error-Codes)  
 
 **REFERENCE**  
