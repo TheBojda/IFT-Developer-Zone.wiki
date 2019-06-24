@@ -2,8 +2,6 @@
 
 The IBM Food Trust™ solution provides access control capability for all XML documents (data) uploaded to the network by member organizations. This enables the data submitter to set the access control data entitlement mode for each XML document at the time of submission, as follows: 
 
-**Open** <br>The data is shared with **all other** IBM Food Trust member organizations, **without restriction**. (e.g. location master data for publicly-known facilities, object master data for publicly available products (GTINs)). 
-
 **Private** <br>The data is only visible to the submitting organization, unless it is shared via **explicit grants**. (e.g. event data pertaining to an organization’s internal processes, location master data for private locations or pieces of equipment.)
 
 **Restricted** <br>The data is only shared with the member organizations that are **explicitly referenced** in the XML document. (e.g. transactions such as purchase orders, despatch advices or receiving advices that explicitly reference other parties to the transaction.)
@@ -18,7 +16,6 @@ Entitlement mode is specified with an **IFT-Entitlement-Mode** header in the dat
 
 | Default Entitlement Mode | Document Types |
 | ---------------- | ------------- |
-| Open         | None | 
 | Restricted        | Order Transactions <br> DespatchAdvice Transactions <br> ReceiveAdvice Transactions      | 
 | Linked    | EPCIS Events <br> Object Master Data <br> Location Master Data <br> Certificates  |
 | Private  | Data Payload* |
@@ -26,7 +23,6 @@ Entitlement mode is specified with an **IFT-Entitlement-Mode** header in the dat
 \* Certificates submitted as Data Payloads are expected to have explicit overrides for non-private use
 
 ### Valid Entitlement Mode Headers on Data Submission
- - **Open:** `IFT-Entitlement-Mode: open`
  - **Restricted:** `IFT-Entitlement-Mode: restricted`
  - **Linked:** `IFT-Entitlement-Mode: linked`
  - **Private:** `IFT-Entitlement-Mode: private`
