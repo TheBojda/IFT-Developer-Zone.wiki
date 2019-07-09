@@ -36,6 +36,8 @@ The following examples describe the XML for each payload type:
 
 ### Key-value Pairs
 
+Use the **key-value pair** payload data type to upload any set of variable-value combinations.
+
 Key-value pairs payload data must be specified using the following <payloadTypeURI> format:
 
 `<payloadTypeURI>urn:ibm:ift:payload:type:json:triple</payloadTypeURI>`
@@ -58,6 +60,8 @@ The following code shows a sample payload specifying key-value pairs payload dat
 ```
 
 ### Sensor Data
+
+Use the **sensor** payload data type to upload any data collected by sensor devices.
 
 The **sensor data** payload data type must be specified using the following <payloadTypeURI> format:
 
