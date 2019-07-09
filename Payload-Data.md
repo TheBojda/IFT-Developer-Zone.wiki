@@ -16,9 +16,9 @@ The [examples below](#submit-payload-data) show the `<payloadTypeURI>` value tha
 
 A submitted payload should attach to an item (Product ID), location (Facility ID) or event (EPCIS event ID). Include one of the following data points in your payload:
 
-1. Electronic Product Code (EPC) - Food Product Item or Lot (Product ID)
-2. Global Location Number (GLN) - Supply Chain Location (Facility ID)
-3. EPCIS Event ID - For a Commission, Decommission, Aggregation, Disaggregation, Transformation or Observation event.
+1. Electronic Product Code (EPC) - Food Product Item or Lot (Product ID) using the epcList element in the payload XML.
+2. Global Location Number (GLN) - Supply Chain Location (Facility ID) using the locationList element in the payload XML.
+3. EPCIS Event ID - For a Commission, Decommission, Aggregation, Disaggregation, Transformation or Observation event using the eventIDList element in the payload XML.
 
 Note: The content type [examples below](#submit-payload-data) attach to an epc: <epc>urn:ibm:ift:product:serial:obj:1234567890123.LiveCow.lc11</epc>
 
