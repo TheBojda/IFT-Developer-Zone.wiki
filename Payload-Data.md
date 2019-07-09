@@ -121,6 +121,8 @@ The following code shows a sample sensor data payload:
 
 ### Strings
 
+Use the **string** payload data type to upload any Base64-encoded string. You can upload any file to IBM Food Trust by encoding it as Base64 and uploading it as payload string data.
+
 The **string** payload data type must be specified using the following <payloadTypeURI> format:
 
 `<payloadTypeURI>string</payloadTypeURI>`
