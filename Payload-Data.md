@@ -22,11 +22,12 @@ A submitted payload should attach to an item (Product ID), location (Facility ID
 
 Note: The content type [examples below](#submit-payload-data) attach to an epc: <epc>urn:ibm:ift:product:serial:obj:1234567890123.LiveCow.lc11</epc>
 
-### Using Multiple Attachment Points
+## Usage Notes 
 
-If you specify **multiple attachment points**, the payload will be retrieved with any of those attachment points. For example, attaching a payload to a location and an event means that a Trace API call that returns that location or event will also return the payload. The application must interpret the payload as applying only to the specified EPC or event. 
+Consider the following usage notes when uploading payload data:
 
-Similarly, attaching a payload to an EPC and a location means that queries for the EPC or location will return the payload. The application must handle the fact that it applies only to EPCs at the location, or only for events for the EPC when the EPC was at the location.
+1. The only payload data visible in the IBM Food Trust UI are key-value pairs that are attached to a product ID or facility ID.
+2. To change the name of the payload in the IBM Food Trust UI, upload a key-value pair with **Title** as the key and the new name as the value.
 
 ## Submit Payload Data
 
@@ -75,7 +76,7 @@ The following code shows a sample sensor data payload:
     <payloadID>41b14d7a-5b04-11e9-bdaa-6c4008984c16</payloadID>
     <payloadTime>2019-03-01T08:00:00Z</payloadTime>
     <payloadContentType>application/json</payloadContentType>
-    <payloadTypeURI>urn:ibm:ift:payload:type:json:triple</payloadTypeURI>
+    <payloadTypeURI>urn:ibm:ift:payload:type:sensor:v1</payloadTypeURI>
     <epcList>
     <epc>urn:ibm:ift:product:serial:obj:1234567890123.LiveCow.lc11</epc>
     </epcList>
