@@ -136,7 +136,7 @@ The following code shows a sample string payload created from a PDF file, using 
     <payloadTypeURI>string</payloadTypeURI>
     <epcList>
     <epc>urn:ibm:ift:product:serial:obj:1234567890123.LiveCow.lc11</epc>
-    </epcList
+    </epcList>
 <payload>
 JVBERi0xLjYNJeLjz9MNCjUwIDAgb2JqDTw8L0ZpbHRlci9GbGF0ZURlY29kZS9GaXJzdCA1Ni9MZW5ndGggNjY1L04gOC9UeXBlL09ialN0bT4+c3RyZWFtDQpo3qRTa0/bMBT9K/4I0pgfcV4SqtQHBaTBKhKNaVU/mNS0kdKkSswE/3732kkIrzGYLMe+vsf3HNsnkhNGpCCcRUR6RHCPSEmEx4n0iYhhCIiMJZEhQLyYyIhwAZ/jYzobH9AzXfyGAuktfDbkkM6uIHFSZtU6LzcwXczmsyrrFqAu4K5GIzqvSgNpu12ghCv6S81uiBAOgJBcF+tmuRqNADitiqpO9irTGDQBanWVTu7NaWKUwcRpwlH9E4o0FXgGZEhTifpdelFXWaLNEiXSVN8bIFrS8+l0ohq9JnBUwK2gwPcFuVVFo2FyQThNxm2YXBD2lQmaPuz1owpa7V3eyh43mS4NiZlPp2p/pvPN1pCQR3SmXeZIcE7nhdo0xBNW8mRS3S+PgsAnR56AJ2CMwc2zYGWzc7XLi4eDcZ2r4tCuXKqdpja2YWJqbbItvazqXbt07WglY/TcqCLPxuWm0ITRxOjdDxJLdwSEoqw635uqpj9btT737VHwWhDScnVPSq/zclw2eR
 </payload>
