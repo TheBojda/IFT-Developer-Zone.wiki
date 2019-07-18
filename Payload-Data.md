@@ -28,6 +28,7 @@ Consider the following usage notes when uploading payload data:
 
 1. The only payload data visible in the IBM Food Trust UI are key-value pairs that are attached to a product ID or facility ID.
 2. To change the name of the payload in the IBM Food Trust UI, upload a key-value pair with **Title** as the key and the new name as the value.
+3. Payload messages cannot exceed 32KB. Before generating a string, use a compression method for larger file types.
 
 ## Submit Payload Data
 
