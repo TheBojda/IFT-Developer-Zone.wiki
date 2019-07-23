@@ -6,12 +6,12 @@
   <payloadMessage>
     <payloadID>string</payloadID>
     <!--Mandatory: ID of this payload.-->
-    <payloadTime>2008-09-28T21:49:45Z</payloadTime>
+    <payloadTime>2018-09-28T21:49:45Z</payloadTime>
     <!--Optional: Timestamp for this payload message.-->
-    <payloadContentType>string</payloadContentType>
-    <!--Optional: http content type of payload e.g. https://en.wikipedia.org/wiki/Media_type -->
+    <payloadContentType>application/json</payloadContentType>
+    <!--Optional: http content type of payload - application/json -->
     <payloadTypeURI>string</payloadTypeURI>
-    <!--Mandatory: URI for payload type.-->
+    <!--Mandatory: URI for payload type - string or json triple or sensor -->
     <eventIDList>
       <eventID>eventID1</eventID>
       <eventID>eventID2</eventID>
@@ -30,7 +30,7 @@
     </locationList>
     <!--Optional: List of locations with which this payload is associated.-->
     <payload>string</payload>
-    <!--Mandatory: String-encoded payload.-->
+    <!--Mandatory: payload - string or json triple or sensor -->
   </payloadMessage>
   <!--Optional: Additional payloadMessage(s) can be added.-->
 </ift:payload>
