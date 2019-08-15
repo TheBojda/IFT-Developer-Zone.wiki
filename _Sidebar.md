@@ -29,7 +29,6 @@
 **APIs**  
     &nbsp;&nbsp;&nbsp;&nbsp;[Connector API](https://food.ibm.com/ift/api/connector/swagger-ui.html)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Converter API](https://food.ibm.com/ift/api/converter/swagger-ui.html)  
-    &nbsp;&nbsp;&nbsp;&nbsp;[Certificates API](https://food.ibm.com/ift/api/cert-mgmt/v2/swagger/)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Trace API](https://food.ibm.com/ift/api/swagger-ui/?urls.primaryName=Trace%20V2)  
     &nbsp;&nbsp;&nbsp;&nbsp;[API Error Codes](API-Error-Codes)  
 
@@ -49,5 +48,4 @@
 [**GET SUPPORT**](https://www.ibm.com/mysupport/s/topic/0TO500000001y2FGAQ/food-trust?language=en_US&productId=01t50000004XBJaAAO)
 
 **DEPRECATED TOOLS**  
-    &nbsp;&nbsp;&nbsp;&nbsp;[XML Generator](tool-XML-Generator)  
-    &nbsp;&nbsp;&nbsp;&nbsp;[XML Validator](tool-XML-Validator)
+    &nbsp;&nbsp;&nbsp;&nbsp;[Certificates API](https://food.ibm.com/ift/api/cert-mgmt/v2/swagger/)
