@@ -1,62 +1,46 @@
-# How To Register and Authenticate System Users
+# Authenticate System Users
 
-**Contents**:
+Use the following procedures to register and authenticate **System Users** to make API calls to **IBM Food Trust&trade;**. This is a key step towards automating your data uploads to IBM Food Trust.
 
-  - [Overview](#overview)
-  - [Register a System User](#register-a-system-user)
-  - [Obtain an IBM Cloud IAM token](#obtain-an-ibm-cloud-iam-token)
-  - [Exchange an IBM Cloud IAM token for a Service token](#exchange-an-ibm-cloud-iam-token-for-a-service-token)
-  - [Token Expiration](#token-expiration)
-  - [Code Samples](#code-samples)
-  - [Troubleshooting](#troubleshooting)
-  - [Next Steps](#next-steps)
+## System Users
 
-## Overview
+A **System User** is a automated program, or an application, that sends or receives data by specifying a **Service ID/API Key** token combination. A System User can be a combination of multiple programs, or applications, in which case they share the same token. Registering multiple System Users with IBM Food Trust can be useful for managing distinct  workloads, such as processing certificates and sending messages, and to separate information types on your local system.
 
-This document describes how to register and authenticate **System Users** to make API calls to the IBM Food Trust&trade; solution. 
+To configure a new System User, you must first create a new **Service ID/API Key** pair. You will then register the System User with IBM Food Trust by defining its Service ID and API key in the **Users** UI module. Once registered, the **System User** will generate an IBM Food Trust  **Service token**, in order to make authenticated API calls, using the following sequence:  
 
-**What is a System User?** - A **System User** in the IBM Food Trust solution is an automated program that sends or receives data by specifying a serviceId/Api Key token combination. A System User can be a combination of automated programs, in which case they share the same token. Registering multiple System Users can be useful for managing distinct solution workloads, such as processing certificates and sending messages (Purchase Orders, Aggregation events, etc.), and to separate information types (logging and metrics information, e.g.) on your local system.
+1. Specify the API key to request an IBM Cloud IAM token.
+2. Exchange the IBM Cloud IAM token for an IBM Food Trust Service token, which contains the Service ID and password.
+3. Specify the Service token in the Authorization header of API calls to IBM Food Trust.
+4. Because Service tokens expire three hours after being issued, either renew the token before expiration or repeat this process to generate a new Service token.
 
-**How do I configure a new System User?** - To configure a new System User for IBM Food Trust, you must first create a new **Service ID** and **API Key** pair. You will then register the System User with IBM Food Trust by defining its Service ID and API key in the User Management interface. Once registered, the System User will generate a **Service token** in order to make authenticated API calls to the solution, as follows: <br>
-1) Specify the API key to request an IBM Cloud IAM token. <br>
-2) Exchange the IBM Cloud IAM token for a Service token, which contains the Service ID and password.<br>
-3) Specify the Service token in the Authorization header of API calls to upload or query data. 
-4) Once the Service token expires (3 hours after being issued), repeat this process to generate a new Service token. 
+**Attention: The specific process and detailed steps are described below.**
 
-> [**Check out a video of this process here!**](files/MMO_System_User_Token.mp4)
+## Configure a System User
 
-## Register a System User
-A one-time initial registration is required to allow a new System User to authenticate to the IBM Food Trust solution. Only an Account Administrator for your Organization can register System Users with the solution. The Account Administrator must first create a unique Service ID and API key pair for each System User (and Application), as follows:
+A one-time initial registration is required to allow a new **System User** to authenticate to IBM Food Trust. Only an **Account Administrator** for your **Organization** can register System Users. The Account Administrator must first create a unique Service ID and API key pair for each System User, as follows:
 
-1. <em>**Log in**</em> to your [IBM Cloud Resource Dashboard](https://console.bluemix.net/dashboard/apps).
-2. <em>**Navigate**</em> to **Manage** -> **Security > Identity and Access**
-
-<div align='center'><img src="images/MMO-auth_1.png" width='50%' height='50%'></div>
-
-3. <em>**Select Service IDs**</em> in the left pane:
-
- <div align='center'><img src="images/MMO-auth_2.png" width='25%' height='25%'></div>
-
-4. <em>**Click Create +**</em> and enter a Service ID **Name** and a **Description**, and then click **Create**: <br><br>
-<div align='center'><img src="images/MMO-auth_3.png" width='50%' height='50%'></div>
-
-5. <em>**Copy and Save**</em> the Service ID (e.g. ServiceId-6a6bdf1f-5065-499f-b1e0-261007b9fcc2) to a text editor:<br>
-
- <div align='center'><img src="images/MMO-auth_3a.png" width='75%' height='75%'></div><br>
-
-6. <em>**View**</em> the Service ID by clicking on the **Service IDs** menu option: 
-
-<div align='center'><img src="images/MMO-auth_4.png" width='75%' height='50%'></div>
-
-7. <em>**Select**</em> your Service ID and click **API keys**.
-
-8. <em>**Create and Save**</em> an API key (password) for the Service ID by clicking **Create +**. Enter a **Name** (use a recognizable name to distinguish it from other keys) and a **Description**, and click **Create**. **Download and save the API key (required to create an IBM Cloud IAM token) in a secure location**: 
-<div align='center'><img src="images/MMO-auth_5.png" width='50%' height='50%'></div>
-
-<br>
-The downloaded API key (JSON) will look similar to the following example:
-
-  ```json
+1. **Log in** to IBM Food Trust and select the <a href="/usageDashboard" target="_blank">**Users**</a> module.
+1. Select **System IDs** and then click **Add System ID**:  
+![System IDs](images/Systemid1.jpg)
+1. Enter a **Name** for your new System ID, and then click the text link to **create a new Service ID on IBM Cloud**:  
+![Add System ID](images/Systemid2.jpg)
+1. Log in to IBM Cloud using your IBMid (email address registered with IBM):  
+![Log in to IBM Cloud](images/Systemid3.jpg)
+1. Select the **Service IDs** tab from the left menu:  
+![IBM Cloud Service IDs](images/Systemid4.jpg)
+1. Click the **Create +** button:  
+![IBM Cloud Service IDs](images/Systemid5.jpg)
+1. Enter a Name and Description for your Service ID:  
+![Create Service ID](images/Systemid6.jpg)
+1. Select the **API Keys** tab and click the **Create +** button:  
+![Create API Key](images/Systemid7.jpg)
+1. Enter a Name and Description for your API Key and click the **Create +** button:  
+![Create API Key](images/Systemid8.jpg)
+1. **ATTENTION!** Click the eye icon and **copy and save the API Key value to your local system!** This is your only opportunity to save and record the API Key value, which you will need later for automation:  
+![Copy and Save API Key](images/Systemid10.jpg)
+Your downloaded and saved API key (JSON) should look similar to the following example:  
+  ```
+  json
     {
         "name": "Solution API key",
         "description": "My Solution API key",
@@ -64,31 +48,22 @@ The downloaded API key (JSON) will look similar to the following example:
         "apiKey": "wZvu952...gcci"
     }
   ```
-
-9. <em>**Log in to IBM Food Trust**</em> as the **Account Administrator** 
-[(Production Environment)](https://food.ibm.com/manageUsers)
-[(Integration/Sandbox Environment)](https://sandbox.food.ibm.com/manageUsers). Navigate to **System IDs** and click **Add System ID**. Enter a unique name for the new System ID, and the Service ID string that you saved in step 5:
-<div align='center'><img src="images/MMO-auth_6.png" width='75%' height='75%'></div>
+1. Close the API Key window. From the subsequent **Manage Mysystem ID** window, copy the Service ID value **ServiceId-######**:  
+![Copy and Save Service ID](images/Systemid12.jpg)
+1. Return to the IBM Food Trust **Add System ID** dialog. Paste the Service ID value copied from the previous step into the Service ID field, and then click the **Add System ID** button:  
+![Add System ID](images/Systemid13.jpg)
+1. The new **System ID** will be displayed in your IBM Food Trust Users panel:  
+![Add System ID](images/Systemid14.png)
 
 ## Obtain an IBM Cloud IAM token
-After registration of the Service ID is successful, the System User will generate an IBM Cloud IAM token using the following steps (an automated process):
 
-Obtain an IBM Cloud IAM token:
+After you have registered the new **Service ID**, the **System User** must generate an **IBM Cloud IAM token** using the following steps (an automated process):
 
-a. The System User copies the following cURL command:
-
-North America:
-```bash
-curl -X POST --header "Content-Type: application/x-www-form-urlencoded" --data "grant_type=urn:ibm:params:oauth:grant-type:apikey" --data "apikey=<API_KEY>" https://iam.ng.bluemix.net/oidc/token
-```
-EU:
-```bash
-curl -X POST --header "Content-Type: application/x-www-form-urlencoded" --data "grant_type=urn:ibm:params:oauth:grant-type:apikey" --data "apikey=<API_KEY>" https://iam.eu-gb.bluemix.net/oidc/token
-```
-
-b. The System User replaces `<API_KEY>` with the **apiKey** value from the JSON key file, and runs the command.
-
-c. The System User receives a response similar to the following example:
+1. Copies the following cURL command:  
+**North America:** bash curl -X POST --header "Content-Type: application/x-www-form-urlencoded" --data "grant_type=urn:ibm:params:oauth:grant-type:apikey" --data "apikey=<API_KEY>" `https://iam.ng.bluemix.net/oidc/token`  
+**EU:** bash curl -X POST --header "Content-Type: application/x-www-form-urlencoded" --data "grant_type=urn:ibm:params:oauth:grant-type:apikey" --data "apikey=<API_KEY>" `https://iam.eu-gb.bluemix.net/oidc/token`
+2. Replaces `<API_KEY>` with the **apiKey** value from the JSON key file, and runs the command.
+3. Receives a response similar to the following example:
 ```json
 {
   "access_token" : "eyJraWQiOiIyMDE3M...",
@@ -100,38 +75,17 @@ c. The System User receives a response similar to the following example:
 
 ## Exchange an IBM Cloud IAM token for a Service token
 
-After obtaining an IBM Cloud IAM token, the System User must exchange it for a Service token (an automated process):
+After obtaining an IBM Cloud IAM token, the System User must exchange it for an IBM Food Trust Service token:
 
-> **Windows users:** We recommend using an application such as [Cygwin](https://www.cygwin.com) to run the following curl commands. 
+**Windows users:** Use an application such as <a href="https://www.cygwin.com" target="_blank">Cygwin</a> to run the following curl commands.
 
-a. The System User copies the following cURL command:
-
-**Production Environment**
-
-North America:
-```bash
-curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://food.ibm.com/ift/api/identity-proxy/exchange_token/v1/organization/{ProductionOrganizationId}
-```
-EU: 
-```bash
-curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://eu.food.ibm.com/ift/api/identity-proxy/exchange_token/v1/organization/{ProductionOrganizationId}
-```
-
-**Sandbox Environment**
-
-North America:
-```bash
-curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://sandbox.food.ibm.com/ift/api/identity-proxy/exchange_token/v1/organization/{IntegrationOrganizationId}
-```
-> There is no EU Sandbox environment at this time.
-
-b. The System User replaces `IAM_RESP_BODY` with the IBM Cloud IAM JSON object ("access_token" value) returned from the previous [Obtain an IBM Cloud IAM token](#obtain-an-ibm-cloud-iam-token) step.
-
-c. The System User replaces `{organizationId}` with the Organization ID and runs the command:
-
-**Example:** (expanded JSON)
-
-North America:
+1. The System User copies the following cURL command:  
+North America: `bash curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://food.ibm.com/ift/api/identity-proxy/exchange_token/v1/organization/{ProductionOrganizationId}`  
+EU: `bash curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://eu.food.ibm.com/ift/api/identity-proxy/exchange_token/v1/organization/{ProductionOrganizationId}`
+1. The System User replaces `IAM_RESP_BODY` with the IBM Cloud IAM JSON object ("access_token" value) returned from the previous [Obtain an IBM Cloud IAM token](#obtain-an-ibm-cloud-iam-token) step.
+1. The System User replaces `{organizationId}` with the Organization ID and runs the command:  
+**Example:** (expanded JSON)  
+North America:  
 ```bash
 curl - X POST - H 'Content-Type: application/json' - d '
 {
@@ -143,46 +97,35 @@ curl - X POST - H 'Content-Type: application/json' - d '
 }
 ' https://food.ibm.com/ift/api/identity-proxy/exchange_token/v1/organization/38d1...
 ```
-> If in EU, ensure that the URL starts with `https://eu.food.ibm.com/`
-
-**NOTE:** If the Organization ID is unknown for the corresponding zone, it can be found in the `SYSTEM IDS` tab under the `User Management` section of the UI:
-
- <div align='center'><img src="images/Org-Id.png" width='75%' height='75%'></div><br>
-
-
-d. The System User receives a response similar to the following example:
-```json
-{
-  "onboarding_token" : "eyJhbGciOiJSUzI1NiIsInR...",
-}
-```
-
-e. In the Authorization header of API calls, the System User specifies the **onboarding_token** key (in the JSON object returned by the command), as **Bearer &lt;token&gt;**. The token expires three hours after being issued: 
-
+**Attention:** The Organization ID is available from the **SYSTEM IDS** tab in the **Users Module**:
+ ![Organization ID](images/Org-Id.png)
+1. The System User receives a response similar to the following example:
+` { "onboarding_token" : "eyJhbGciOiJSUzI1NiIsInR...", }`  
+2. In the Authorization header of API calls, the System User specifies the **onboarding_token** key (in the JSON object returned by the command), as **Bearer &lt;token&gt;**. The token expires three hours after being issued:
 ```
 Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR...
 ```
 
 ## Token Expiration
 
-Both the Cloud IAM and the service tokens carry an expiration time inside their objects. When you request an exchange, the expiration time is copied from the IAM token and applied to the service token, so they will both expire at the same time.
+Both the IBM Cloud IAM token and the IBM Food Trust Service token are encoded with an expiration time. During the token exchange, the expiration time is copied from the IBM Cloud IAM token and applied to the IBM Food Trust Service token, so they will both expire at the same time.
 
-- If an *expired* Cloud IAM token is sent with an exchange token request it will be rejected.
-
-- If an *expired* service token is submitted to an API call, it will be rejected.
+If an expired IBM Cloud IAM token is sent with an exchange token request, it will be rejected. If an expired IBM Food Trust Service token is submitted with an API call, it will be rejected.
 
 ## Code Samples
-The following code samples create an IBM Cloud IAM token and exchange it for an IBM Food Trust service token; you can leverage them to help you automate this task in your environment: 
-* [Java](How-To-Get-an-Authentication-Token-for-System-Users-Java-Code-Sample)
-* [IBM Integration Bus (IIB)](How-To-Get-an-Authentication-Token-for-System-Users-IIB-Sample)
-* [Typescript code snippet](How-To-Get-an-Authentication-Token-for-System-Users-Typescript-Code-Sample)
+
+The following code samples create an IBM Cloud IAM token and exchange it for an IBM Food Trust Service token. You can use these examples to configure automation:  
+- [Java](java-sample.md)  
+- [IBM Integration Bus (IIB)](iib-sample.md)  
+- [Typescript](typescript-sample.md)
 
 ## Troubleshooting
-If any issues are encountered during the above process, please use the following steps to verify configuration and execution. 
 
-**Issue:** Receiving 404 response when exchanging an IBM Cloud IAM token for a Service token
+To resolve issues with System User configuration, use the following steps:
 
-Example Response: 
+**Issue:** Receiving a 404 response when exchanging an IBM Cloud IAM token for an IBM Food Trust Service token:
+
+Example Response:
 ```
 {
   “ok”: false,
@@ -191,43 +134,23 @@ Example Response:
 }
 ```
 
-**Verification:** 
+**Action:**
 
-1) Verify that the Service ID is registered as a System User in the User Management section of the UI. The System ID must be registered separately in each corresponding zone, such as Production and Integration: 
+1. Verify that the Service ID is registered as a System User in the IBM Food Trust **Users** module.  
+   ![Users Module](images/User_Management.png)
+   If the System ID is not registered, follow the instructions to [Register a System User](#register-a-system-user).
 
-    <div align='center'><img src="images/User_Management.png" width='85%' height='85%'></div><br>
+2. Verify that the correct URL is being targeted in the CURL command:
+    Command:
 
-    If the System ID is not registered successfully in the corresponding zone, please follow the instructions in the [Register a System User](#register-a-system-user) section.
-
-2) Verify the correct zone is being targeted in the CURL command. There are separate endpoints for Integration and Production:
-
-    **Production Environment**  
-    Base URL: https://food.ibm.com
-
-    Command: 
-    
-    North America: 
+    North America:
     ```bash
     curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://food.ibm.com/ift/api/identity-proxy/exchange_token/v1/organization/{ProductionOrganizationId}
     ```
 
-    EU: 
+    EU:
     ```bash
     curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://eu.food.ibm.com/ift/api/identity-proxy/exchange_token/v1/organization/{ProductionOrganizationId}
     ```
 
-    **Integration Environment**   
-    Base URL: https://sandbox.food.ibm.com/ift/api/identity-proxy/exchange_token/v1/
-
-    Command:
-    ```bash
-    curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://sandbox.food.ibm.com/ift/api/identity-proxy/exchange_token/v1/organization/{IntegrationOrganizationId}
-    ```
-
-3) Verify the correct Organization ID is being provided in the CURL command. There are separate Organization IDs for each corresponding zone. For example, if targeting the Integration zone, you must provide the Integration zone Organization Id. Again, if the Organization ID is unknown for the corresponding zone, it can be found in the `SYSTEM IDS` tab under the `User Management` section of the UI.
-
-
-## Next Steps
-
-Please visit [How To upload data](how-to-upload-data-to-IBMFoodTrust) for details on how to specify the Service token in API calls to IBM Food Trust.
-
+3. Verify that the correct Organization ID is being specified in the CURL command. There are separate Organization IDs for each corresponding zone. For example, if targeting the Integration zone, you must provide the Integration zone Organization Id. Again, if the Organization ID is unknown for the corresponding zone, it can be found in the `SYSTEM IDS` tab under the `User Management` section of the UI.
