@@ -19,7 +19,7 @@ To configure a new System User, you must first create a new **Service ID/API Key
 
 A one-time initial registration is required to allow a new **System User** to authenticate to IBM Food Trust. Only an **Account Administrator** for your **Organization** can register System Users. The Account Administrator must first create a unique Service ID and API key pair for each System User, as follows:
 
-1. **Log in** to IBM Food Trust and select the <a href="/usageDashboard" target="_blank">**Users**</a> module.
+1. **Log in** to IBM Food Trust and select the **Users** module.
 1. Select **System IDs** and then click **Add System ID**:  
 ![System IDs](images/Systemid1.jpg)
 1. Enter a **Name** for your new System ID, and then click the text link to **create a new Service ID on IBM Cloud**:  
