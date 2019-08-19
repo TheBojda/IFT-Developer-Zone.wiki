@@ -138,7 +138,7 @@ Example Response:
 
 1. Verify that the Service ID is registered as a System User in the IBM Food Trust **Users** module.  
    ![Users Module](images/User_Management.png)
-   If the System ID is not registered, follow the instructions to [Configure System User](#configure-system-user).
+   If the System ID is not registered, follow the instructions to [Configure a System User](#configure-a-system-user).
 
 2. Verify that the correct URL is being targeted in the CURL command:
     Command:
