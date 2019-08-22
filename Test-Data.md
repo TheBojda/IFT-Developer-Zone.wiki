@@ -17,12 +17,13 @@ To use a test namespace, the IFT-Test-Namespace header **must be** added to the 
 ## How it Works
 
 * A test namespace can be used to delineate test data from production data.
-* A test namespace does not isolate data from other production data.
-* The IFT-Test-Namespace header is used to put data into a test namespace.
-* Multiple namespaces can be created if desired.
-* Test namespaces and all of their data can be deleted by the IBM Food Trust Support team upon request in a IBM Support Ticket.
-* It is important to save the names of the test namespaces used in order to delete them later; IBM Food Trust Support will require this information.
-* Test namespaces cannot be set when ingesting data via methods other than REST calls such as UI entries, spreadsheet data, or the IBM Food Trust Product Scenario tool.
+* A test namespace does not isolate test data from production data.
+* The IFT-Test-Namespace header is used to write data to a test namespace.
+* Multiple test namespaces can be created.
+* Test namespaces are not supported for Fresh Insights data.
+* Test namespaces and test data can be deleted by the IBM Food Trust Support team upon request, through an <a href="https://www.ibm.com/mysupport/s/topic/0TO500000001y2FGAQ/food-trust?language=en_US&productId=01t50000004XBJaAAO" target="_blank">IBM Food Trust Support</a> ticket.
+* **You must record** and save the names of all test namespaces used in order to reference them in a delete request.
+* Test namespaces can be **defined ONLY through REST API calls**. Identifying test namespace data is not supported via UI data entries, spreadsheet uploads, or through the Product Scenarios builder.
 
 ## Related Topics:
 
