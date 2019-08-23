@@ -70,7 +70,7 @@
             <!--Value from standard GS1 code-list: http://apps.gs1.org/GDD/Pages/clDetails.aspx?semanticURN=urn:gs1:gdd:cl:PartyRoleCode&release=3 -->
             <!--Use partyRoleCode=CORPORATE_IDENTITY for organization's identity/headquarters.-->
             <!--A value from the IBM Food Trust custom partyRole code-list can also be used:-->
-            <!--https://github.com/IBM/IFT-Developer-Zone/wiki/doc-IFT-Message-Codes -->
+            <!--https://github.com/IBM/IFT-Developer-Zone/wiki/doc-Message-Codes -->
             <!--Note: The IBM Food Trust custom code-list includes the standard GS1 code-list as a subset.-->
         </partyRole>
     </party>
