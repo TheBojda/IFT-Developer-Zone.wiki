@@ -70,11 +70,9 @@
         <bizTransactionList>
           <bizTransaction type="urn:epcglobal:cbv:btt:po">urn:epcglobal:cbv:bt:5412345000037:PO3352</bizTransaction>
           <bizTransaction type="urn:epcglobal:cbv:btt:desadv">urn:epcglobal:cbv:bt:5412345000037:PO3352-DA349875</bizTransaction>
-          <bizTransaction type="urn:epcglobal:cbv:btt:prodorder">urn:epcglobal:cbv:bt:0614141000005:Order123</bizTransaction>
-          <!-- Three types of Business Txn document examples: -->
+          <!-- Two types of business transaction examples: -->
           <!--  1. Use "urn:epcglobal:cbv:btt:po" above to indicate the identifier for a PURCHASE ORDER (send from retailer to supplier) -->
           <!--  2. Use "urn:epcglobal:cbv:btt:desadv" above to indicate the identifier for a DESPATCH ADVICE (send from supplier to retailer) -->
-          <!--  3. Use "urn:epcglobal:cbv:btt:prodorder" above to indicate the identifier for a PRODUCTION ORDER (internal to a supplier) -->
         </bizTransactionList>
         <!--WHY-->
         <!--List of business transactions associated with this event.-->
