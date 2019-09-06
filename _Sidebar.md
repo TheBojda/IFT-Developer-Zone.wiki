@@ -14,6 +14,8 @@
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Payload Data](payload-data)  
 
 **HOW-TO**  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Join by Invitation](join-by-invitation)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Log in as a New User](log-in-as-a-new-user)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Authenticate Human Users](Human-user-authentication-via-Swagger)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Authenticate System Users](How-To-Get-an-Authentication-Token-for-System-Users)  
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Java Code Sample](How-To-Get-an-Authentication-Token-for-System-Users-Java-Code-Sample)
