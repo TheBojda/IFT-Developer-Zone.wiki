@@ -25,7 +25,7 @@ Sample config.properties file:
 ``` 
    iftApiKey=8r...sv
    iftEnvironment=INTEGRATION
-   iftCloudIAMURL=https://iam.ng.bluemix.net/oidc/token
+   iftCloudIAMURL=https://iam.cloud.ibm.com/identity/token
    iftIntegrationOrgId=9dd5c...a1
    iftIntegrationAuthURL=https://sandbox.food.ibm.com/ift/api/identity-proxy/exchange_token/v1/organization/
    iftProductionOrgId=2af3b...d3
