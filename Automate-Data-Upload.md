@@ -72,8 +72,8 @@ For additional error messages, refer to [IBM Food Trust Solution Errors](api-Err
 
 ***
 
-### Post Certificate JSON
-Call the Certificate endpoint to send certificate JSON to the IBM Food Trust solution in the [required message format](doc-Message-Types#certificate-data)
+### Post Certificate JSON (Deprecated)
+Call the Certificate endpoint to send certificate JSON to the IBM Food Trust solution in the [required message format](message-types).
 
 #### Swagger
 The IBM Food Trust Certificate API endpoint is documented in [Swagger](https://food.ibm.com/ift/api/cert-mgmt/v2/swagger/):
