@@ -99,4 +99,4 @@ One of three responses is typically returned by the Certificate endpoint:
  * 401: User Unauthorized.  A 401 response indicates a problem with the credentials (username/password/client_id) submitted to the endpoint. Ensure that the correct credentials for a System ID, created using the [Manage Users Dashboard](https://food.ibm.com/manageUsers), were submitted.
 * 400: Bad Data.  A  400 response indicates a problem with the uploaded data. The response includes a detailed description of the problem.
 
-For additional error messages, refer to [API Error Codess](API-Error-Codes).
+For additional error messages, refer to [API Error Codes](API-Error-Codes).
