@@ -4,7 +4,7 @@ This document describes how to register an application as an IBM Food Trust Syst
 ## Summary
 The IBM Food Trust APIs enable authenticated (and authorized) end users, including system users and applications, to upload data to the IBM Food Trust solution network. To successfully upload GS1 Asset XML and Certificate JSON to the IBM Food Trust solution, authenticated users must submit their credentials with each API call. Once the submitted data is validated and transformed by the solution, the assets and certificates are created on the network and available for transactions with other authorized users.
 
-The diagram shown below (Figure 1.) illustrates the overall flow of creating an application System ID and submitting data to IBM Food Trust through API calls:
+The diagram shown below (Figure 1) illustrates the overall flow of creating an application System ID and submitting data to IBM Food Trust through API calls:
 
     Figure 1. IBM Food Trust system user authentication and API calls
 ![IBM Food Trust API Overview](images/api-overview.png)
