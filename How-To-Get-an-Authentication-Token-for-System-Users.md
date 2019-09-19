@@ -60,8 +60,7 @@ Your downloaded and saved API key (JSON) should look similar to the following ex
 After you have registered the new **Service ID**, the **System User** must generate an **IBM Cloud IAM token** using the following steps (an automated process):
 
 1. Copies the following cURL command:  
-**North America:** bash curl -X POST --header "Content-Type: application/x-www-form-urlencoded" --data "grant_type=urn:ibm:params:oauth:grant-type:apikey" --data "apikey=<API_KEY>" `https://iam.ng.bluemix.net/oidc/token`  
-**EU:** bash curl -X POST --header "Content-Type: application/x-www-form-urlencoded" --data "grant_type=urn:ibm:params:oauth:grant-type:apikey" --data "apikey=<API_KEY>" `https://iam.eu-gb.bluemix.net/oidc/token`
+bash curl -X POST --header "Content-Type: application/x-www-form-urlencoded" --data "grant_type=urn:ibm:params:oauth:grant-type:apikey" --data "apikey=<API_KEY>" `https://iam.cloud.ibm.com/identity/token`  
 2. Replaces `<API_KEY>` with the **apiKey** value from the JSON key file, and runs the command.
 3. Receives a response similar to the following example:
 ```json
