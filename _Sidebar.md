@@ -30,6 +30,7 @@
     &nbsp;&nbsp;&nbsp;&nbsp;[Whitelist Custom UI URLs](whitelist-custom-ui-urls)
 
 **APIs**  
+    &nbsp;&nbsp;&nbsp;&nbsp;[APIs](APIs)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Connector API](https://food.ibm.com/ift/api/connector/swagger-ui.html)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Converter API](https://food.ibm.com/ift/api/converter/swagger-ui.html)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Trace API](https://food.ibm.com/ift/api/swagger-ui/?urls.primaryName=Trace%20V2)  
