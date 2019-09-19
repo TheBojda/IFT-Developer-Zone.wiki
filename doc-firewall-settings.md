@@ -1,4 +1,4 @@
-# IBM Food Trust Firewall Settings
+# Firewall Settings
 
 Clients must ensure that their corporate firewalls are correctly configured to allow their Organization (human users and system users) to access IBM Food Trust.
 
