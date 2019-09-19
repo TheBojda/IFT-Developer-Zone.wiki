@@ -1,4 +1,4 @@
-# IBM Food Trust&trade; APIs - uploading data
+# Automate Data Upload
 This document describes how to register an application as an IBM Food Trust System User, and configure the application to submit credentials and upload data (assets and certificates) to the IBM Food Trust solution. Please refer to [GDPR Section](#gdpr) on ensuring that no personal data is uploaded to IBM Food Trust as free form text.
 
 ## Summary
