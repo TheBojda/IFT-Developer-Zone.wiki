@@ -1,16 +1,5 @@
 # How to upload data 
 
-**Contents**:
-- [How to upload data](#how-to-upload-data)
-    - [Overview](#overview)
-    - [Prerequisites](#prerequisites)
-    - [Manual Submission](#manual-submission)
-    - [Automated Submission](#automated-submission)
-        - [Curl](#curl)
-        - [Bash](#bash)
-
-## Overview
-
 This document describes how to upload data to the IBM Food Trust network. Data is encoded in an XML message, and uploaded to IBM Food Trust by an authenticated and registered user. If the POST upload operation is successful, a new asset is created on the network. 
 
 IBM Food Trust users will execute one of two methods to upload data: 
