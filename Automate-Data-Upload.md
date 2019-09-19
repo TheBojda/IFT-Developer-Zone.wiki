@@ -68,7 +68,7 @@ One of three responses is typically returned by this endpoint:
  * 401: User Unauthorized.  A 401 response indicates a problem with the credentials (username/password/client_id) submitted to the endpoint. Ensure that the correct credentials for a System ID, created using the [Manage Users Dashboard](https://food.ibm.com/manageUsers), are submitted.
 * 400: Bad Data.  A  400 response indicates a problem with the uploaded data. The response includes a detailed description of the problem.
 
-For additional error messages, refer to [IBM Food Trust Solution Errors](api-Error-Messages).
+For additional error messages, refer to [API Error Codes](api-Error-Codes).
 
 ***
 
