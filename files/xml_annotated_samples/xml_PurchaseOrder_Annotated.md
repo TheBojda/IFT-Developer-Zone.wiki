@@ -36,7 +36,7 @@
         <documentStatusCode>ORIGINAL</documentStatusCode>
         <!-- Do not change. -->
         <orderIdentification>
-            <entityIdentification>urn:epcglobal:cbv:bt:5412345000037:PO3352</entityIdentification>
+            <entityIdentification>urn:epcglobal:cbv:bt:5412345000037:3352</entityIdentification>
             <!--MANDATORY-->
             <!-- urn:epcglobal:cbv:bt:ShipToGLN:PONumber -->
             <!-- Retailer Purchase Order Number: The format for this is urn:epcglobal:cbv:bt:<gln>:<po-number>,

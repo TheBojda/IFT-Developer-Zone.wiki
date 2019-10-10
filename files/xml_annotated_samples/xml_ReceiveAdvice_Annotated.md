@@ -15,7 +15,7 @@
         <sh:DocumentIdentification>
             <sh:Standard>GS1</sh:Standard>
             <sh:TypeVersion>3.2</sh:TypeVersion>
-            <sh:InstanceIdentifier>RA20051</sh:InstanceIdentifier>
+            <sh:InstanceIdentifier>20051</sh:InstanceIdentifier>
             <!-- Number to identify the document -->
             <sh:Type>Receiving Advice</sh:Type>
             <!--Identifies this is a RA document -->
@@ -35,7 +35,7 @@
         <documentStatusCode>ORIGINAL</documentStatusCode>
         <!-- Do not change. -->
         <receivingAdviceIdentification>
-            <entityIdentification>urn:epcglobal:cbv:bt:5412345000037:RA20051</entityIdentification>
+            <entityIdentification>urn:epcglobal:cbv:bt:5412345000037:20051</entityIdentification>
             <!-- MANDATORY -->
             <!-- Despatch Advice Number: The format for this is urn:epcglobal:cbv:bt:<gln>:<ra-number>
                  where <gln> is the "shipTo" GLN (below) AND  <ra-number> should NOT contain a ":" character.  
@@ -59,13 +59,13 @@
             <!-- MANDATORY: Physical location where product is to be received -->
         </shipTo>
         <despatchAdvice>
-            <entityIdentification>urn:epcglobal:cbv:bt:5412345000037:PO3352-DA349875</entityIdentification>
+            <entityIdentification>urn:epcglobal:cbv:bt:5412345000037:3352-349875</entityIdentification>
             <!-- DA (a.k.a. ASN) number to be filled in by the retailer -->
             <!-- Either DA or PO number should be present -->
             <!-- Top-level DA identifier. Line-item DA, if present, overrides this-->
         </despatchAdvice>
         <purchaseOrder>
-            <entityIdentification>urn:epcglobal:cbv:bt:5412345000037:PO3352</entityIdentification>
+            <entityIdentification>urn:epcglobal:cbv:bt:5412345000037:3352</entityIdentification>
             <!-- PO number to be filled in by the retailer -->
             <!-- Either DA or PO number should be present -->
             <!-- Recommendation: PO number should be included. DA should be included when available. -->
@@ -103,14 +103,14 @@
                 </requestedItemIdentification>
                 <despatchAdvice>
                     <!-- OPTIONAL Field : DA at the line item level -->
-                    <entityIdentification>urn:epcglobal:cbv:bt:5412345000037:PO3352-DA349875</entityIdentification>
+                    <entityIdentification>urn:epcglobal:cbv:bt:5412345000037:3352-349875</entityIdentification>
                     <!-- urn:epcglobal:cbv:bt:ShipToGLN:PONumber-ASNNumber -->
                     <!-- The retailer should get the above filds from the PO and the ASN that he receives from the supplier -->
                     <lineItemNumber>1</lineItemNumber>
                 </despatchAdvice>
                 <purchaseOrder>
                     <!-- OPTIONAL Field : PO at the line item level -->
-                    <entityIdentification>urn:epcglobal:cbv:bt:5412345000037:PO3352</entityIdentification>
+                    <entityIdentification>urn:epcglobal:cbv:bt:5412345000037:3352</entityIdentification>
                     <lineItemNumber>1</lineItemNumber>
                 </purchaseOrder>
                 <receivingConditionInformation>

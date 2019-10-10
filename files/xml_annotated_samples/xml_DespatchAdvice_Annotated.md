@@ -34,7 +34,7 @@
         <documentStatusCode>ORIGINAL</documentStatusCode>
         <!-- Do not change. -->
         <despatchAdviceIdentification>
-            <entityIdentification>urn:epcglobal:cbv:bt:5412345000037:PO3352-DA349875</entityIdentification>
+            <entityIdentification>urn:epcglobal:cbv:bt:5412345000037:3352-349875</entityIdentification>
             <!-- MANDATORY -->
             <!-- urn:epcglobal:cbv:bt:ShipToGLN:PONumber-ASNNumber -->
             <!-- Despatch Advice Number: The format for this is urn:epcglobal:cbv:bt:<gln>:<po-number>-<da-number> -->
@@ -72,7 +72,7 @@
         </despatchInformation>
         <!-- NOTE: <despatchInformation>, </despatchInformation> tags should not be omitted even if no <actualShipDataTime>.-->
         <purchaseOrder>
-            <entityIdentification>urn:epcglobal:cbv:bt:5412345000037:PO3352</entityIdentification>
+            <entityIdentification>urn:epcglobal:cbv:bt:5412345000037:3352</entityIdentification>
             <!-- MANDATORY -->
             <!--Top-level PO identification. If needed, line-item level POs can override this.-->
         </purchaseOrder>
@@ -110,7 +110,7 @@
                     <!-- MANDATORY: This is what was requested in the PO. -->
                 </requestedItemIdentification>
                 <purchaseOrder>
-                    <entityIdentification>urn:epcglobal:cbv:bt:5412345000037:PO3352</entityIdentification>
+                    <entityIdentification>urn:epcglobal:cbv:bt:5412345000037:3352</entityIdentification>
                     <!-- MANDATORY -->
                     <lineItemNumber>5</lineItemNumber>
                     <!-- MANDATORY : This is the line item in the PO, to which this DA line item corresponds to -->
