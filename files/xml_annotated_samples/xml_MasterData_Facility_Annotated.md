@@ -35,7 +35,7 @@
             <city>Atlanta</city>
             <!--MANDATORY, but can be left empty.-->
             <countryCode>840</countryCode>
-            <!--MANDATORY: ISO 3166-1 numeric-3 code https://en.wikipedia.org/wiki/ISO_3166-1_numeric.-->
+            <!--MANDATORY: ISO 3166-1 numeric-3 code https://www.iso.org/iso-3166-country-codes.html.-->
             <!--Numeric-3 country codes offer script-independence, and are consistent with GDSN 3.1.-->
             <!--"840"=USA.-->
             <name>Mondial Distribution</name>
@@ -44,7 +44,7 @@
             <!--MANDATORY, but can be left empty.-->
             <!--OPTIONAL (BEGIN): THE FIELDS BELOW ARE OPTIONAL.-->
             <languageOfThePartyCode>en</languageOfThePartyCode>
-            <!--ISO 639-1 alpha-2 code https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes.-->
+            <!--ISO 639-1 alpha-2 code https://www.iso.org/iso-3166-country-codes.html.-->
             <state>Georgia</state>
             <!--Use complete state name, if applicable.-->
             <cityCode>string</cityCode>
