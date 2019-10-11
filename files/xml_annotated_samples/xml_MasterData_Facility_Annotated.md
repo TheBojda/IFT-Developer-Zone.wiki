@@ -44,7 +44,7 @@
             <!--MANDATORY, but can be left empty.-->
             <!--OPTIONAL (BEGIN): THE FIELDS BELOW ARE OPTIONAL.-->
             <languageOfThePartyCode>en</languageOfThePartyCode>
-            <!--ISO 639-1 alpha-2 code https://www.iso.org/iso-3166-country-codes.html.-->
+            <!--ISO 639-1 alpha-2 code https://www.iso.org/iso-639-language-codes.html.-->
             <state>Georgia</state>
             <!--Use complete state name, if applicable.-->
             <cityCode>string</cityCode>
