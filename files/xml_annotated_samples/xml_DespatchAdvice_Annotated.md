@@ -29,7 +29,7 @@
     <!-- ********************************************************************************** -->
     <despatchAdvice>
         <creationDateTime>2011-04-11T14:58:56.591Z</creationDateTime>
-        <!-- MANDATORY: DA creation time. -->
+        <!-- OPTIONAL: DA creation time. -->
         <!-- UTC time (ISO 8601) when the PO was created. -->
         <documentStatusCode>ORIGINAL</documentStatusCode>
         <!-- Do not change. -->
