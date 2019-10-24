@@ -1,6 +1,6 @@
 # Log in as a New User
 
-Once your **Organization** has joined IBM Food Trust, new users can only be added by your **Organization Administrator**. In the IBM Food Trust **Users** module, the Administrator enters each new user's name and **email address** (and assigns user roles). Each new user then receives an automated message, at their registered IBM Food Trust email address, with instructions for logging in to IBM Food Trust. 
+Once your **Organization** has joined IBM Food Trust, new users can only be added by your **Organization Administrator**. In the IBM Food Trust **Users** module, the Administrator enters each new user's name and **email address** (and assigns user roles). <!-- Each new user then receives an automated message, at their registered IBM Food Trust email address, with instructions for logging in to IBM Food Trust. -->
 
 To successfully log in to IBM Food Trust, you **MUST have an IBMid that matches your IBM Food Trust email address**. Therefore, one of the following scenarios will apply:
 
