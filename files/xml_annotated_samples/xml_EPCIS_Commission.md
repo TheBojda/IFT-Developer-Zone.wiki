@@ -134,6 +134,7 @@
           <!--Dates must follow ISO 8601 format yyyy-mm-dd and dates with times must follow ISO 8601 format in UTC time.-->
           <!--ILMD applies to all objects in epcList and quantityList (SGTIN/LGTIN/SSCC/...)--> 
           <!--ILMD should include one or more elements from Section 9.2 in:-->
+          <!--**Some ILMD elements are not leveraged but saved for future use in IBM Food Trust**-->
           <!--https://www.gs1.org/sites/default/files/docs/epc/CBV-Standard-1-2-1-r-2017-05-05.pdf-->
           <!--Elements from Section 9.2 (e.g. expiration date) are allowed to be directly specified for both item instances and lots.-->
           <!--countryOfOrigin should use ISO 3166-1 alpha-2 (per CBV 1.2) or numeric-3 (for script-independence) code.-->
