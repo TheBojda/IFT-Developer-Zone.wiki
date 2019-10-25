@@ -38,7 +38,7 @@
 
 **REFERENCE**  
     &nbsp;&nbsp;&nbsp;&nbsp;[GS1](doc-GS1)  
-    &nbsp;&nbsp;&nbsp;&nbsp;[GS1 Identifier Reus](GS1-reuse) 
+    &nbsp;&nbsp;&nbsp;&nbsp;[GS1 Identifier Reuse](GS1-reuse)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Trace API](trace-api)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Authentication](doc-components)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Identifiers](doc-IBMFoodTrust-ID-(identifiers))   
