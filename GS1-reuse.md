@@ -1,6 +1,6 @@
 # GS1 Identifier Reuse
 
-IBM Food Trust enforces the [Global Standards One (GS1)](https://www.gs1.org/sites/default/files/docs/barcodes/GS1_General_Specifications.pdf) policies for reusing GTIN, GLN and SSCC identifiers, as summarized below:
+IBM Food Trust enforces the [Global Standards One (GS1)](https://www.gs1.org/) policies for reusing GTIN, GLN and SSCC identifiers, as summarized below:
 
 - 4.3.5 - **GTIN non-reuse** - An allocated Global Trade Item Number (GTIN) must not be allocated to another trade item.
 - 4.6.1.6 - **GLN reuse** - A minimum of 48 months must elapse before reusing a Global Location Number (GLN).
