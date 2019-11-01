@@ -52,6 +52,6 @@ Table 1 displays the IBM Food Trust identifier types and URN formats:
 | --- | --- |
 | `<TYPE>` | For ports - **unlocode** | 
 | `<TYPE>` | For growing regions and farms - **pma**. |  
-| `<ID>` | For **unlocode** - Any **UNECE identifier** at https://www.unece.org/cefact/locode/service/location.html  |  
+| `<ID>` | For **unlocode** - Any five-character (country + location) **UNECE identifier** at https://www.unece.org/cefact/locode/service/location.html  |  
 | `<ID>` | For **pma** - Any two-character **U.S. state abbreviation** &#124; **yuma &#124; phoenix &#124; south_az &#124; north_ca &#124; salinas &#124; santa_maria &#124; south_ca &#124; imperial_vly &#124; coachella &#124; central_vly &#124; north_mx &#124; central_mx &#124; south_mx**  |  
 | `<EXT>` | For **unlocode** only - **import** &#124; **export** |  
