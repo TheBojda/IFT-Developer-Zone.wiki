@@ -12,6 +12,7 @@
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Supplier Data](supplier-data)  
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Test Data](test-data)  
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Payload Data](payload-data)  
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Fresh Insights Data](fresh-insights-data)  
 
 **HOW-TO**  
     &nbsp;&nbsp;&nbsp;&nbsp;[Join by Invitation](join-by-invitation)  
