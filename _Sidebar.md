@@ -29,12 +29,15 @@
     &nbsp;&nbsp;&nbsp;&nbsp;[Manage Certificates](how-to-use-the-certificate-manager)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Whitelist Custom UI URLs](whitelist-custom-ui-urls)
 
-**APIs**  
-    &nbsp;&nbsp;&nbsp;&nbsp;[APIs](APIs)  
+**APIs-Swagger** 
     &nbsp;&nbsp;&nbsp;&nbsp;[Connector API](https://food.ibm.com/ift/api/connector/swagger-ui.html)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Converter API](https://food.ibm.com/ift/api/converter/swagger-ui.html)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Trace API](https://food.ibm.com/ift/api/swagger-ui/?urls.primaryName=Trace%20V2)  
     &nbsp;&nbsp;&nbsp;&nbsp;[API Error Codes](API-Error-Codes)  
+
+**APIs-Usage**
+    &nbsp;&nbsp;&nbsp;&nbsp;[APIs](APIs)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Fresh Insights API](Fresh-Insights-API) 
 
 **REFERENCE**  
     &nbsp;&nbsp;&nbsp;&nbsp;[GS1](doc-GS1)  
