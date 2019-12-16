@@ -70,4 +70,4 @@ A [sample Bash script](files/scripts/POST_IFT.sh) is available to configure an a
 $ POST_IFT.sh -t <token> -f <File>
 ```
 
-IBM Food Trust will return a new Asset ID for the uploaded data, or an [error message](api-Error-Messages).
+IBM Food Trust will return a new Asset ID for the uploaded data, or an [error message](API-Error-Codes).
