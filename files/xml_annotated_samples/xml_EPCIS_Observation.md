@@ -14,8 +14,9 @@
         <!--MANDATORY. Time-zone of location, as an offset from UTC.-->
         <baseExtension> 
           <eventID>urn:uuid:6926712e-599f-4c4e-b6e9-8dd888c906bd</eventID> 
-          <!--MANDATORY. Unique ID for the event.-->
-          <!--Recommendation: use a uuid for disambiguation.-->
+          <!--OPTIONAL. A unique ID (UUID) for the event.-->
+          <!--RECOMMENDED. Supply a unique eventID (UUID) to enable event data retrieval and sharing.-->
+          <!--If not specified, a unique system-generated eventID is provided for Trace API calls only.--> 
         </baseExtension> 
         <epcList>
           <epc>urn:epc:id:sscc:0614141.0123456789</epc>
