@@ -20,7 +20,7 @@
         <baseExtension>
           <eventID>urn:uuid:6926712e-599f-4c4e-b6e9-8dd888c906bd</eventID>
           <!--OPTIONAL. A unique ID (UUID) for the event.-->
-          <!--RECOMMENDED. You must supply a unique eventID (UUID) in order to reference the event in a future data upload.-->
+          <!--RECOMMENDED. Supply a unique eventID (UUID) for subsequent event retrieval or update.-->
           <!--If not specified, a unique system-generated eventID is provided for Trace API calls only.-->
         </baseExtension>
         <parentID>urn:epc:id:sscc:5012345.0678901234</parentID>
