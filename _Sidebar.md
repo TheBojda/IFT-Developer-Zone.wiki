@@ -27,7 +27,6 @@
     &nbsp;&nbsp;&nbsp;&nbsp;[Automate Data Upload](automate-data-upload)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Convert Spreadsheets](tool-Spreadsheet-Converter)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Convert Data](doc-as-is-code-samples)  
-    &nbsp;&nbsp;&nbsp;&nbsp;[Manage Certificates](how-to-use-the-certificate-manager)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Whitelist Custom UI URLs](whitelist-custom-ui-urls)
 
 **APIs-Swagger**  
@@ -56,5 +55,3 @@
 
 [**GET SUPPORT**](https://www.ibm.com/mysupport/s/topic/0TO500000001y2FGAQ/food-trust?language=en_US&productId=01t50000004XBJaAAO)
 
-**DEPRECATED TOOLS**  
-    &nbsp;&nbsp;&nbsp;&nbsp;[Certificates API](https://food.ibm.com/ift/api/cert-mgmt/v2/swagger/)
