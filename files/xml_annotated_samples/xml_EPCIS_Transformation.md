@@ -17,7 +17,7 @@
         <baseExtension> 
           <eventID>urn:uuid:6926712e-599f-4c4e-b6e9-8dd888c906bd</eventID> 
           <!--OPTIONAL. A unique ID (UUID) for the event.-->
-          <!--RECOMMENDED. Supply a unique eventID (UUID) to enable event data retrieval and sharing.-->
+          <!--RECOMMENDED. You must supply a unique eventID (UUID) in order to reference the event in a future data upload.-->
           <!--If not specified, a unique system-generated eventID is provided for Trace API calls only.--> 
         </baseExtension>
         <transformationID>urn:uuid:d0dccd98-ffb7-43ed-aaa2-8b47e465b833</transformationID>
