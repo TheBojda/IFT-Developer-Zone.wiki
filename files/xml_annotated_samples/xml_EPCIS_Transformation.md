@@ -16,9 +16,8 @@
         <!--MANDATORY. Time-zone of location, as an offset from UTC.-->
         <baseExtension> 
           <eventID>urn:uuid:6926712e-599f-4c4e-b6e9-8dd888c906bd</eventID> 
-          <!--OPTIONAL. A unique ID (UUID) for the event.-->
-          <!--RECOMMENDED. Supply a unique eventID (UUID) for subsequent event retrieval or update.-->
-          <!--If not specified, a unique system-generated eventID is provided for Trace API calls only.--> 
+          <!--OPTIONAL. A unique ID (UUID) for the event. If not specified, the system generates an event ID.-->
+          <!--RECOMMENDED. Supply a unique eventID (UUID) for disambiguation.-->
         </baseExtension>
         <transformationID>urn:uuid:d0dccd98-ffb7-43ed-aaa2-8b47e465b833</transformationID>
         <!--OPTIONAL. Unique ID to identify ongoing transformation.-->
