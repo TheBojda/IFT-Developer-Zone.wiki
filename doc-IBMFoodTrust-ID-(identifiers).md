@@ -53,7 +53,7 @@ Table 2 describes the **Public Location Type** identifier formats for publicly-o
 
 &#42; Table 3 describes the **Public Location Type** variables and supported values:
 
-**Table 3. Public Location Type Variables ad Values**  
+**Table 3. Public Location Type Variables and Values**  
 
 |  Variable | Value |
 | --- | --- |
