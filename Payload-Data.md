@@ -63,65 +63,76 @@ The following code shows a sample payload specifying key-value pairs payload dat
 
 ### Sensor Data
 
-Use the **sensor** payload data type to upload any data collected by sensor devices.
+Use the **sensor** payload data type to upload temperature data collected by sensor devices - either **ambient** (location temperature) or **probe** (product temperature).
 
-The **sensor data** payload data type must be specified using the following <payloadTypeURI> format:
+The **sensor** payload data type must be specified using the following <payloadTypeURI> format:
 
-`<payloadTypeURI>urn:ibm:ift:payload:type:json:sensor:v1</payloadTypeURI>`
+`<payloadTypeURI>urn:ibm:ift:payload:type:json:sensor:v2</payloadTypeURI>`
 
-The following code shows a sample sensor data payload:
+The following code shows a sample **ambient temperature** (in Fahrenheit) sensor data payload for the specified **location**:
 
 ```
+<ns0:payload xmlns:ns0="urn:ibm:ift:xsd:1">
+  <payloadMessage>
+    <payloadID>urn:uuid:00000000-0000-0000-0000-00003b9acc47</payloadID>
+    <payloadTime>2020-01-15T00:00:00Z</payloadTime>
+    <payloadContentType>application/json</payloadContentType>
+    <payloadTypeURI>urn:ibm:ift:payload:type:sensor:v2</payloadTypeURI>
+    <locationList>
+      <location>urn:ibm:ift:location:extension:loc:0070217.5043.0</location>
+    </locationList>
+    <payload>
+      {"payload": {"readings": [{"value": 48.97403963890513, "time": "2020-01-14T00:00:00Z"}, 
+      {"value": 49.38640811696154, "time": "2020-01-14T00:15:00Z"}, 
+      {"value": 49.482325803716854, "time": "2020-01-14T00:30:00Z"}, 
+      {"value": 49.7178481505353, "time": "2020-01-14T00:45:00Z"}, 
+      {"value": 55.114865776213215, "time": "2020-01-14T03:15:00Z"},  
+      {"value": 93.69268608689146, "time": "2020-01-14T23:30:00Z"}, 
+      {"value": 94.4938525640488, "time": "2020-01-14T23:45:00Z"}], 
+      "device_id": "S00001", "type": "gs1:Temperature", "uom": "FAH", 
+      "reading_type": "urn:ibm:ift:sensor:readingtype:ambient"}}
+</payload>
+  </payloadMessage>
+</ns0:payload>
+```
+The following code shows a sample **probe temperature** (in Fahrenheit) sensor data payload for the specified **product** instance (EPC) and **sublocation**: 
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
 <ift:payload xmlns:ift="urn:ibm:ift:xsd:1">
   <payloadMessage>
-    <payloadID>41b14d7a-5b04-11e9-bdaa-6c4008984c16</payloadID>
-    <payloadTime>2019-03-01T08:00:00Z</payloadTime>
+    <payloadID>string</payloadID>
+    <payloadTime>2018-09-28T21:49:45Z</payloadTime>
     <payloadContentType>application/json</payloadContentType>
-    <payloadTypeURI>urn:ibm:ift:payload:type:sensor:v1</payloadTypeURI>
+    <payloadTypeURI>urn:ibm:ift:payload:type:sensor:v2</payloadTypeURI>
+    <eventIDList/>
     <epcList>
-    <epc>urn:ibm:ift:product:serial:obj:1234567890123.LiveCow.lc11</epc>
+      <epc>urn:ibm:ift:product:serial:obj:0614141000000.107346.2016</epc>
     </epcList>
+    <locationList>
+      <location>urn:ibm:ift:location:extension:loc:1234567890123.store-123.toy-department</location>
+    </locationList>
     <payload>
-{
-    "payload": {
-        "sensorReadings": [
+      {
+        "payload": {
+          "reading_type": "urn:ibm:ift:sensor:readingtype:probe",
+          "device_id": "S00001",
+          "uom": "FAH",
+          "type": "gs1:Temperature",
+          "readings": [
             {
-                "sensorId": "S00001",
-                "measureType": "TEMPERATURE",
-                "uom": "FAH",
-                "timestamp": "2018-09-12T01:00:00.000Z",
-                "latitude": 40,
-                "longitude": -73,
-                "value": 80
+              "time": "2018-09-12T01:00:00.000Z",
+              "value": 45
             },
             {
-                "sensorId": "S00002",
-                "measureType": "TEMPERATURE",
-                "uom": "FAH",
-                "timestamp": "2018-09-12T02:00:00.000Z",
-                "latitude": 45,
-                "longitude": -78,
-                "value": 40
+              "time": "2018-09-12T01:05:00.000Z",
+              "value": 40
             }
-        ],
-        "alerts": [
-            {
-                "alertId": "a8aee7dfb536472e8046ad76ce408539",
-                "code": "aboveRange",
-                "desc": "The sensor reading value is too high",
-                "severity": "critical",
-                "timestamp": "2018-09-12T01:00:00.000Z",
-                "sourceType": "sensor",
-                "sensors":[
-                    "S00001"
-                ]
-
-            }
-        ]
-    }
-}
-</payload>
-</payloadMessage>
+          ]
+        }
+      }
+    </payload>
+  </payloadMessage>
 </ift:payload>
 ```
 
