@@ -34,7 +34,22 @@
     &nbsp;&nbsp;&nbsp;&nbsp;[Documents API](https://food.ibm.com/ift/api/documents/api-docs/)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Converter API](https://food.ibm.com/ift/api/converter/swagger-ui.html)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Trace API](https://food.ibm.com/ift/api/swagger-ui/?urls.primaryName=Trace%20V2)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Insights API](https://food.ibm.com/ift/api/visibility/api-docs/)  
     &nbsp;&nbsp;&nbsp;&nbsp;[API Error Codes](API-Error-Codes)  
+    &nbsp;&nbsp;&nbsp;&nbsp;XML to JSON  
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[EPCIS Aggregation Add](EPCIS-Aggregation-Add)
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[EPCIS Aggregation Delete](EPCIS-Aggregation-Delete)  
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[EPCIS Object Add](EPCIS-Object-Add)  
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[EPCIS Object Delete](EPCIS-Object-Delete)  
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[EPCIS Object Observed](EPCIS-Object-Observed)  
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[EPCIS Transformation](EPCIS-Transformation)  
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Purchase Order](Purchase-Order)  
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Despatch Advice](Despatch-Advice)  
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Receiving Advice](Receiving-Advice)  
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Master Data Item](Master-Data-Item)  
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Master Data Facility](Master-Data-Facility)  
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Standard Business Document](Standard-Business-Document-Header)  
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Header](Standard-Business-Document-Header)  
 
 **APIs-Usage**  
     &nbsp;&nbsp;&nbsp;&nbsp;[APIs](APIs)  
