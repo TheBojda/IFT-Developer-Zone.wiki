@@ -5,7 +5,9 @@
 **IBM Food Trust APIs:**  
 
 1. [Connector API](https://food.ibm.com/ift/api/connector/swagger-ui.html)
-2. [Certificate API](https://food.ibm.com/ift/api/cert-mgmt/v2/swagger/)
-3. [Converter API](https://food.ibm.com/ift/api/converter/swagger-ui.html)
+2. [Converter API](https://food.ibm.com/ift/api/converter/swagger-ui.html)
+3. [Insights API](https://food.ibm.com/ift/api/visibility/api-docs/)
+4. [Trace API](https://food.ibm.com/ift/api/outbound/api-docs/)
+5. [Documents API](https://food.ibm.com/ift/api/documents/api-docs/)
 
-**Attention:** To authenticate to the **Connector, and Converter APIs** as a human user, simply click the **Authenticate here first** link at the top of the Swagger page. 
+**Attention:** To authenticate to the APIs as a human user, simply click the link at the top of the Swagger page. 
