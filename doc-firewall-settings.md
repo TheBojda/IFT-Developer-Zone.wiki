@@ -4,8 +4,7 @@ Clients must ensure that their corporate firewalls are correctly configured to a
 
 ## IBM Food Trust URLs
 To access IBM Food Trust programmatically (i.e. for system users), enable access to the following URLs through your organization's firewall: 
-- North America: `https://food.ibm.com:443` for the application (environment specific)
-- Europe: `https://eu.food.ibm.com:443` for the application (environment specific)
+- `https://food.ibm.com` for the application (environment specific)
 - IBM Food Trust Authentication: `https://iam.cloud.ibm.com/identity/token` for the application authentication (not environment specific)
 
 ## IBM Cloud IAM service
