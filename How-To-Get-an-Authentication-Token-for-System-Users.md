@@ -79,7 +79,7 @@ After obtaining an IBM Cloud IAM token, the System User must exchange it for an 
 **Windows users:** Use an application such as <a href="https://www.cygwin.com" target="_blank">Cygwin</a> to run the following curl commands.
 
 1. The System User copies the following cURL command:  
-`bash curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://eu.food.ibm.com/ift/api/identity-proxy/exchange_token/v1/organization/{ProductionOrganizationId}`
+`bash curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://food.ibm.com/ift/api/identity-proxy/exchange_token/v1/organization/{ProductionOrganizationId}`
 1. The System User replaces `IAM_RESP_BODY` with the IBM Cloud IAM JSON object ("access_token" value) returned from the previous [Obtain an IBM Cloud IAM token](#obtain-an-ibm-cloud-iam-token) step.
 1. The System User replaces `{organizationId}` with the Organization ID and runs the command:  
 **Example:** (expanded JSON)   
@@ -140,14 +140,7 @@ Example Response:
 2. Verify that the correct URL is being targeted in the CURL command:
     Command:
 
-    North America:
     ```bash
     curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://food.ibm.com/ift/api/identity-proxy/exchange_token/v1/organization/{ProductionOrganizationId}
     ```
-
-    EU:
-    ```bash
-    curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://eu.food.ibm.com/ift/api/identity-proxy/exchange_token/v1/organization/{ProductionOrganizationId}
-    ```
-
 3. Verify that the correct Organization ID is being specified in the CURL command. There are separate Organization IDs for each corresponding zone. For example, if targeting the Integration zone, you must provide the Integration zone Organization Id. Again, if the Organization ID is unknown for the corresponding zone, it can be found in the `SYSTEM IDS` tab under the `User Management` section of the UI.
