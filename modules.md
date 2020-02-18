@@ -8,10 +8,15 @@ The IBM Food Trust UI consists of the following **modules**, each of which provi
 
 **Data Module** - Upload, download, and view your Organization's products and facilities and access control policy.
 
+**Documents Module** - Upload, view, and manage your organization's documents, view documents shared with your organization, and share documents with other organizations.
+
+**Fresh Insights Module** - Check the freshness status of your organization's food products along your supply chains, from farm to store, and share data with authorized organizations.
+
+**Home Module** - View statistical information about your organization's IBM Food Trust usage, logins, and uploads.
+
 **Membership Module** - View and modify your Organization's Food Trust membership plan and selected modules.
 
-**Onboarding Module** - 
-Add your Organization's users, products, facilities and select an access control policy. Create product supply chain scenarios to facilitate the process. 
+**Onboarding Module** - Add your Organization's users, products, facilities and select an access control policy. Create product supply chain scenarios to facilitate the process. 
 
 **Trace Module** - Trace your specific product instances along the supply chain, from farm to store.
 
