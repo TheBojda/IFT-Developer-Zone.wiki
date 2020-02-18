@@ -9,24 +9,3 @@
 3. [Converter API](https://food.ibm.com/ift/api/converter/swagger-ui.html)
 
 **Attention:** To authenticate to the **Connector, and Converter APIs** as a human user, simply click the **Authenticate here first** link at the top of the Swagger page. 
-
-For the **Certificate** APIs, follow the steps below to authenticate as a human user:
-
-## Certificate API Authentication (Google Chrome)
-
-For the **Certificate** API, human users authenticate as follows:
-
-Open "Google Chrome" and log in to the UI in the desired IBM Food Trust zone.
-
-![](images/cert-mgmt/login.png)
-
-Open the "Chrome Developer Tools" and copy the value of the "id_token" key from "local storage".
-
-![](images/cert-mgmt/local-storage.png)
-
-Navigate to the Swagger web app in the same IBM Food Trust zone, and click "Authorize".  Paste the "id_token" in the "bearerAuth" field.  Click "Authorize" to close the modal.
-
-![](images/cert-mgmt/swagger-login.png)
-
-You are now permissioned to call the Swagger endpoints.
-
