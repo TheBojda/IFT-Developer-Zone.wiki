@@ -79,12 +79,10 @@ After obtaining an IBM Cloud IAM token, the System User must exchange it for an 
 **Windows users:** Use an application such as <a href="https://www.cygwin.com" target="_blank">Cygwin</a> to run the following curl commands.
 
 1. The System User copies the following cURL command:  
-North America: `bash curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://food.ibm.com/ift/api/identity-proxy/exchange_token/v1/organization/{ProductionOrganizationId}`  
-EU: `bash curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://eu.food.ibm.com/ift/api/identity-proxy/exchange_token/v1/organization/{ProductionOrganizationId}`
+`bash curl -X POST -H 'Content-Type: application/json' -d 'IAM_RESP_BODY' https://eu.food.ibm.com/ift/api/identity-proxy/exchange_token/v1/organization/{ProductionOrganizationId}`
 1. The System User replaces `IAM_RESP_BODY` with the IBM Cloud IAM JSON object ("access_token" value) returned from the previous [Obtain an IBM Cloud IAM token](#obtain-an-ibm-cloud-iam-token) step.
 1. The System User replaces `{organizationId}` with the Organization ID and runs the command:  
-**Example:** (expanded JSON)  
-North America:  
+**Example:** (expanded JSON)   
 ```bash
 curl - X POST - H 'Content-Type: application/json' - d '
 {
