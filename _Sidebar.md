@@ -10,7 +10,7 @@
     &nbsp;&nbsp;&nbsp;&nbsp;[Data Requirements](data-requirements)  
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Data Types](doc-IFT-Message-Types)  
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Supplier Data](supplier-data)  
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Test Data](test-data)  
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Upload Test Data](upload-test-data)  
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Payload Data](payload-data)  
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Fresh Insights Data](fresh-insights-data)  
 
