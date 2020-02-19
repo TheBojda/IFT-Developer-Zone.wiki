@@ -27,7 +27,7 @@ The following details summarize test namespace usage:
 
 Only the IBM Food Trust support team can delete test data, upon request, through an <a href="https://www.ibm.com/mysupport/s/topic/0TO500000001y2FGAQ/food-trust?language=en_US&productId=01t50000004XBJaAAO" target="_blank">IBM Food Trust support</a> ticket. You must specify the IDs for the test data to be deleted.
 
-**Attention:** If you have already shared any test data with another organization, that shared test data is owned by that organization and can only be deleted upon their request. For data sharing details, refer to [Data entitlement mode](data-entitlement-mode.md) and [Data access control](data-access-control.md). 
+**Attention:** If you have already shared any test data with another organization, that shared test data is owned by that organization and can only be deleted upon their request. For data sharing details, refer to [Data entitlement and access control](data-entitlement-and-access-control). 
 
 ## Related topics
 
