@@ -1,4 +1,6 @@
-EPCIS Object (Observed) -> (layer: 'event', label: 'observation')
+# EPCIS Object observed (Observation Event)
+
+This page describes the XML to JSON mappings for an Object observed (Observation Event).
 
 ## GS1 to JSON mapping
 
@@ -6,6 +8,14 @@ This section shows the GS1 XML to JSON mappings. JSON keys are on the left, and 
 
 ```js
 // Context Node: /epcis:EPCISDocument/EPSICBody/EventList/ObjectEvent
+{
+
+"assetIdUri": "urn:ibm:provenance:asset:transaction:order:<string>:default:default:<string>",
+"organization": "<string>",
+"layer": "event",
+"label": "observation",
+"data":
+
 {
   "eventID" : "baseExtension/eventID",
   "eventTime" : "eventTime",
@@ -182,5 +192,6 @@ This is the generated JSON:
     "flatEPCList": [
         "urn:epc:class:lgtin:string.string"
     ]
+}
 }
 ```

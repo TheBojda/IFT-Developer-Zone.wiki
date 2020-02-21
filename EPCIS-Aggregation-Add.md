@@ -1,4 +1,6 @@
-EPCIS Aggregation (Add) -> (layer: 'event', label: 'aggregation')
+# EPCIS Aggregation Event (add)
+
+This page describes the XML to JSON mappings for an add Aggregation Event.
 
 ## GS1 to JSON mapping
 
@@ -6,7 +8,15 @@ This section shows the GS1 XML to JSON mappings. JSON keys are on the left, and 
 
 ```js
 // Context Node: epcis:EPCISDocument
+
 {
+  "assetIdUri": "urn:ibm:provenance:asset:transaction:order:<string>:default:default:<string>",
+        "organization": "<string>",
+        "layer": "event",
+        "label": "aggregation",
+        "data":
+  {
+
   "eventID" : "baseExtension/eventID",
   "parentID": "parentID",
    // Context Node: extracted from parentID, if parentID is present and is LGTIN/SGTIN
@@ -201,5 +211,6 @@ This is the generated JSON:
     "flatGTINList": [
         "string"
     ]
+}
 }
 ```

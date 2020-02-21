@@ -1,4 +1,6 @@
-Master Data Facility -> (layer: 'location', label: 'location')
+# Master Data Facility
+
+This page describes the XML to JSON mappings for Master Data Facility.
 
 ## GS1 to JSON mapping
 
@@ -6,6 +8,14 @@ This section shows the GS1 XML to JSON mappings. JSON keys are on the left, and 
 
 ```js
 // Context Node: /basic_party_registration:BasicPartyRegistrationMessage/party
+{
+
+"assetIdUri": "urn:ibm:provenance:asset:transaction:order:<string>:default:default:<string>",
+"organization": "<string>",
+"layer": "location",
+"label": "location",
+"data":
+
 {
   "locationGLN": "gln",
   "partyRole": {

@@ -1,5 +1,8 @@
-* EPCIS Object (Add) -> layer: 'event', label: 'commissioning')
-* An ILMD (Instance/Lot Master Data) also generates (layer: 'object', label: 'lotILMD')
+# EPCIS Object add (Commission Event)
+
+This page describes the XML to JSON mappings for an Object add (Commission Event).
+
+Note: An ILMD (Instance/Lot Master Data) also generates (layer: 'object', label: 'lotILMD').
 
 ## GS1 to JSON mapping
 
@@ -7,6 +10,14 @@ This section shows the GS1 XML to JSON mappings. JSON keys are on the left, and 
 
 ```js
 // Context Node: /epcis:EPCISDocument/EPSICBody/EventList/ObjectEvent
+
+{
+"assetIdUri": "urn:ibm:provenance:asset:transaction:order:<string>:default:default:<string>",
+"organization": "<string>",
+"layer": "event",
+"label": "commission",
+"data":
+
 {
   "eventID" : "baseExtension/eventID",
   "eventTime" : "eventTime",

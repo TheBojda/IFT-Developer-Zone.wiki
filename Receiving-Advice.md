@@ -1,4 +1,6 @@
-Receiving Advice -> (layer: 'transaction', label: 'receiveAdvice')
+# Receiving Advice
+
+This page describes the XML to JSON mappings for Receiving Advice.
 
 ## GS1 to JSON mapping
 
@@ -6,6 +8,14 @@ This section shows the GS1 XML to JSON mappings. JSON keys are on the left, and 
 
 ```js
 // Context Node: /receiving_advice:ReceivingAdviceMessage/receivingAdvice
+{
+
+"assetIdUri": "urn:ibm:provenance:asset:transaction:order:<string>:default:default:<string>",
+"organization": "<string>",
+"layer": "transaction",
+"label": "receiveAdvice",
+"data":
+
 {
   "transactionID" : "receivingAdviceIdentification/entityIdentification",
   "creationDateTime" : "creationDateTime",
@@ -264,5 +274,6 @@ This is the generated JSON:
     "string",
     "string"
   ]
+}
 }
 ```

@@ -1,4 +1,8 @@
-EPCIS Object (Delete) -> (layer: 'event', label: 'decommissioning')
+# EPCIS Object delete (Decommission Event)
+
+This page describes the XML to JSON mappings for an Object delete (Decommission Event).
+
+Note: ILMD (Instance/Lot Master Data) also generates (layer: 'object', label: 'lotILMD')
 
 ## GS1 to JSON mapping
 
@@ -6,6 +10,13 @@ This section shows the GS1 XML to JSON mappings. JSON keys are on the left, and 
 
 ```js
 // Context Node: /epcis:EPCISDocument/EPSICBody/EventList/ObjectEvent
+{
+"assetIdUri": "urn:ibm:provenance:asset:transaction:order:<string>:default:default:<string>",
+"organization": "<string>",
+"layer": "event",
+"label": "decommission",
+"data":
+
 {
   "eventID" : "baseExtension/eventID",
   "eventTime" : "eventTime",
@@ -249,4 +260,5 @@ The following example shows the JSON output from the input GS1 XML file above.
     },
     "eventID": "urn:uuid:string"
   }
+}
 ```

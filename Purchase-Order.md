@@ -1,4 +1,6 @@
-Purchase Order -> (layer: 'transaction', label: 'order')
+# Purchase Order
+
+This page describes the XML to JSON mappings for Purchase Order.
 
 ## GS1 to JSON mapping
 
@@ -6,6 +8,15 @@ This section shows the GS1 XML to JSON mappings. JSON keys are on the left, and 
 
 ```js
 // Context Node: /order:orderMessage/order
+
+{
+
+"assetIdUri": "urn:ibm:provenance:asset:transaction:order:<string>:default:default:<string>",
+"organization": "<string>",
+"layer": "transaction",
+"label": "order",
+"data":
+
 {
   "transactionID" : "orderIdentification/entityIdentification",
   "creationDateTime" : "creationDateTime",
@@ -162,5 +173,6 @@ This is the generated JSON:
     "string"
     "string"
   ]
+}
 }
 ```

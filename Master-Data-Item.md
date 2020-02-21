@@ -1,4 +1,6 @@
-Master Data Item -> (layer: 'object', label: 'master')
+# Master Data Item
+
+This page describes the XML to JSON mappings for Master Data Item.
 
 ## GS1 to JSON mapping
 
@@ -6,6 +8,14 @@ This section shows the GS1 XML to JSON mappings. JSON keys are on the left, and 
 
 ```js
 // Context Node: /item_data_notification:itemDataNotificationMessage/tradeItemData
+{
+
+"assetIdUri": "urn:ibm:provenance:asset:transaction:order:<string>:default:default:<string>",
+"organization": "<string>",
+"layer": "object",
+"label": "master",
+"data":
+
 {
   "objectDescription": "tradeItemDescription",
   "objectID": "gtin",
@@ -122,5 +132,6 @@ For each tradeItemData, this is the generated JSON:
         "documentType": "Item Data Notification",
         "creationDateTime": "2004-05-24T18:12:00.000-05:00"
     }
+}
 }
 ```

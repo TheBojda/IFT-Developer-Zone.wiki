@@ -1,6 +1,8 @@
-EPCIS Aggregation (Delete) -> (layer: 'event', label: 'disaggregation')
+# EPCIS Aggregation Event (delete)
 
-## Generation from aggregation
+This page describes the XML to JSON mappings for a delete Aggregation Event.
+
+## Generation from Aggregation Event
 
 When the connector determines that an Aggregation Event links to a Disaggregation Event, the connector will generate the Disaggregation Event by copying the fields from the Aggregation Event.
 
@@ -22,6 +24,14 @@ This section shows the GS1 XML to JSON mappings. JSON keys are on the left, and 
 
 ```js
 // Context Node: epcis:EPCISDocument
+
+{
+"assetIdUri": "urn:ibm:provenance:asset:transaction:order:<string>:default:default:<string>",
+"organization": "<string>",
+"layer": "event",
+"label": "aggregation",
+"data":
+
 {
   "eventID" : "baseExtension/eventID",
   "parentID": "parentID",
@@ -206,5 +216,6 @@ This is the generated JSON:
         },
         "eventID": "string"
     }
+}
 }
 ```

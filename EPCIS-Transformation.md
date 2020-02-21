@@ -1,5 +1,8 @@
-* EPCIS Transformation -> (layer: 'event', label: 'transformation')
-* An ILMD (Instance/Lot Master Data) also generates (layer: 'object', label: 'lotILMD')
+# EPCIS Transformation (Transformation Event)
+
+This page describes the XML to JSON mappings for a transformation (Transformation Event).
+
+Note: ILMD (Instance/Lot Master Data) also generates (layer: 'object', label: 'lotILMD')
 
 ## GS1 to JSON mapping
 
@@ -7,6 +10,14 @@ This section shows the GS1 XML to JSON mappings. JSON keys are on the left, and 
 
 ```js
 // Context Node: epcis:EPCISDocument
+{
+
+"assetIdUri": "urn:ibm:provenance:asset:transaction:order:<string>:default:default:<string>",
+"organization": "<string>",
+"layer": "event",
+"label": "transformation",
+"data":
+
 {
   "eventID" : "baseExtension/eventID",
   "eventTime" : "eventTime",
@@ -223,5 +234,6 @@ This is the generated JSON:
         "string.string",
         "string.string"
     ]
+}
 }
 ```

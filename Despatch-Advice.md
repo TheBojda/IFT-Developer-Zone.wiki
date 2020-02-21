@@ -1,4 +1,6 @@
-Despatch Advice -> (layer: 'transaction', label: 'despatchAdvice')
+# Despatch Advice
+
+This page describes the XML to JSON mappings for Despatch Advice.
 
 ## GS1 to JSON mapping
 
@@ -6,6 +8,14 @@ This section shows the GS1 XML to JSON mappings. JSON keys are on the left, and 
 
 ```js
 // Context Node: /despatch_advice/despatachAdviceMessage
+{
+
+"assetIdUri": "urn:ibm:provenance:asset:transaction:order:<string>:default:default:<string>",
+"organization": "<string>",
+"layer": "transaction",
+"label": "despatchAdvice",
+"data":
+
 {
   "transactionID" : "despatchAdviceIdentification/entityIdentification",
   "creationDateTime" : "creationDateTime",
@@ -239,5 +249,6 @@ This is the generated JSON:
     "string",
     "string"
   ]
+}
 }
 ```
