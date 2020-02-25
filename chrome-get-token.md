@@ -1,0 +1,31 @@
+# Authenticate human users
+
+**IBM Food Trust&trade;** APIs are provided via Swagger. The following links to the APIs point to the IBM Food Trust **production** zone (food.ibm.com). To use the **sandbox** zone, navigate using sandbox.ibm.com:
+
+**IBM Food Trust APIs:**  
+
+- <a href="https://food.ibm.com/ift/api/connector/swagger-ui.html" target="_blank">Connector API</a> (upload data)
+- <a href="https://food.ibm.com/ift/api/converter/swagger-ui.html" target="_blank">Converter API</a> (convert spreadsheets to upload data)
+- <a href="https://food.ibm.com/ift/api/visibility/api-docs/" target="_blank">Insights API</a> (supply chain, cold chain and freshness data)
+- <a href="https://food.ibm.com/ift/api/outbound/api-docs/" target="_blank">Trace API</a> (trace products)
+- <a href="https://food.ibm.com/ift/api/documents/api-docs/" target="_blank">Documents API</a> (upload and share documents)
+
+**Attention:** To authenticate to the IBM Food Trust APIs as a human user, click the link at the top of the Swagger page. For the **Trace** API, follow the steps below to authenticate as a human user:
+
+## Trace API authentication (Google Chrome)
+
+For the **Trace** API, human users authenticate as follows:
+
+Open Google Chrome and log in to the UI in the desired IBM Food Trust zone.
+
+![login](images/cert-mgmt/login.png)
+
+Open Chrome Developer Tools and copy the value of the **id_token** key from **local storage**.
+
+![Local storage](images/cert-mgmt/local-storage.png)
+
+Navigate to Swagger in the same IBM Food Trust zone, and click **Authorize**. Paste the **id_token** in the **bearerAuth** field and click **Authorize**.
+
+![swagger](images/cert-mgmt/swagger-login.png)
+
+You are now authorized to call the endpoints.
