@@ -1,5 +1,5 @@
 ## Error Description
-  Connector rejects the XML submission and returns a 415 Unsupported Media Type
+The Connector API rejects the XML submission and returns a 415 Unsupported Media Type response.
 
 ## Instructions to fix
 
