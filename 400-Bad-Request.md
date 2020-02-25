@@ -3,7 +3,7 @@ The Connector API rejects the XML submission and returns a 400 Bad Request messa
 
 ## Instructions to fix
 This is an indication that something needs to be corrected in the XML.  Once corrected, the XML can be resubmitted to Connector.
-The returned error message provides a description about what needs to be corrected with the XML.  Below are some common error messages.
+The returned error message provides a description about what needs to be corrected with the XML.  Below are some common error messages:
 
 ***
 
