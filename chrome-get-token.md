@@ -1,6 +1,6 @@
 # Connector API - Get Authentication Token
 
-**IBM Food Trust&trade;** APIs are provided via Swagger. The following link to the Connector API points to the IBM Food Trust [**production** zone](https://food.ibm.com) - <a href="https://food.ibm.com/ift/api/connector/swagger-ui.html" target="_blank">Connector API</a> (upload data). (To use the **sandbox** zone, navigate using sandbox.ibm.com).
+**IBM Food Trust&trade;** APIs are provided via Swagger. The following link to the Connector API points to the IBM Food Trust [**production** zone](https://food.ibm.com) - <a href="https://food.ibm.com/ift/api/connector/swagger-ui.html" target="_blank">Connector API</a> (upload data).
 
 <!--
 - <a href="https://food.ibm.com/ift/api/converter/swagger-ui.html" target="_blank">Converter API</a> (convert spreadsheets to upload data)
