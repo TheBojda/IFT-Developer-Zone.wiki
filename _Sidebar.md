@@ -35,12 +35,14 @@
     &nbsp;&nbsp;&nbsp;&nbsp;[Converter API](https://food.ibm.com/ift/api/converter/swagger-ui.html)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Trace API](https://food.ibm.com/ift/api/swagger-ui/?urls.primaryName=Trace%20V2)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Insights API](https://food.ibm.com/ift/api/visibility/api-docs/)  
-    &nbsp;&nbsp;&nbsp;&nbsp;[API Error Codes](API-Error-Codes)  
     
 **APIs-Usage**  
     &nbsp;&nbsp;&nbsp;&nbsp;[APIs](APIs)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Fresh Insights API](Fresh-Insights-API)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Trace API](trace-api)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Connector API Errors](Connector-API-Errors)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[API Error Codes](API-Error-Codes)  
+
 
 **REFERENCE**  
     &nbsp;&nbsp;&nbsp;&nbsp;[GS1](doc-GS1)  
