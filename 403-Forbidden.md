@@ -1,5 +1,5 @@
 ## Error Description
-  Connector rejects the XML submission and returns a 403 Forbidden
+The Connector API rejects the XML submission and returns a 403 Forbidden response.
 
 ## Instructions to fix
 
