@@ -1,4 +1,4 @@
-# IBM Food Trust&trade; Connector API Errors
+# Connector API Errors
 
 The following table provides a list of common errors when submitting data to IBM Food Trust and how to resolve the issues.
 
