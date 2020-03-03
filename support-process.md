@@ -134,14 +134,13 @@ The following prerequisites are required to open a case:
 
 Once you have met the prerequisites above, use the following steps to open a support case:
 
-1. Sign in to the [IBM Food Trust support page](https://www.ibm.com/mysupport/s/topic/0TO500000001y2FGAQ/food-trust?language=en_US&productId=01t50000004XBJaAAO) with your registered IBMid, by clicking the identity icon in the upper right:  ![Support Process](images/support-process/1Support.PNG)  
+1. Sign in to the [IBM Food Trust support page](https://www.ibm.com/mysupport/s/topic/0TO500000001y2FGAQ/food-trust?language=en_US&productId=01t50000004XBJaAAO) with your registered IBMid, by clicking the identity icon in the upper right:  
+![Support Process](images/support-process/1Support.PNG)  
 
-2. Click **Open a case**: 
-
+2. Click **Open a case**:  
 ![Support Open Case](images/support-process/8Support.PNG)
 
 3. Complete the open a case form:  
-
 ![Support Open Case](images/support-process/9Support.PNG)
 
 4. Select the severity for your case as follows; reserve Severity 1 for high or critical impact cases only:  
