@@ -4,6 +4,10 @@
 
 **Note**: Before accessing IBM Food Trust support, you may choose to review your organization's [IBM Food Trust membership plan](https://www.ibm.com/products/food-trust/pricing). 
 
+## Quick start
+
+Paid support subscribers can log in directly to the [IBM Food Trust support page](https://www.ibm.com/mysupport/s/topic/0TO500000001y2FGAQ/food-trust?language=en_US&productId=01t50000004XBJaAAO) to open a chat session or a support case. 
+
 ## Getting started
 
 To get started using IBM Food Trust support options, log in to your organization's [IBM support page](https://www.ibm.com/mysupport). Then click **Products** at the top, and search for **Food Trust** (or scroll to products under **F**) to load the product support page. The IBM support portal provides optimized self-service options and enhanced transparency into ticket resolution workflows for support subscribers. Features include:
