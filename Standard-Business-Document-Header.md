@@ -7,6 +7,13 @@ This section shows the GS1 XML to JSON mappings. JSON keys are on the left, and 
 ```js
 // ContextNode: /{documentTypeRootTag}/sh:StandardBusinessDocumentHeader
 {
+"documentHeader": {
+"organization": "<string>",
+"layer": "location",
+"label": "location",
+"data":
+
+{
   "documentHeader": {
     "senderGLN": "sh:Sender/sh:Identifier",
     "receiverGLN": "sh:Receiver/sh:Identifier",
