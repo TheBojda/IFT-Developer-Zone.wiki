@@ -14,7 +14,6 @@ This section shows the GS1 XML to JSON mappings. JSON keys are on the left, and 
 "data":
 
 {
-  "documentHeader": {
     "senderGLN": "sh:Sender/sh:Identifier",
     "receiverGLN": "sh:Receiver/sh:Identifier",
     "documentID": "sh:documentIdentification/sh:InstanceIdentifier",
