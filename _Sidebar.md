@@ -43,7 +43,7 @@
     &nbsp;&nbsp;[Fresh Insights API](Fresh-Insights-API)  
     &nbsp;&nbsp;[Trace API](trace-api)  
     &nbsp;&nbsp;[Connector API Errors](Connector-API-Errors)  
-    &nbsp;&nbsp;[API Error Codes](API-Error-Codes)  
+    &nbsp;&nbsp;[API Error Codes](api-Error-Messages)  
 
 **REFERENCE**  
     &nbsp;&nbsp;[GS1](doc-GS1)  
