@@ -21,7 +21,7 @@ Resolution: User needs to double check that there is no whitespace before the &l
   "message": "Content is not allowed in prolog."
 }`
 
-Resolution: User needs to remove all data before the opening <?xml> tag.
+Resolution: User needs to remove all data before the opening &lt;?xml&gt; tag.
 ***
 
 **Issue**
@@ -65,7 +65,7 @@ Resolution: Make sure epcList or quantityList is present in the xml and is a cor
 `
 {"message": "ERROR:cvc-datatype-valid.1.2.1:'2006-01-10T12:00:01.000-05:00' is not a valid value for 'date'.}`
 
-Resolution: Make sure data in a <date> element only contains date information and not time information. For example, the orderLogisticalInformation->orderLogisticalDateInformation->requestedDeliveryDateTime->date field in a Purchase Order must be date only.
+Resolution: Make sure data in a &lt;date&gt; element only contains date information and not time information. For example, the orderLogisticalInformation->orderLogisticalDateInformation->requestedDeliveryDateTime->date field in a Purchase Order must be date only.
 ***
 
 ***
