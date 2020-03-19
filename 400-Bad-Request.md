@@ -12,7 +12,7 @@ The returned error message provides a description about what needs to be correct
   "message": "The processing instruction target matching \"[xX][mM][lL]\" is not allowed."
 }`
 
-Resolution: User needs to double check that there is no whitespace before the <?xml> tag.
+Resolution: User needs to double check that there is no whitespace before the &lt;?xml> tag.
 
 ***
 
