@@ -19,15 +19,11 @@ Table 1. IBM Food Trust Roles and Authorizations
 | **(All registered users)**  | View Organization's IBM Food Trust home page           | Home |
 |                             | Read and Download all data uploaded by user's Organization | Data |
 |                             | Read all data shared with user's Organization          | Trace |  
-|                             | Read Certificates owned by user's Organization         | Certificates |
-|                             | Read Certificates shared with user's Organization      | Certificates |
 |                             |                                                        |              |
 | **Onboarding Team Member**  | Upload data for user's Organization                    | Data         |
 |                             | Create Products and Facilities                         | Onboarding   |             
 |                             | Create Product Scenarios                               | Onboarding   |
 |                             | Bulk Upload Product Scenario data                      | Onboarding   |
-|                             |                                                        |              |
-|  **Certificate Manager**    | Create and Modify certificates for user's Organization | Certificates |
 |                             |                                                        |              |
 |  **Account Administrator**  | Create and Modify human users and system users         | Users        |
 |                             | Assign and Modify user roles                           | Users        |
