@@ -35,7 +35,7 @@
     &nbsp;&nbsp;[Connector API](https://food.ibm.com/ift/api/connector/swagger-ui.html)  
     &nbsp;&nbsp;[Documents API](https://food.ibm.com/ift/api/documents/api-docs/)  
     &nbsp;&nbsp;[Converter API](https://food.ibm.com/ift/api/converter/swagger-ui.html)  
-    &nbsp;&nbsp;[Trace API](https://food.ibm.com/ift/api/swagger-ui/?urls.primaryName=Trace%20V2)  
+    &nbsp;&nbsp;[Trace API](https://food.ibm.com/ift/api/outbound/api-docs/)  
     &nbsp;&nbsp;[Insights API](https://food.ibm.com/ift/api/visibility/api-docs/)  
     
 **APIs-Usage**  
