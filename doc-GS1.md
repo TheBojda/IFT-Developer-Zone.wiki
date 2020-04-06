@@ -36,4 +36,4 @@ For example:
 `geo:13.4125,103.8667` - (latitude,longitude)  
 `geo:48.2010,16.3695,183` (latitude,longitude,altitude)
 
-IBM Food Trust surfaces read point data to third party applications only, it is not available in the UI. For read point details, refer to section 7.3.4 of the [GS1 EPCIS Standard, at https://www.gs1.org/sites/default/files/docs/epc/EPCIS-Standard-1.2-r-2016-09-29.pdf](https://www.gs1.org/sites/default/files/docs/epc/EPCIS-Standard-1.2-r-2016-09-29.pdf).
+IBM Food Trust surfaces read point data to third party applications only, it is not available through the UI. For read point details, refer to section 7.3.4 of the [GS1 EPCIS Standard, at https://www.gs1.org/sites/default/files/docs/epc/EPCIS-Standard-1.2-r-2016-09-29.pdf](https://www.gs1.org/sites/default/files/docs/epc/EPCIS-Standard-1.2-r-2016-09-29.pdf).
