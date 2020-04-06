@@ -29,7 +29,9 @@ As shown in Table 1, IBM Food Trust uses GS1 URNs, which follow the [GS1 Tag Dat
 | GS1-SSCC | `409876506700001010` <br> `<Extension><CompanyPrefix><SerialReference><CheckDigit>`(18 Digits) |
 | GS1-GLN* | `4098765000010` <br> `<CompanyPrefix><LocationReference><CheckDigit>`(13 Digits) |
 
-&#42; For EPCIS Events without fixed master location data, such as an event on a vehicle or ship in transit, read point geo-coordinates are supported (&lt;readPoint&gt; tag in XML), using RFC5870 compliant geo-coordinate URNs. For example:  
+&#42; For EPCIS Events without fixed master location data, such as an event on a vehicle or ship in transit, read point geo-coordinates are supported (&lt;readPoint&gt; tag in XML), using RFC5870 compliant geo-coordinate URNs. 
+
+For example:  
 
 `geo:13.4125,103.8667` - (latitude,longitude)  
 `geo:48.2010,16.3695,183` (latitude,longitude,altitude)
