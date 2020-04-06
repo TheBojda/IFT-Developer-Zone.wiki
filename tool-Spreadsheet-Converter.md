@@ -149,4 +149,4 @@ All errors are returned in the response body separated by a new line. Here is an
 
 ## Next Steps
 
-Once you have successfully converted your spreadsheet data to XML, you will submit the returned XML files to the [IBM Food Trust API](how-to-upload-data-to-IBMFoodTrust) for ingestion into the system.
+Once you have successfully converted your spreadsheet data to XML, you will [upload the returned XML files to IBM Food Trust](how-to-upload-data-to-IBMFoodTrust).
