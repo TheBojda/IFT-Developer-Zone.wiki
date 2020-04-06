@@ -27,5 +27,11 @@ As shown in Table 1, IBM Food Trust uses GS1 URNs, which follow the [GS1 Tag Dat
 | EPC-GTIN |  `urn:epc:idpat:sgtin:0614141.107346.*` <br> `urn:epc:idpat:sgtin:<CompanyPrefix>.<IndicatorDigit><ItemRef>.*`(13 Digits + '*')|
 | GS1-GTIN | `40987650000223` <br> `<Indicator><CompanyPrefix><ItemRef><CheckDigit>`(14 Digits) |
 | GS1-SSCC | `409876506700001010` <br> `<Extension><CompanyPrefix><SerialReference><CheckDigit>`(18 Digits) |
-| GS1-GLN | `4098765000010` <br> `<CompanyPrefix><LocationReference><CheckDigit>`(13 Digits) |
+| GS1-GLN* | `4098765000010` <br> `<CompanyPrefix><LocationReference><CheckDigit>`(13 Digits) |
 
+&#42; For EPCIS Events without fixed master location data, such as an Observation or Commission Event on a vehicle or ship in transit, geo-coordinates are supported for the &lt;LocationReference&gt; (&lt;ReadPoint&gt; field in XML), using RFC5870 compliant geo-coordinate URNs. For example:  
+
+`geo:13.4125,103.8667 (lat,long)`  
+`geo:48.2010,16.3695,183 (lat,long,altitude)`
+
+This GS1 **Read Point** data is surfaced to the IBM Food Trust UI and third party applications. For **Read Point** details, refer to section 7.3.4 of the [GS1 EPCIS Standard, at https://www.gs1.org/sites/default/files/docs/epc/EPCIS-Standard-1.2-r-2016-09-29.pdf](https://www.gs1.org/sites/default/files/docs/epc/EPCIS-Standard-1.2-r-2016-09-29.pdf).
