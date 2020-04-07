@@ -70,7 +70,6 @@
         <!--IBM Food Trust Location with Extension ID: urn:ibm:ift:location:extension:loc:<Company Prefix>.<Location Reference>.<Extension>-->
         <!--Geo location points are floating point numbers which define the latitude and longitude of the location, with an optional altitude.--> 
         <!--Geo location example: <geo>30.2672,-97.7431</geo> for latitude and longitude or <geo>30.2672,-97.7431,532.67</geo>for latitude, longitude, and altitude.-->
-      
         <bizLocation>
           <id>urn:epc:id:sgln:0614141.00888.0</id>
         </bizLocation>
