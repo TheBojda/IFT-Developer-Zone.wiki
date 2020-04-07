@@ -34,4 +34,4 @@ As shown in Table 1, IBM Food Trust uses GS1 URNs, which follow the [GS1 Tag Dat
 `<readPoint><geo>geo:13.4125,-103.8667</geo></readPoint>`   
 `<readPoint><geo>geo:13.4125,103.8667,9.098</geo></readPoint>` 
 
-**IBM Food Trust surfaces read point geo-coordinates to applications only, it is not available through the UI.** For read point details, refer to section 7.3.4 of the [GS1 EPCIS Standard, at https://www.gs1.org/sites/default/files/docs/epc/EPCIS-Standard-1.2-r-2016-09-29.pdf](https://www.gs1.org/sites/default/files/docs/epc/EPCIS-Standard-1.2-r-2016-09-29.pdf).
+**IBM Food Trust surfaces read point data through the Trace API only, it is not available through the UI.** For read point details, refer to section 7.3.4 of the [GS1 EPCIS Standard, at https://www.gs1.org/sites/default/files/docs/epc/EPCIS-Standard-1.2-r-2016-09-29.pdf](https://www.gs1.org/sites/default/files/docs/epc/EPCIS-Standard-1.2-r-2016-09-29.pdf).
