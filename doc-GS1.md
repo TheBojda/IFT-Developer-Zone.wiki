@@ -27,11 +27,18 @@ As shown in Table 1, IBM Food Trust uses GS1 URNs, which follow the [GS1 Tag Dat
 | EPC-GTIN |  `urn:epc:idpat:sgtin:0614141.107346.*` <br> `urn:epc:idpat:sgtin:<CompanyPrefix>.<IndicatorDigit><ItemRef>.*`(13 Digits + '*')|
 | GS1-GTIN | `40987650000223` <br> `<Indicator><CompanyPrefix><ItemRef><CheckDigit>`(14 Digits) |
 | GS1-SSCC | `409876506700001010` <br> `<Extension><CompanyPrefix><SerialReference><CheckDigit>`(18 Digits) |
-| GS1-GLN* | `4098765000010` <br> `<CompanyPrefix><LocationReference><CheckDigit>`(13 Digits) |
+| GS1-GLN | `4098765000010` <br> `<CompanyPrefix><LocationReference><CheckDigit>`(13 Digits) |
+| GS1_ENTITY | urn:epcglobal:cbv:bt:1234567890123:T1234 <br> urn:epcglobal:cbv:bt:`<GS1-GLN>:<Transaction ID>` |
+| GS1_ENTITY_TYPE | urn:epcglobal:cbv:btt:po <br> urn:epcglobal:cbv:btt:`<Business Transaction Type>` <br> Valid Business Transaction Types = bol, desadv, inv, pedigree, po, poc, prodorder, recadv, rma |
+| GS1_BIZSTEP |urn:epcglobal:cbv:bizstep:receiving <br> urn:epcglobal:cbv:bizstep:`<bizStep>` <br> Valid bizSteps = accepting, arriving, assembling, collecting, commissioning, consiging, creating_class_instance, cycle_counting, decommissioning, departing, destroying, disassembling, dispensing, encoding, entering_exiting, holding, inspecting, installing, killing, loading, other, packing, picking, receiving, removing, repackaging, repairing, replacing, reserving, retail_selling, shipping, staging_outbound, stock_taking, stocking, storing, transforming, transporting, unloading, unpacking, void_shipping |
+| GS1_DISPOSITION | urn:epcglobal:cbv:disp:destroyed <br> urn:epcglobal:cbv:disp:`<Disposition>` <br> Valid Dispositions = active, container_closed, damaged, destroyed, dispensed, disposed, encoded, expired, in_progress, in_transit, inactive, no_pedigree_match, non_sellable_other, partially_dispensed, recalled, reserved, retail_sold, returned, sellable_accessible, sellable_not_accessible, stolen, unknown |
+| GS1_SOURCE_DEST_TYPE |urn:epcglobal:cbv:sdt:possessing_party <br> urn:epcglobal:cbv:sdt:`<Source Destination Type>` <br> Valid Source Destination Types = owning_party, possessing_party, location |
 
-&#42; For EPCIS Events without fixed master location data, such as an event on a vehicle or ship in transit, **read point geo-coordinates** are supported using RFC5870 compliant URNs. Valid geographic coordinates for the &lt;readPoint&gt;&lt;geo&gt; XML element are either comma-separated `latitude,longitude` coordinates or comma-separated `latitude,longitude,altitude` coordinates, as shown in the following examples:
+## Read Points
+
+For EPCIS Events on a vehicle or ship in transit, GS1 **read point geo-coordinates** are supported using RFC5870 compliant URNs. Valid geographic coordinates for &lt;readPoint&gt;&lt;geo&gt; XML are comma-separated `latitude,longitude` coordinates or comma-separated `latitude,longitude,altitude` coordinates, as shown in the following examples:
 
 `<readPoint><geo>geo:13.4125,-103.8667</geo></readPoint>`   
 `<readPoint><geo>geo:13.4125,103.8667,9.098</geo></readPoint>` 
 
-**IBM Food Trust surfaces read point data through the Trace API only, it is not available through the UI.** For read point details, refer to section 7.3.4 of the [GS1 EPCIS Standard, at https://www.gs1.org/sites/default/files/docs/epc/EPCIS-Standard-1.2-r-2016-09-29.pdf](https://www.gs1.org/sites/default/files/docs/epc/EPCIS-Standard-1.2-r-2016-09-29.pdf).
+IBM Food Trust surfaces read point data through the Trace API only, it is not available through the UI. For an example of IBM Food Trust read point upload syntax, see the annotated [Commission Event XML](xml_EPCIS_Commission). For GS1 read point details, refer to section 7.3.4 of the [GS1 EPCIS Standard, at https://www.gs1.org/sites/default/files/docs/epc/EPCIS-Standard-1.2-r-2016-09-29.pdf](https://www.gs1.org/sites/default/files/docs/epc/EPCIS-Standard-1.2-r-2016-09-29.pdf).
