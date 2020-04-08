@@ -50,17 +50,16 @@ Table 1 displays the IBM Food Trust identifier types and URN formats:
 | IFT_ENTITY | urn:ibm:ift:bt:1234567890123.store-123.1234 <br> urn:ibm:ift:bt:`<Company Prefix>.<Location Reference>.<Transaction Id>` |
 | IFT_DISPOSITION | urn:ibm:ift:bv:disp:destroyed <br> urn:ibm:ift:bv:disp:`<Disposition>` <br> Valid Dispositions = active, container_closed, damaged, destroyed, dispensed, disposed, encoded, expired, in_progress, in_transit, inactive, no_pedigree_match, non_sellable_other, partially_dispensed, recalled, reserved, retail_sold, returned, sellable_accessible, sellable_not_accessible, stolen, unknown |
 
-
-Table 2 describes the **Public Location Type** identifier formats for publicly-owned ports, farms, and growing regions:
+&#42;Table 2 describes the **Public Location Type** identifier formats for publicly-owned ports, farms, and growing regions:
 
 **Table 2. IBM Food Trust Public Location Type Identifiers**
 
 |  Element  | Syntax and Example |
 | --- | --- |
-| Public Location Type* | urn:ibm:ift:location:`<TYPE>`:loc:`<ID>` <br> urn:ibm:ift:location:unlocode:loc:usnyc |
-| Public Location Type with Extension* | urn:ibm:ift:location:`<TYPE>`:loc:`<ID>`.`<EXT>` <br> urn:ibm:ift:location:unlocode:loc:usnyc.import |
+| Public Location Type | urn:ibm:ift:location:`<TYPE>`:loc:`<ID>` <br> urn:ibm:ift:location:unlocode:loc:usnyc |
+| Public Location Type with Extension | urn:ibm:ift:location:`<TYPE>`:loc:`<ID>`.`<EXT>` <br> urn:ibm:ift:location:unlocode:loc:usnyc.import |
 
-&#42; Table 3 describes the **Public Location Type** variables and supported values:
+&#42;Table 3 describes the **Public Location Type** variables and supported values:
 
 **Table 3. Public Location Type Variables and Values**  
 
