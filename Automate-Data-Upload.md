@@ -167,7 +167,7 @@ The following example API call demonstrates the required **Authorization Header*
 
 ```
 POST https://food.ibm.com/ift/api/connector/fs/connector/v1/assets
-Header: Content-Type: application/json  
+Header: Content-Type: application/xml
 Header: Authorization: Bearer ONBOARDING_TOKEN_VALUE
 Body: IBM Food Trust conforming XML
 ```
