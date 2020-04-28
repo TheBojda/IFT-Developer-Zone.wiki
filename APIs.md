@@ -69,34 +69,3 @@ One of three responses is typically returned by this endpoint:
 * 400: Bad Data.  A  400 response indicates a problem with the uploaded data. The response includes a detailed description of the problem.
 
 For additional error messages, refer to [API Error Codes](api-Error-Codes).
-
-***
-
-### Post Certificate JSON (Deprecated)
-Call the Certificate endpoint to send certificate JSON to the IBM Food Trust solution in the [required message format](message-types).
-
-#### Swagger
-The IBM Food Trust Certificate API endpoint is documented in [Swagger](https://food.ibm.com/ift/api/cert-mgmt/v2/swagger/):
-
-| HTTP Verb | Endpoint | Purpose |
-| --- | --- | --- |
-| POST | `/fs/connector/v1/assets/certificates` | Sends certificate JSON to IBM Food Trust |
-
-| Header Parameter | Value | 
-| --- | --- | 
-| Authorization | Bearer (token) |
-
-#### Responses
-One of three responses is typically returned by the Certificate endpoint:
-
-| Response | Meaning |
-| --- | ---|
-| 201 | Asset Created|
-| 400 | Error in JSON |
-| 401 | User Unauthorized |
-
-##### Error Responses
- * 401: User Unauthorized.  A 401 response indicates a problem with the credentials (username/password/client_id) submitted to the endpoint. Ensure that the correct credentials for a System ID, created using the [Manage Users Dashboard](https://food.ibm.com/manageUsers), were submitted.
-* 400: Bad Data.  A  400 response indicates a problem with the uploaded data. The response includes a detailed description of the problem.
-
-For additional error messages, refer to [API Error Codes](API-Error-Codes).
