@@ -85,7 +85,7 @@
             <!--"PE"=pallet, modular-->
             <logisticUnitIdentification>
                 <sscc>409876506700001010</sscc>
-                <!--MANDATORY: Pallet SSCC or IBM Food Trust logistic unit ID.-->
+                <!--MANDATORY: Pallet SSCC or IBM Food Trust logistic unit ID - EPC_SSCC, GS1_SSCC, FTLPN, or SSCC_LA - Refer to https://github.com/IBM/IFT-Developer-Zone/wiki/api-Error-Codes for formats-->
                 <!--General syntax for IBM Food Trust logistic unit: -->
                 <!--urn:ibm:ift:lpn:obj:<Company Prefix>.<Serial Reference>-->
             </logisticUnitIdentification>
