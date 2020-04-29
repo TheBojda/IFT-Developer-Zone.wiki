@@ -72,7 +72,7 @@
             <!-- Top-level PO identifier. Line-item PO, if present, overrides this. -->
         </purchaseOrder>
         <receivingAdviceLogisticUnit>
-            <!-- First pallet/modular/whatever that was received -->
+            <!-- First pallet, modular that was received -->
             <packageTypeCode>PE</packageTypeCode>
             <!--MANDATORY -->
             <!--Code that indicates package type. -->
@@ -80,7 +80,7 @@
             <!--"PE"=pallet, modular-->
             <logisticUnitIdentification>
                 <sscc>409876506700001010</sscc>
-                <!--MANDATORY: Pallet SSCC or IBM Food Trust logistic unit ID.-->
+                <!--MANDATORY: Pallet SSCC or IBM Food Trust logistic unit ID - EPC_SSCC, GS1_SSCC, FTLPN, or SSCC_LA - Refer to https://github.com/IBM/IFT-Developer-Zone/wiki/api-Error-Codes for formats.-->
                 <!--IBM Food Trust logistic unit ID: urn:ibm:ift:lpn:obj:<Company Prefix>.<Serial Reference>-->
             </logisticUnitIdentification>
             <receivingAdviceLineItem>
