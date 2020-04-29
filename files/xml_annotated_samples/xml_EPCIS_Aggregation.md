@@ -29,7 +29,7 @@
         <!--1. Do not reuse pallet ids (internal or SSCC) at least over periods of months. GS1 guideline: SSCC not reused for at least 1 year.-->
         <!--2. Pallets moving across company boundaries should have SSCCs. E.g. pallets shipped from supplier to retailer should have SSCC.-->
         <!--3. Internally assigned pallet ids should be reported with a company prefix, for disambiguation. So, CompanyPrefix.InternalID.-->
-        <!--General EPC SSCC syntax: urn:epc:id:sscc:CompanyPrefix.SerialRefAndExtension-->
+        <!--General EPC SSCC syntax: urn:epc:id:sscc:CompanyPrefix.ExtensionAndSerialRef-->
         <!--EPC SSCC is 17 digits-->
         <!--CompanyPrefix is equal to the CompanyPrefix in GS1 SSCC-->
         <!--SerialReferenceAndExtension is formed by concatenating the first digit (Extension) from GS1 SSCC with SerialRef digits from GS1 SSCC.-->
