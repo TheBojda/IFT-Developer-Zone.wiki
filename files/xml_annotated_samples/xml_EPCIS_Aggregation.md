@@ -32,7 +32,7 @@
         <!--General EPC SSCC syntax: urn:epc:id:sscc:CompanyPrefix.ExtensionAndSerialRef-->
         <!--EPC SSCC is 17 digits-->
         <!--CompanyPrefix is equal to the CompanyPrefix in GS1 SSCC-->
-        <!--SerialReferenceAndExtension is formed by concatenating the first digit (Extension) from GS1 SSCC with SerialRef digits from GS1 SSCC.-->
+        <!--ExtensionAndSerialRef is formed by concatenating the first digit (Extension) from GS1 SSCC with SerialRef digits from GS1 SSCC.-->
         <!--GS1 SSCC check digit is dropped.-->
         <!--General syntax for IBM Food Trust logistic unit: -->
         <!--urn:ibm:ift:lpn:obj:<Company Prefix>.<Serial Reference>-->
