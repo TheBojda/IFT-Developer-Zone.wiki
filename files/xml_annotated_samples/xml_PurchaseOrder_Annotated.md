@@ -56,7 +56,9 @@
         </buyer>
         <seller>
             <gln>4098765000010</gln>
-            <!-- OPTIONAL: Shipper Corporate Identity gln : need to be communicated from the seller(shipper) to buyer(retailer). -->
+            <!-- Seller Corporate Identity gln to be communicated from the seller (shipper) to the buyer (retailer).  
+            MANDATORY for the buyer to provide visibility of the PO to the seller; OPTIONAL otherwise (seller will
+            not be able to see the PO) -->
         </seller>
         <!-- NOTE: <seller>, </seller> tags should not be omitted even if <gln> is omitted. -->
         <orderLogisticalInformation>
