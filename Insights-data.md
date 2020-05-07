@@ -100,7 +100,7 @@ end duplicate -->
 As described previously, the diagram below (Figure 1) shows the IBM Food Trust event types that meet the Insights data requirement for entry events and exit events: 
 
 Figure 1. Entry Events and Exit Events
-![Entry Events and Exit Events](https://github.ibm.com/FoodSafety/developer-zone/blob/master/EntryExit.PNG)  
+![Entry Events and Exit Events](https://github.com/IBM/IFT-Developer-Zone/blob/master/EntryExit.PNG)  
 
 ## Insights Rules
 
@@ -119,7 +119,7 @@ The following Insights rules apply to uploading and querying supply chain and co
 * To return Insights inventory metrics by sublocation (a defined area within a Location, such as a floor or loading dock), there must be an entry event and an exit event defined for each sublocation. 
 * For any product instance (SGTIN, LGTIN, or SSCC), metrics are returned starting with the **initial creation of the product instance** only (by Commission Event, Aggregation Event or Transformation Event). No metrics are returned for any earlier events or product instances (ingredients) that contributed to the finished product instance. 
 
-<! -- duplicate 
+<!-- duplicate 
 For example, Figure 2 below shows example events for manufacturing mixed salad. Because Insights returns metrics by SGTIN, LGTIN or SSCC, data is returned starting with the creation of the product (mixed salad). Retrieving metrics for a mixed salad **ingredient, such as carrots**, involves a unique SGTIN, LGTIN or SSCC (for the carrots) and is therefore analyzed separately from the mixed salad.  -->
 
 ### Rule Example - Metrics are calculated by single product instance
@@ -128,7 +128,7 @@ As shown in the following example (Figure 2), Insights calculates metrics for a 
 
 Figure 2. Insights metrics are returned by a single unique SGTIN, LGTIN, or SSCC only  
 
-![Insights Starts](https://github.ibm.com/FoodSafety/developer-zone/blob/master/FreshStarts.PNG)
+![Insights Starts](https://github.com/IBM/IFT-Developer-Zone/blob/master/FreshStarts.PNG)
 
 ### Related Topics
 
