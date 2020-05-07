@@ -12,7 +12,7 @@
     &nbsp;&nbsp;&nbsp;[Supplier Data](supplier-data)  
     &nbsp;&nbsp;&nbsp;[Upload Test Data](upload-test-data)  
     &nbsp;&nbsp;&nbsp;[Payload Data](payload-data)  
-    &nbsp;&nbsp;&nbsp;[Fresh Insights Data](fresh-insights-data)  
+    &nbsp;&nbsp;&nbsp;[Insights Data](insights-data)  
 
 **HOW-TO**  
     &nbsp;&nbsp;[Join by Invitation](join-by-invitation)  
