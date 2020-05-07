@@ -27,7 +27,12 @@ The following details summarize test namespace usage:
 
 Only the IBM Food Trust support team can delete test data, upon request, through an <a href="https://www.ibm.com/mysupport/s/topic/0TO500000001y2FGAQ/food-trust?language=en_US&productId=01t50000004XBJaAAO" target="_blank">IBM Food Trust support</a> ticket. You must specify the IDs for the test data to be deleted.
 
-**Attention:** If you have already shared any test data with another organization, that shared test data can only be deleted by that organization, including any document downloads. For data sharing details, refer to [Data entitlement and access control](data-entitlement-and-access-control). 
+Test data (IFT-Test-Namespace header) is not written to blockchain, which enables deletion. The data entitlement effects of deleting test data are as follows:
+
+1. Entitlement to specific test data is removed upon deletion of the test data.
+2. Entitlement to non-test data created by sharing test data persists upon deletion of the test data.
+
+For data sharing details, refer to [Data entitlement and access control](data-entitlement-and-access-control). 
 
 ## Related topics
 
