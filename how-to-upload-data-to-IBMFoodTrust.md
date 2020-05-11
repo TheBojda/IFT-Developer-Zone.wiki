@@ -1,4 +1,4 @@
-# How to upload data 
+# How to Upload Data 
 
 This document describes how to upload data to the IBM Food Trust network. Data is encoded in an XML message, and uploaded to IBM Food Trust by an authenticated and registered user. If the POST upload operation is successful, a new asset is created on the network. 
 
@@ -70,4 +70,21 @@ A [sample Bash script](files/scripts/POST_IFT.sh) is available to configure an a
 $ POST_IFT.sh -t <token> -f <File>
 ```
 
-IBM Food Trust will return a new Asset ID for the uploaded data, or an [error message](API-Error-Codes).
+#### Responses
+
+* 201 Asset Created.  This is returned when the submitted XML has been successfully processed.  A response body will also be returned containing the asset ids that were generated for each asset contained in the xml. 
+
+Sample 201 Asset Created response body with asset ids
+```
+{
+  "message": {
+    "ids": [
+      "urn:ibm:provenance:asset:event:transformation:org:default:default:dbdadc0dc3b2d36d4028c1d8f24b090cea63c5017b1d272fd688d9189907e10e",
+      "urn:ibm:provenance:asset:object:lotILMD:org:default:default:95bc06fef9dd2a7081bdb795399b7d1c8f52dfc6630d095d2dda10620b421c4a",
+      "urn:ibm:provenance:asset:object:lotILMD:org:default:default:0d38c56f0886a5cd7ee69fd63030b170bbc0997a926e441ecba7296410db6335"
+    ]
+  }
+}
+```
+
+* Common error responses can be found [here](Connector-API-Errors).
