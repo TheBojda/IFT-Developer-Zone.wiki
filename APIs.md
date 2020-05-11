@@ -56,16 +56,19 @@ For authentication, the caller's access token [JWT](#authentication) must be sub
 | Authorization | `Bearer` + `' '` (a space character) +  [Access Token (JWT)](#authentication) |
 
 #### Responses
-One of three responses is typically returned by this endpoint: 
+* 201 Asset Created.  This is returned when the submitted XML has been successfully processed.  A response body will also be returned containing the asset ids that were generated for each asset contained in the xml. 
 
-| Response | Meaning |
-| --- | ---|
-| 201 | Asset Created|
-| 400 | Error in XML|
-| 401 | User Unauthorized |
+Sample 201 Asset Created response body with asset ids
+```
+{
+  "message": {
+    "ids": [
+      "urn:ibm:provenance:asset:event:transformation:org:default:default:dbdadc0dc3b2d36d4028c1d8f24b090cea63c5017b1d272fd688d9189907e10e",
+      "urn:ibm:provenance:asset:object:lotILMD:org:default:default:95bc06fef9dd2a7081bdb795399b7d1c8f52dfc6630d095d2dda10620b421c4a",
+      "urn:ibm:provenance:asset:object:lotILMD:org:default:default:0d38c56f0886a5cd7ee69fd63030b170bbc0997a926e441ecba7296410db6335"
+    ]
+  }
+}
+```
 
-##### Error Responses
- * 401: User Unauthorized.  A 401 response indicates a problem with the credentials (username/password/client_id) submitted to the endpoint. Ensure that the correct credentials for a System ID, created using the [Manage Users Dashboard](https://food.ibm.com/manageUsers), are submitted.
-* 400: Bad Data.  A  400 response indicates a problem with the uploaded data. The response includes a detailed description of the problem.
-
-For additional error messages, refer to [API Error Codes](api-Error-Codes).
+* Common error responses can be found [here](Connector-API-Errors).
