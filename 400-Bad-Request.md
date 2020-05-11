@@ -8,11 +8,22 @@ The returned error message provides a description about what needs to be correct
 ***
 
 **Issue**
+```
+{
+  "message": "EPCISBody.eventList.extensions[0].transformationEvents[0].inputEPCList.epc[0].<list element> Type must match one of the following patterns: [EPC_SSCC, EPC_SGTIN, FTLPN, SSCC_LA, SFTPI].  Visit this url to look up the pattern error codes. https://github.com/IBM/IFT-Developer-Zone/wiki/api-Error-Codes\n"
+}
+```
+
+Resolution: One or more identifiers in the submitted XML do not conform to the expected format.  In the example above the expected format codes are EPC_SSCC, EPC_SGTIN, FTLPN, SSCC_LA, SFTPI.  These API Error Codes are described [here](api-Error-Codes).
+
+***
+
+**Issue**
 `{
   "message": "The processing instruction target matching \"[xX][mM][lL]\" is not allowed."
 }`
 
-Resolution: User needs to double check that there is no whitespace before the &lt;?xml> tag.
+Resolution: User needs to double check that there is no whitespace before the <?xml> tag.
 
 ***
 
@@ -21,7 +32,7 @@ Resolution: User needs to double check that there is no whitespace before the &l
   "message": "Content is not allowed in prolog."
 }`
 
-Resolution: User needs to remove all data before the opening &lt;?xml&gt; tag.
+Resolution: User needs to remove all data before the opening <?xml> tag.
 ***
 
 **Issue**
@@ -65,7 +76,9 @@ Resolution: Make sure epcList or quantityList is present in the xml and is a cor
 `
 {"message": "ERROR:cvc-datatype-valid.1.2.1:'2006-01-10T12:00:01.000-05:00' is not a valid value for 'date'.}`
 
-Resolution: Make sure data in a &lt;date&gt; element only contains date information and not time information. For example, the orderLogisticalInformation->orderLogisticalDateInformation->requestedDeliveryDateTime->date field in a Purchase Order must be date only.
+Resolution: Make sure data in a <date> element only contains date information and not time information. For example, the orderLogisticalInformation->orderLogisticalDateInformation->requestedDeliveryDateTime->date field in a Purchase Order must be date only.
 ***
 
-If none of these responses apply to your situation and you need assistance debugging your xml, please contact [support](https://www.ibm.com/mysupport/s/topic/0TO500000001y2FGAQ/food-trust?language=en_US&productId=01t50000004XBJaAAO).
+***
+
+If none of these responses apply to your situation and you need assistance debugging your XML, please contact [support](https://www.ibm.com/mysupport/s/topic/0TO500000001y2FGAQ/food-trust?language=en_US&productId=01t50000004XBJaAAO).
