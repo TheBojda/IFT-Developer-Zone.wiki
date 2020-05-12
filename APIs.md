@@ -1,8 +1,8 @@
 # APIs
-This document describes how to register an application as an IBM Food Trust System User, and configure the application to submit credentials and upload data (assets and certificates) to the IBM Food Trust solution. Please refer to [GDPR Section](#gdpr) on ensuring that no personal data is uploaded to IBM Food Trust as free form text.
+This document describes how to register an application as an IBM Food Trust System User, and configure the application to submit credentials and upload data (assets) to the IBM Food Trust solution. Please refer to [GDPR Section](#gdpr) on ensuring that no personal data is uploaded to IBM Food Trust as free form text.
 
 ## Summary
-The IBM Food Trust APIs enable authenticated (and authorized) end users, including system users and applications, to upload data to the IBM Food Trust solution network. To successfully upload GS1 Asset XML and Certificate JSON to the IBM Food Trust solution, authenticated users must submit their credentials with each API call. Once the submitted data is validated and transformed by the solution, the assets and certificates are created on the network and available for transactions with other authorized users.
+The IBM Food Trust APIs enable authenticated (and authorized) end users, including system users and applications, to upload data to the IBM Food Trust solution network. To successfully upload GS1 Asset XML to the IBM Food Trust solution, authenticated users must submit their credentials with each API call. Once the submitted data is validated and transformed by the solution, the assets are created on the network and available for transactions with other authorized users.
 
 The diagram shown below (Figure 1) illustrates the overall flow of creating an application System ID and submitting data to IBM Food Trust through API calls:
 
@@ -11,23 +11,27 @@ The diagram shown below (Figure 1) illustrates the overall flow of creating an a
 
 The three steps shown above in Figure 1. are described in detail below:
 
-1.  To call an IBM Food Trust API, the application (system user) must have a registered System ID. An Organization Administrator must create the System ID using the [Manage Users Dashboard](https://food-safety-bc.mybluemix.net/manageUsers), and manually record the generated System ID, Client ID, and secret (password) for the application. These credentials must then be stored in a form that is consumable by the application&mdash;as a configuration file or environment variables, for example.
+1. To call an IBM Food Trust API, the application (system user) must have a registered System ID. An Organization Administrator must create the System ID using the [Manage Users Dashboard](https://food-safety-bc.mybluemix.net/manageUsers), and manually record the generated System ID, Client ID, and secret (password) for the application. These credentials must then be stored in a form that is consumable by the application&mdash;as a configuration file or environment variables, for example.
 2. The application submits its System ID, Client ID and Secret in a call to the Authorization API Access Token endpoint. If successful, the API returns an access token (JSON Web Token/JWT) to the application.
-3. The application submits its received access token (JWT) in a call to the IBM Food Trust API Post Asset or Post Certificate endpoint, to upload assets or certificates to IBM Food Trust. Information about the created asset or certificate is returned to the application. 
+3. The application submits its received access token (JWT) in a call to the IBM Food Trust API Post Asset endpoint, to upload assets or to IBM Food Trust. Information about the created asset is returned to the application. 
 
 ---
 
 ## Authentication
-IBM Food Trust requires an authentication to submit data to the system. Please see [How To Get an Authentication Token for System Users](How-To-Get-an-Authentication-Token-for-System-Users) for detailed information.
 
-## IBM Food Trust API
+IBM Food Trust requires authentication to submit data to the system. Please see [How To Get an Authentication Token for System Users](How-To-Get-an-Authentication-Token-for-System-Users) for detailed information.
 
-### GDPR
-The IBM Food Trust API documented below is the only API that a customer can access that writes data to the Blockchain. The invocation of this API sends an XML document to Food Trust which is then stored on blockchain. 
->**Users must ensure that no personal data is contained in any free text fields in the submitted XML document, or in any comments.**
+## Connector API
+
+The IBM Food Trust Connector API described below writes data to blockchain. Successful invocation of this API sends an XML document to IBM Food Trust, which is then stored on blockchain. 
+
+### GDPR notice
+
+**Attention**: To comply with <a target="_blank" href="https://gdpr.eu/">EU General Data Protection Regulation (GDPR)</a> data privacy requirements, you **must ensure that no personal data is uploaded to IBM Food Trust in any free-form text fields or in any comments.**
 
 ### User-Agent request header
-When submitting requests programatically to IBM Food Trust APIs, it is recommended that the User-Agent request header is set to a string with the organization name.  Optionally, the program name and version can be added to the string.
+
+When submitting requests programmatically to IBM Food Trust APIs, set the User-Agent request header to a string with the organization name; optionally, the program name and version can be added to the string.
 
 Example using organization name:
 ```
