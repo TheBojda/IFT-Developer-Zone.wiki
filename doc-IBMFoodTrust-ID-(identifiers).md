@@ -37,7 +37,7 @@ Table 1 displays the IBM Food Trust identifier types and URN formats:
 | Location | urn:ibm:ift:location:loc:`<Company Prefix>.<Location Reference>` <br> urn:ibm:ift:location:loc:1234567890123.store_123 |
 | Location with Extension | urn:ibm:ift:location:extension:loc:`<Company Prefix>.<Location Reference>.<Extension>` <br> urn:ibm:ift:location:extension:loc:1234567890123.store_123.producedepartment  |
 | Public Location Type* | urn:ibm:ift:location:`<TYPE>`:loc:`<ID>` <br> urn:ibm:ift:location:unlocode:loc:usnyc |
-| Public Location Type with Extension* | urn:ibm:ift:location:`<TYPE>`:loc:`<ID>`.`<EXT>` <br> urn:ibm:ift:location:unlocode:loc:usnyc.import |
+| Public Location Type with Extension* | urn:ibm:ift:location:`<TYPE>`:ext:loc:`<ID>`.`<EXT>` <br> urn:ibm:ift:location:unlocode:ext:loc:usnyc.import |
 | Logistic Unit | urn:ibm:ift:lpn:obj:`<Company Prefix>.<Serial Reference>` <br> urn:ibm:ift:lpn:obj:1234567890123.pallet_12345678 |
 | Business Transaction Identifier | urn:ibm:ift:bt:`<Company Prefix>.<Location Reference>.<Transaction Id>` <br>  urn:ibm:ift:bt:1234567890123.store_123.1234 |  
 | FTPI |urn:ibm:ift:product:class:1234567890123.product-123 <br> urn:ibm:ift:product:class:`<Company Prefix>.<Item Reference>` |
@@ -57,7 +57,7 @@ Table 1 displays the IBM Food Trust identifier types and URN formats:
 |  Element  | Syntax and Example |
 | --- | --- |
 | Public Location Type | urn:ibm:ift:location:`<TYPE>`:loc:`<ID>` <br> urn:ibm:ift:location:unlocode:loc:usnyc |
-| Public Location Type with Extension | urn:ibm:ift:location:`<TYPE>`:loc:`<ID>`.`<EXT>` <br> urn:ibm:ift:location:unlocode:loc:usnyc.import |
+| Public Location Type with Extension | urn:ibm:ift:location:`<TYPE>`:ext:loc:`<ID>`.`<EXT>` <br> urn:ibm:ift:location:unlocode:ext:loc:usnyc.import |
 
 &#42;Table 3 describes the **Public Location Type** variables and supported values:
 
