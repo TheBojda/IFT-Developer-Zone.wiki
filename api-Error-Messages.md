@@ -29,13 +29,10 @@ You can use the following table to reference the accepted pattern codes specifie
 | LFTPI | urn:ibm:ift:product:lot:class:1234567890123.product-123.lot4 <br> urn:ibm:ift:product:lot:class:`<Company Prefix>.<Item Reference>.<Lot Number>` | 
 | SFTPI | urn:ibm:ift:product:serial:obj:1234567890123.product-123.serial-number-4567 <br> urn:ibm:ift:product:serial:obj:`<Company Prefix>.<Item Reference>.<Serial Number>` |
 | FTLI | urn:ibm:ift:location:loc:1234567890123.store-123 <br> urn:ibm:ift:location:loc:`<Company Prefix>.<Location Reference>` |
-| FTLI_CUSTOM | urn:ibm:ift:location:<TYPE>:loc:<ID> <br> 
-urn:ibm:ift:location:unlocode:loc:usnyc |
+| FTLI_CUSTOM | urn:ibm:ift:location:<TYPE>:loc:<ID> <br> urn:ibm:ift:location:unlocode:loc:usnyc |
 | SFTLI | urn:ibm:ift:location:extension:loc:1234567890123.store-123.toy-department <br> urn:ibm:ift:location:extension:loc:`<Company Prefix>.<Location Reference>.<Extension>` |
-| SFTLI_CUSTOM | urn:ibm:ift:location:<TYPE>:ext:loc:<ID>.<EXT> <br> 
-urn:ibm:ift:location:unlocode:ext:loc:usnyc.import |
-| FTLPN | urn:ibm:ift:lpn:obj:1234567890123.pallet-12345678 <br> 
-urn:ibm:ift:lpn:obj:`<Company Prefix>.<Serial Reference>` |
+| SFTLI_CUSTOM | urn:ibm:ift:location:<TYPE>:ext:loc:<ID>.<EXT> <br> urn:ibm:ift:location:unlocode:ext:loc:usnyc.import |
+| FTLPN | urn:ibm:ift:lpn:obj:1234567890123.pallet-12345678 <br> urn:ibm:ift:lpn:obj:`<Company Prefix>.<Serial Reference>` |
 | SSCC_LA | urn:ibm:provenance:ids:supplychain:aggregation:lpn:5012345.xyz123 <br> urn:ibm:provenance:ids:supplychain:`<Document Type>`:lpn:`<Company Prefix>`.* |
 | IFT_ENTITY | urn:ibm:ift:bt:1234567890123.store-123.1234 <br> urn:ibm:ift:bt:`<Company Prefix>.<Location Reference>.<Transaction Id>` |
 | IFT_DISPOSITION | urn:ibm:ift:bv:disp:destroyed <br> urn:ibm:ift:bv:disp:`<Disposition>` <br> Valid Dispositions = active, container_closed, damaged, destroyed, dispensed, disposed, encoded, expired, in_progress, in_transit, inactive, no_pedigree_match, non_sellable_other, partially_dispensed, recalled, reserved, retail_sold, returned, sellable_accessible, sellable_not_accessible, stolen, unknown |
