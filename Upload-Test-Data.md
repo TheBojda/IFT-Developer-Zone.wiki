@@ -17,7 +17,7 @@ The following details summarize test namespace usage:
 * A test namespace can be used to delineate test data from production data.
 * A test namespace does not isolate test data from production data.
 * The IFT-Test-Namespace header is used to write data to a test namespace.
-* You must specifiy a unique namespace name that identifies your organization, such as `com.ibm.ift.&ltorgId&gt;.test1`
+* You must specify a unique namespace name that identifies your organization, such as `com.ibm.ift.<orgId>.test1`
 * Multiple test namespaces can be created.
 * Test namespaces are not supported for Fresh Insights data.
 * Test namespaces and test data can be deleted by the IBM Food Trust support team upon request, through an <a href="https://www.ibm.com/mysupport/s/topic/0TO500000001y2FGAQ/food-trust?language=en_US&productId=01t50000004XBJaAAO" target="_blank">IBM Food Trust support</a> ticket.
