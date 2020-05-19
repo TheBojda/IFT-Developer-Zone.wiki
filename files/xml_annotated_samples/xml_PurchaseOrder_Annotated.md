@@ -74,6 +74,8 @@
                 <requestedDeliveryDateTime>
                     <date>2011-04-11</date>
                     <!-- MANDATORY: Requested Delivery date (ISO8601 i.e. yyyy-mm-dd) at Retailer Receiving location when the PO was created. -->
+                    <time>10:32:56.321Z</time>
+                    <!-- OPTIONAL: Requested Delivery time (ISO8601 i.e. hh:mm:ss.sssZ) . GS1 DateOptionalTime Type-->
                 </requestedDeliveryDateTime>
             </orderLogisticalDateInformation>
         </orderLogisticalInformation>
