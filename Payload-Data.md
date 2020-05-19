@@ -26,7 +26,7 @@ Note: The content type [examples below](#submit-payload-data) attach to an epc: 
 
 Consider the following usage notes when uploading payload data:
 
-1. The only payload data visible in the IBM Food Trust UI are **key-value pairs that are attached to a Product ID or Facility ID**.
+1. The only payload data visible in the IBM Food Trust UI are key-value pairs that are attached to a supported Product ID or Facility ID&mdash;IBM Food Trust supports GS1 formats for SSCC, SGTIN, LGTIN, and EPC-SGLN, and their IBM Food Trust equivalents.
 2. To change the name of the payload in the IBM Food Trust UI, upload a **key-value pair with Title as the key and the new name as the value.**
 3. Payload messages **cannot exceed 32KB**.
 
