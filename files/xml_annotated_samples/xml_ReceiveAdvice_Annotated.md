@@ -67,6 +67,7 @@
         </despatchAdvice>
         <purchaseOrder>
             <entityIdentification>urn:epcglobal:cbv:bt:5412345000037:3352</entityIdentification>
+            <!-- OPTIONAL -->
             <!-- PO number to be filled in by the retailer -->
             <!-- Either DA or PO number should be present -->
             <!-- Recommendation: PO number should be included. DA should be included when available. -->
@@ -104,6 +105,7 @@
                 </requestedItemIdentification>
                 <despatchAdvice>
                     <!-- OPTIONAL Field : DA at the line item level -->
+                    <-- Necessary for computing order-reconciliation metrics. -->
                     <entityIdentification>urn:epcglobal:cbv:bt:5412345000037:3352-349875</entityIdentification>
                     <!-- urn:epcglobal:cbv:bt:ShipToGLN:PONumber-ASNNumber -->
                     <!-- The retailer should get the above filds from the PO and the ASN that he receives from the supplier -->
