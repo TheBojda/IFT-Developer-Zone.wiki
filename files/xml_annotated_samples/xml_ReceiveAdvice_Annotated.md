@@ -60,6 +60,7 @@
         </shipTo>
         <despatchAdvice>
             <entityIdentification>urn:epcglobal:cbv:bt:5412345000037:3352-349875</entityIdentification>
+            <!-- OPTIONAL -->
             <!-- DA (a.k.a. ASN) number to be filled in by the retailer -->
             <!-- Either DA or PO number should be present -->
             <!-- Top-level DA identifier. Line-item DA, if present, overrides this-->
