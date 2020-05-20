@@ -68,13 +68,14 @@
         </shipFrom>
         <despatchInformation>
             <actualShipDateTime>2011-04-11T18:58:56.591Z</actualShipDateTime>
-            <!-- OPTIONAL, since this is not necessarily available at time of DA creation.-->
+            <!--OPTIONAL, since this is not necessarily available at time of DA creation.-->
         </despatchInformation>
-        <!-- NOTE: <despatchInformation>, </despatchInformation> tags should not be omitted even if no <actualShipDataTime>.-->
+        <!--NOTE: <despatchInformation>, </despatchInformation> tags should not be omitted even if no <actualShipDataTime>.-->
         <purchaseOrder>
             <entityIdentification>urn:epcglobal:cbv:bt:5412345000037:3352</entityIdentification>
-            <!-- MANDATORY -->
+            <!--OPTIONAL-->
             <!--Top-level PO identification. If needed, line-item level POs can override this.-->
+            <!--Either top-level PO or per-line-item level POs should be present.-->
         </purchaseOrder>
         <despatchAdviceLogisticUnit>
             <!-- MANDATORY: A DA Logistic Unit is for each pallet. -->
