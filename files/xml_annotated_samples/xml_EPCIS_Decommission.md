@@ -46,6 +46,8 @@
         <bizStep>urn:epcglobal:cbv:bizstep:decommissioning</bizStep>
         <!--OPTIONAL. From Section 7.1.3 of https://www.gs1.org/sites/default/files/docs/epc/CBV-Standard-1-2-r-2016-09-29.pdf-->
         <!--The business step that this event was a part of.-->
+        <!--Custom bizSteps are supported, in the format http://<client-controlled-domain-name/path/biz_step_name>-->
+        <!--Custom bizStep example: http(s)://epcis.company.com/bizStep/roasting_duck_batch-->
         <disposition>urn:epcglobal:cbv:disp:inactive</disposition>
         <!--OPTIONAL. From Section 7.2.3 of https://www.gs1.org/sites/default/files/docs/epc/CBV-Standard-1-2-r-2016-09-29.pdf-->
         <!--The condition of the objects after this event.-->
