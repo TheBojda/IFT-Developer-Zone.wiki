@@ -78,7 +78,4 @@ Resolution: Make sure epcList or quantityList is present in the xml and is a cor
 
 Resolution: Make sure data in a <date> element only contains date information and not time information. For example, the orderLogisticalInformation->orderLogisticalDateInformation->requestedDeliveryDateTime->date field in a Purchase Order must be date only.
 ***
-
-***
-
 If none of these responses apply to your situation and you need assistance debugging your XML, please contact [support](https://www.ibm.com/mysupport/s/topic/0TO500000001y2FGAQ/food-trust?language=en_US&productId=01t50000004XBJaAAO).
