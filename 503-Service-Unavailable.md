@@ -1,6 +1,6 @@
 ## Error Description
 
-Connector rejects the XML submission and returns a 503 Service Unavailable
+Connector rejects the XML submission and returns a 503 Service Unavailable response.
 
 ## Instructions to fix
 
