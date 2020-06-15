@@ -3,7 +3,8 @@
 **[WELCOME!](HOME)**  
     &nbsp;&nbsp;[Modules](modules)  
     &nbsp;&nbsp;[Membership](membership)  
-    &nbsp;&nbsp;[Updates](doc-IBMFoodTrust-Updates)
+    &nbsp;&nbsp;[Updates](doc-IBMFoodTrust-Updates)  
+    &nbsp;&nbsp;[Languages](supported-languages)  
 
 **ONBOARDING**  
     &nbsp;&nbsp;[Onboarding Steps](doc-Onboarding-Checklist)  
