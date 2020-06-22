@@ -120,7 +120,7 @@ Use the System ID API Key from the previous step to generate an IBM Cloud Identi
 Use the following HTTP request for the IBM Cloud IAM Service Token format:
 
 ```
-POST https://iam.ng.bluemix.net/oidc/token
+POST https://iam.cloud.ibm.com/identity/token
 Header: Content-Type: application/x-www-form-urlencoded
 Body: grant_type=urn:ibm:params:oauth:grant-type:apikey&apikey=YOUR_API_KEY
 ```
