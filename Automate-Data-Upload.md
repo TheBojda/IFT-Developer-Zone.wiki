@@ -68,10 +68,12 @@ a. <a href="https://cloud.ibm.com/registration" target="_blank">Create an IBM Cl
 b. Sign in to <a href="https://cloud.ibm.com/login" target="_blank">IBM Cloud Service IDs</a> with your IBMid.
 
 c. Click the **Create** button:  
+
 Figure 1. Service IDs tab  
 ![Automation](images/automation/automatedtokengeneration7b.png)
 
-Enter a **Name** and a **Description**, and click the **Create** button. 
+Enter a **Name** and a **Description**, and click the **Create** button.  
+
 Figure 2. Create Service ID  
 ![Automation](images/automation/automatedtokengenerationa7b.png)
 
