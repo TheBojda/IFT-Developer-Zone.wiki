@@ -94,6 +94,10 @@ Please see [data entitlement and access control](Data-Entitlement-and-Access-Con
 
 Note: The Data Entitlement documentation discusses setting the entitlement mode via an IFT-Entitlement-Mode header when submitting the XML to the IBM Food Trust API; **usage of this header takes precedence** over setting the entitlement mode in the spreadsheet. 
 
+## Explicit Entitled Org Ids
+
+The Entitlement Mode worksheet also includes a column named Explicit Entitled Org Ids, which lets you explicitly specify which organizations are entitled to the mode selected in the Entitlement Mode dropdown. Simply place each organization's Org Id on a separate row in the Explicit Entitled Org Ids column.
+
 ## Usage
 Once you become comfortable with the input file format, modify your downloaded sample (or create it programmatically) and submit it to the Spreadsheet File Converter. If you have multiple single events to convert to XML, simply enter the additional events on their corresponding worksheets and submit them to the API.
 
