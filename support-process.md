@@ -10,7 +10,8 @@ Subscription support subscribers can log in directly to the [IBM Food Trust supp
 
 ## Getting started
 
-To get started using IBM Food Trust subscription support, log in to your organization's [IBM support page](https://www.ibm.com/mysupport). Then click **Products** at the top, and search for **Food Trust** (or scroll to products under **F**) to load the product support page. The IBM support portal provides enhanced transparency into ticket resolution workflows for support subscribers.
+The IBM support portal provides enhanced transparency into ticket resolution workflows for support subscribers. To get started using IBM Food Trust subscription support, log in to your organization's [IBM support page](https://www.ibm.com/mysupport). Then click **Products** at the top, and scroll to the **Blockchain Transparent Supply** link&mdash;IBM Food Trust is an instance of IBM Blockchain Transparent Supply.
+
 
 Subscription support features include:
 
