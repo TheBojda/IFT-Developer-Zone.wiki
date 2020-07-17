@@ -6,12 +6,11 @@
 
 ## Quickstart
 
-Subscription support subscribers can log in directly to the [IBM Food Trust support page](https://www.ibm.com/mysupport/s/topic/0TO500000001y2FGAQ/food-trust?language=en_US&productId=01t50000004XBJaAAO) to open a chat session or support case.
+Subscription support subscribers can log in directly to the [IBM Food Trust support page](https://www.ibm.com/mysupport/s/topic/0TO500000001y2FGAQ) to open a chat session or support case.
 
 ## Getting started
 
-The IBM support portal provides enhanced transparency into ticket resolution workflows for support subscribers. To get started using IBM Food Trust subscription support, log in to your organization's [IBM support page](https://www.ibm.com/mysupport). Then click **Products** at the top, and scroll to the **Blockchain Transparent Supply** link&mdash;IBM Food Trust is an instance of IBM Blockchain Transparent Supply.
-
+The IBM support portal provides enhanced transparency into ticket resolution workflows for support subscribers. To get started using IBM Food Trust subscription support, log in to your organization's [IBM support page](https://www.ibm.com/mysupport). Then click **Products** at the top, and scroll to (or search for) the **Blockchain Transparent Supply** link&mdash;IBM Food Trust is an instance of IBM Blockchain Transparent Supply.
 
 Subscription support features include:
 
@@ -52,7 +51,7 @@ The following IBM Food Trust self-service help resources are available at no add
 
 The following IBM Food Trust subscription support resources are available to subscribing organizations ([subscribe to IBM subscription support and add registered users](https://www.ibm.com/us-en/marketplace/food-trust)). Once subscribed, use the following links to navigate directly to your paid support preference, or review the **usage details** section below for details on any topic:
 
-* [Open a support case](https://www.ibm.com/mysupport/s/topic/0TO500000001y2FGAQ/food-trust?language=en_US&productId=01t50000004XBJaAAO) (Please reserve Sev 1 designation for critical impact cases only.)
+* [Open a support case](https://www.ibm.com/mysupport/s/topic/0TO500000001y2FGAQ) (Please reserve Sev 1 designation for critical impact cases only.)
 * [Track and view status of your support cases](https://www.ibm.com/mysupport/)
 * [Chat with a live support representative](https://www.ibm.com/mysupport)
 * [Virtually-guided onboarding](https://www.ibm.com/products/food-trust/pricing)
@@ -67,7 +66,7 @@ The following usage details describe the subscription support options.
 
 #### Subscribing to support
 
-If your organization has not yet subscribed to IBM support, you can choose to [register your organization for subscription support](https://www.ibm.com/mysupport). Your access will show as pending until it is approved. After subscribing, make note of your [ICN (IBM Customer Number)](https://www.ibm.com/support/pages/what-my-ibm-customer-number-icn). Once approved, select **Food Trust** as the product and the **Problem Area** that best matches your issue.
+If your organization has not yet subscribed to IBM support, you can choose to [register your organization for subscription support](https://www.ibm.com/mysupport). Your access will show as pending until it is approved. After subscribing, make note of your [ICN (IBM Customer Number)](https://www.ibm.com/support/pages/what-my-ibm-customer-number-icn). Once approved, select **Blockchain Transparent Supply** as the product and the **Problem Area** that best matches your issue.
 
 You may choose to watch the [video on using IBM support](https://www.ibm.com/support/pages/node/733923).
 
@@ -93,7 +92,7 @@ The following prerequisites are required to open a case:
 
 Once you have met the prerequisites above, use the following steps to open a support case:
 
-1. Sign in to the [IBM Food Trust support page](https://www.ibm.com/mysupport/s/topic/0TO500000001y2FGAQ/food-trust?language=en_US&productId=01t50000004XBJaAAO) with your registered IBMid, by clicking the identity icon in the upper right:  
+1. Sign in to the [IBM Food Trust support page](https://www.ibm.com/mysupport/s/topic/0TO500000001y2FGAQ) with your registered IBMid, by clicking the identity icon in the upper right:  
 ![Support Process](images/support-process/1Support.PNG)  
 
 2. Click **Open a case**:  
@@ -140,7 +139,7 @@ Note: The following videos are available for additional support community guidan
 
 #### Watson chatbot
 
-Watson chatbot is an AI agent that returns IBM Cognitive Support knowledge based on submitted questions. Launch Watson chatbot by clicking the **Chat with Support** link on the [IBM Food Trust support page](https://www.ibm.com/mysupport/s/topic/0TO500000001y2FGAQ/food-trust?language=en_US&productId=01t50000004XBJaAAO). After submitting an initial question via chatbot, registered users with subscription support plans can live chat with an IBM representative.
+Watson chatbot is an AI agent that returns IBM Cognitive Support knowledge based on submitted questions. Launch Watson chatbot by clicking the **Chat with Support** link on the [IBM Food Trust support page](https://www.ibm.com/mysupport/s/topic/0TO500000001y2FGAQ). After submitting an initial question via chatbot, registered users with subscription support plans can live chat with an IBM representative.
 
 #### Online documentation
 IBM Food Trust [online documentation](https://food.ibm.com/ift/docs/) provides complete solution information, including onboarding, trace, documents, and API usage details.
@@ -153,7 +152,7 @@ The [IBM Food Trust developer zone wiki](https://github.com/IBM/IFT-Developer-Zo
 
 #### Product support page
 
-Log in to [IBM support](https://www.ibm.com/mysupport) with your IBMid, and click **Products**. Search or scroll to **Food Trust** to launch the product page:
+Log in to [IBM support](https://www.ibm.com/mysupport) with your IBMid, and click **Products**. Search or scroll to **Blockchain Transparent Supply** to launch the product page:
 
 ![Support Product Page Selection](images/support-process/3Support.PNG)
 
