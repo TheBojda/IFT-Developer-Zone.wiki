@@ -1,6 +1,6 @@
 # API Error Codes
 
-When posting data to an IBM Food Trust&trade; endpoint you may receive an error indicating a supplied id value does not match the expected IBM Food Trust or GS1 identifier patterns.
+When posting data to an IBM Food Trust&trade; endpoint you may receive an error indicating a supplied ID value does not match the expected IBM Food Trust or GS1 identifier patterns.
 
 ```
 {
