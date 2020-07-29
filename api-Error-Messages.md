@@ -12,6 +12,7 @@ You can use the following table to reference the accepted pattern codes specifie
 
 | Code | Example and Syntax |
 | --- | --- | 
+| EAN-13 / GTIN-13 formats | <b>Attention:</b> IBM Food Trust does not accept EAN-13 / GTIN-13 data; please add a leading zero (0) to construct a GTIN-14 URN. |
 | EPC-SSCC | `urn:epc:id:sscc:5012345.0678901234` <br> `urn:epc:id:sscc:<CompanyPrefix>.<ExtensionAndSerialRef>`(17 Digits) |
 | EPC-SGTIN | `urn:epc:id:sgtin:0614141.107346.2017` <br> `urn:epc:id:sgtin:<CompanyPrefix>.<IndicatorDigit><ItemRef>.<SerialNumber>`(13 Digits + Serial Number)|
 | EPC-SGLN |  `urn:epc:id:sgln:0614141.00777.0` <br> `urn:epc:id:sgln:<CompanyPrefix>.<LocationReference>.<Extension>`(12 Digits + Extension)  |
