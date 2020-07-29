@@ -21,6 +21,7 @@ To start, download a sample Excel spreadsheet (or a blank template) below, and r
 
 Click any sample link to view or save the sample spreadsheet file: 
 
+* <a href="https:/food.ibm.com/ift/docs/files/spreadsheet_converter/samples/Aggregation.xlsx">Aggregation</a> 
 * [Aggregation](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/samples/Aggregation.xlsx)
 * [Commission](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/samples/Commission.xlsx)
 * [Decommission](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/samples/Decommission.xlsx)
