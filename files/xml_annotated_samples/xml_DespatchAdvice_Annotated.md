@@ -73,10 +73,11 @@
         <!--NOTE: <despatchInformation>, </despatchInformation> tags should not be omitted even if no <actualShipDataTime>.-->
         <purchaseOrder>
             <entityIdentification>urn:epcglobal:cbv:bt:5412345000037:3352</entityIdentification>
-            <!-- OPTIONAL -->
-            <!-- Top-level PO identification. If needed, line-item level POs can override this. -->
-            <!-- Either top-level PO or per-line-item level POs should be present. -->
+            <!-- MANDATORY: <purchaseOrder> requires an <entityIdentification> -->
         </purchaseOrder>
+        <!-- OPTIONAL -->
+        <!-- Top-level PO identification. If needed, line-item level POs can override this. -->
+        <!-- Either top-level PO or per-line-item level POs should be present. -->
         <despatchAdviceLogisticUnit>
             <!-- MANDATORY: A DA Logistic Unit is for each pallet. -->
             <packageTypeCode>PE</packageTypeCode>
