@@ -112,7 +112,7 @@
                 </requestedItemIdentification>
                 <purchaseOrder>
                     <entityIdentification>urn:epcglobal:cbv:bt:5412345000037:3352</entityIdentification>
-                    <!-- MANDATORY. If specified, <purchaseOrder> requires an <entityIdentification> -->
+                    <!-- MANDATORY: <purchaseOrder> requires an <entityIdentification> -->
                     <lineItemNumber>5</lineItemNumber>
                     <!-- MANDATORY: This is the line item in the PO that this DA line item corresponds to. -->
                 </purchaseOrder>
