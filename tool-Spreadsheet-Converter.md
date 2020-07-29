@@ -22,6 +22,7 @@ To start, download a sample Excel spreadsheet (or a blank template) below, and r
 
 Click any sample link to view or save the sample spreadsheet file: 
 
+* [Global Standards One (GS1)](https://www.gs1.org)
 * [Aggregation](files/spreadsheet_converter/samples/Aggregation.xlsx)
 * [Commission](files/spreadsheet_converter/samples/Commission.xlsx)
 * [Decommission](files/spreadsheet_converter/samples/Decommission.xlsx)
