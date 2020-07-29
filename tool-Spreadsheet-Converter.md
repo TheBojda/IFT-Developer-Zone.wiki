@@ -21,36 +21,36 @@ To start, download a sample Excel spreadsheet (or a blank template) below, and r
 
 Click any sample link to view or save the sample spreadsheet file: 
 
-* [Aggregation](files/spreadsheet_converter/samples/Aggregation.xlsx)
-* [Commission](files/spreadsheet_converter/samples/Commission.xlsx)
-* [Decommission](files/spreadsheet_converter/samples/Decommission.xlsx)
-* [Despatch Advice](files/spreadsheet_converter/samples/DespatchAdvice.xlsx)
-* [Disaggregation](files/spreadsheet_converter/samples/Disaggregation.xlsx)
-* [Master Facility](files/spreadsheet_converter/samples/Facility.xlsx)
-* [Master Product](files/spreadsheet_converter/samples/Product.xlsx)
-* [Observation](files/spreadsheet_converter/samples/Observation.xlsx)
-* [Payloads](files/spreadsheet_converter/samples/Payloads.xlsx)
-* [Purchase Order](files/spreadsheet_converter/samples/PurchaseOrder.xlsx)
-* [Receive Advice](files/spreadsheet_converter/samples/ReceiveAdvice.xlsx)
-* [Transformation](files/spreadsheet_converter/samples/Transformation.xlsx)
+* [Aggregation](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/samples/Aggregation.xlsx)
+* [Commission](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/samples/Commission.xlsx)
+* [Decommission](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/samples/Decommission.xlsx)
+* [Despatch Advice](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/samples/DespatchAdvice.xlsx)
+* [Disaggregation](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/samples/Disaggregation.xlsx)
+* [Master Facility](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/samples/Facility.xlsx)
+* [Master Product](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/samples/Product.xlsx)
+* [Observation](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/samples/Observation.xlsx)
+* [Payloads](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/samples/Payloads.xlsx)
+* [Purchase Order](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/samples/PurchaseOrder.xlsx)
+* [Receive Advice](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/samples/ReceiveAdvice.xlsx)
+* [Transformation](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/samples/Transformation.xlsx)
 
 
 ## Blank Spreadsheet Templates
 
 Click any template link to save the blank spreadsheet file; select `Excel Workbook (.xslx)` as the extension:
 
-* [Aggregation](files/spreadsheet_converter/templates/Aggregation.xltx)
-* [Commission](files/spreadsheet_converter/templates/Commission.xltx)
-* [Decommission](files/spreadsheet_converter/templates/Decommission.xltx)
-* [Despatch Advice](files/spreadsheet_converter/templates/DespatchAdvice.xltx)
-* [Disaggregation](files/spreadsheet_converter/templates/Disaggregation.xltx)
-* [Master Facility](files/spreadsheet_converter/templates/Facility.xltx)
-* [Master Product](files/spreadsheet_converter/templates/Product.xltx)
-* [Observation](files/spreadsheet_converter/templates/Observation.xltx)
-* [Payloads](files/spreadsheet_converter/templates/Payloads.xltx)
-* [Purchase Order](files/spreadsheet_converter/templates/PurchaseOrder.xltx)
-* [Receive Advice](files/spreadsheet_converter/templates/ReceiveAdvice.xltx)
-* [Transformation](files/spreadsheet_converter/templates/Transformation.xltx)
+* [Aggregation](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/templates/Aggregation.xltx)
+* [Commission](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/templates/Commission.xltx)
+* [Decommission](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/templates/Decommission.xltx)
+* [Despatch Advice](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/templates/DespatchAdvice.xltx)
+* [Disaggregation](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/templates/Disaggregation.xltx)
+* [Master Facility](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/templates/Facility.xltx)
+* [Master Product](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/templates/Product.xltx)
+* [Observation](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/templates/Observation.xltx)
+* [Payloads](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/templates/Payloads.xltx)
+* [Purchase Order](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/templates/PurchaseOrder.xltx)
+* [Receive Advice](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/templates/ReceiveAdvice.xltx)
+* [Transformation](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/templates/Transformation.xltx)
 
 ## Spreadsheet Documentation
 
@@ -70,18 +70,18 @@ Click any sample link to view or save the sample spreadsheet file:
 
 | Message| Data Field Descriptions |
 | --- | ---|
-| Aggregation | - [Aggregation specific fields](files/spreadsheet_converter/documentation/spreadsheet_help_aggregation.xlsx) <br> - [Entitlement Modes ](files/spreadsheet_converter/documentation/spreadsheet_help_entitlement_mode.xlsx) <br> - [Product related fields](files/spreadsheet_converter/documentation/spreadsheet_help_item_related_fields.xlsx) <br> - [Facility related fields](files/spreadsheet_converter/documentation/spreadsheet_help_facility_related_fields.xlsx)|
-| Commission | - [Commission specific fields](files/spreadsheet_converter/documentation/spreadsheet_help_commission.xlsx) <br> - [Entitlement Modes](files/spreadsheet_converter/documentation/spreadsheet_help_entitlement_mode.xlsx) <br> - [Product related fields](files/spreadsheet_converter/documentation/spreadsheet_help_item_related_fields.xlsx) <br> - [Facility related fields](files/spreadsheet_converter/documentation/spreadsheet_help_facility_related_fields.xlsx) <br> - [ILMD](files/spreadsheet_converter/documentation/spreadsheet_help_ilmd.xlsx) |
-| Decommission | - [Decommission specific fields](files/spreadsheet_converter/documentation/spreadsheet_help_decommission.xlsx) <br> - [Entitlement Modes](files/spreadsheet_converter/documentation/spreadsheet_help_entitlement_mode.xlsx) <br> - [Product related fields](files/spreadsheet_converter/documentation/spreadsheet_help_item_related_fields.xlsx) <br> - [Facility related fields](files/spreadsheet_converter/documentation/spreadsheet_help_facility_related_fields.xlsx) |
-| Despatch Advice | - [Despatch Advice specific fields](files/spreadsheet_converter/documentation/spreadsheet_help_despatch_advice.xlsx) <br> - [Entitlement Modes](files/spreadsheet_converter/documentation/spreadsheet_help_entitlement_mode.xlsx) <br> - [Product related fields](files/spreadsheet_converter/documentation/spreadsheet_help_item_related_fields.xlsx) <br> - [Facility related fields](files/spreadsheet_converter/documentation/spreadsheet_help_facility_related_fields.xlsx) |
-| Disaggregation | - [Disaggregation specific fields](files/spreadsheet_converter/documentation/spreadsheet_help_disaggregation.xlsx) <br> - [Entitlement Modes](files/spreadsheet_converter/documentation/spreadsheet_help_entitlement_mode.xlsx) <br> - [Product related fields](files/spreadsheet_converter/documentation/spreadsheet_help_item_related_fields.xlsx) <br> - [Facility related fields](files/spreadsheet_converter/documentation/spreadsheet_help_facility_related_fields.xlsx)|
-| Master Facility | - [Master Facility specific fields](files/spreadsheet_converter/documentation/spreadsheet_help_facilities.xlsx) <br> - [Entitlement Modes](files/spreadsheet_converter/documentation/spreadsheet_help_entitlement_mode.xlsx) |
-| Master Product | - [Master Product ](files/spreadsheet_converter/documentation/spreadsheet_help_items.xlsx) <br> - [Entitlement Modes](files/spreadsheet_converter/documentation/spreadsheet_help_entitlement_mode.xlsx) |
-| Observation | - [Observation specific fields](files/spreadsheet_converter/documentation/spreadsheet_help_observation.xlsx) <br> - [Entitlement Modes](files/spreadsheet_converter/documentation/spreadsheet_help_entitlement_mode.xlsx) <br> - [Product related fields](files/spreadsheet_converter/documentation/spreadsheet_help_item_related_fields.xlsx) <br> - [Facility related fields](files/spreadsheet_converter/documentation/spreadsheet_help_facility_related_fields.xlsx) |
-| Payloads | - [Payload specific fields](files/spreadsheet_converter/documentation/spreadsheet_help_payload.xlsx) <br> - [Entitlement Modes](files/spreadsheet_converter/documentation/spreadsheet_help_entitlement_mode.xlsx) <br> - [Product related fields](files/spreadsheet_converter/documentation/spreadsheet_help_item_related_fields.xlsx) |
-| Purchase Order | - [Purchase Order specific fields](files/spreadsheet_converter/documentation/spreadsheet_help_purchase_order.xlsx) <br> - [Entitlement Modes](files/spreadsheet_converter/documentation/spreadsheet_help_entitlement_mode.xlsx) <br> - [Product related fields](files/spreadsheet_converter/documentation/spreadsheet_help_item_related_fields.xlsx) <br> - [Facility related fields](files/spreadsheet_converter/documentation/spreadsheet_help_facility_related_fields.xlsx) |
-| Receive Advice | - [Receive Advice specific fields](files/spreadsheet_converter/documentation/spreadsheet_help_receiving_advice.xlsx) <br> - [Entitlement Modes](files/spreadsheet_converter/documentation/spreadsheet_help_entitlement_mode.xlsx) <br> - [Product related fields](files/spreadsheet_converter/documentation/spreadsheet_help_item_related_fields.xlsx) <br> - [Facility related fields](files/spreadsheet_converter/documentation/spreadsheet_help_facility_related_fields.xlsx) |
-| Transformation | - [Transformation specific fields](files/spreadsheet_converter/documentation/spreadsheet_help_transformation.xlsx) <br> - [Entitlement Modes](files/spreadsheet_converter/documentation/spreadsheet_help_entitlement_mode.xlsx) <br> - [Product related fields](files/spreadsheet_converter/documentation/spreadsheet_help_item_related_fields.xlsx) <br> - [Facility related fields](files/spreadsheet_converter/documentation/spreadsheet_help_facility_related_fields.xlsx) <br> - [ILMD](files/spreadsheet_converter/documentation/spreadsheet_help_ilmd.xlsx) |
+| Aggregation | - [Aggregation specific fields](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/documentation/spreadsheet_help_aggregation.xlsx) <br> - [Entitlement Modes](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/documentation/spreadsheet_help_entitlement_mode.xlsx) <br> - [Product related fields](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/documentation/spreadsheet_help_item_related_fields.xlsx) <br> - [Facility related fields](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/documentation/spreadsheet_help_facility_related_fields.xlsx)|
+| Commission | - [Commission specific fields](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/documentation/spreadsheet_help_commission.xlsx) <br> - [Entitlement Modes](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/documentation/spreadsheet_help_entitlement_mode.xlsx) <br> - [Product related fields](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/documentation/spreadsheet_help_item_related_fields.xlsx) <br> - [Facility related fields](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/documentation/spreadsheet_help_facility_related_fields.xlsx) <br> - [ILMD](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/documentation/spreadsheet_help_ilmd.xlsx) |
+| Decommission | - [Decommission specific fields](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/documentation/spreadsheet_help_decommission.xlsx) <br> - [Entitlement Modes](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/documentation/spreadsheet_help_entitlement_mode.xlsx) <br> - [Product related fields](files/spreadsheet_converter/documentation/spreadsheet_help_item_related_fields.xlsx) <br> - [Facility related fields](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/documentation/spreadsheet_help_facility_related_fields.xlsx) |
+| Despatch Advice | - [Despatch Advice specific fields](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/documentation/spreadsheet_help_despatch_advice.xlsx) <br> - [Entitlement Modes](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/documentation/spreadsheet_help_entitlement_mode.xlsx) <br> - [Product related fields](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/documentation/spreadsheet_help_item_related_fields.xlsx) <br> - [Facility related fields](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/documentation/spreadsheet_help_facility_related_fields.xlsx) |
+| Disaggregation | - [Disaggregation specific fields](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/documentation/spreadsheet_help_disaggregation.xlsx) <br> - [Entitlement Modes](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/documentation/spreadsheet_help_entitlement_mode.xlsx) <br> - [Product related fields](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/documentation/spreadsheet_help_item_related_fields.xlsx) <br> - [Facility related fields](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/documentation/spreadsheet_help_facility_related_fields.xlsx)|
+| Master Facility | - [Master Facility specific fields](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/documentation/spreadsheet_help_facilities.xlsx) <br> - [Entitlement Modes](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/documentation/spreadsheet_help_entitlement_mode.xlsx) |
+| Master Product | - [Master Product ](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/documentation/spreadsheet_help_items.xlsx) <br> - [Entitlement Modes](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/documentation/spreadsheet_help_entitlement_mode.xlsx) |
+| Observation | - [Observation specific fields](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/documentation/spreadsheet_help_observation.xlsx) <br> - [Entitlement Modes](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/documentation/spreadsheet_help_entitlement_mode.xlsx) <br> - [Product related fields](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/documentation/spreadsheet_help_item_related_fields.xlsx) <br> - [Facility related fields](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/documentation/spreadsheet_help_facility_related_fields.xlsx) |
+| Payloads | - [Payload specific fields](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/documentation/spreadsheet_help_payload.xlsx) <br> - [Entitlement Modes](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/documentation/spreadsheet_help_entitlement_mode.xlsx) <br> - [Product related fields](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/documentation/spreadsheet_help_item_related_fields.xlsx) |
+| Purchase Order | - [Purchase Order specific fields](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/documentation/spreadsheet_help_purchase_order.xlsx) <br> - [Entitlement Modes](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/documentation/spreadsheet_help_entitlement_mode.xlsx) <br> - [Product related fields](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/documentation/spreadsheet_help_item_related_fields.xlsx) <br> - [Facility related fields](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/documentation/spreadsheet_help_facility_related_fields.xlsx) |
+| Receive Advice | - [Receive Advice specific fields](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/documentation/spreadsheet_help_receiving_advice.xlsx) <br> - [Entitlement Modes](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/documentation/spreadsheet_help_entitlement_mode.xlsx) <br> - [Product related fields](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/documentation/spreadsheet_help_item_related_fields.xlsx) <br> - [Facility related fields](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/documentation/spreadsheet_help_facility_related_fields.xlsx) |
+| Transformation | - [Transformation specific fields](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/documentation/spreadsheet_help_transformation.xlsx) <br> - [Entitlement Modes](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/documentation/spreadsheet_help_entitlement_mode.xlsx) <br> - [Product related fields](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/documentation/spreadsheet_help_item_related_fields.xlsx) <br> - [Facility related fields](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/documentation/spreadsheet_help_facility_related_fields.xlsx) <br> - [ILMD](https:/food.ibm.com/ift/docs/files/spreadsheet_converter/documentation/spreadsheet_help_ilmd.xlsx) |
 
 
 ## Entitlement Mode
