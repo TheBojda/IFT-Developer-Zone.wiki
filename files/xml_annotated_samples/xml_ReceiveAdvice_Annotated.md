@@ -108,7 +108,7 @@
                     <-- Necessary for computing order-reconciliation metrics. -->
                     <entityIdentification>urn:epcglobal:cbv:bt:5412345000037:3352-349875</entityIdentification>
                     <!-- urn:epcglobal:cbv:bt:ShipToGLN:PONumber-ASNNumber -->
-                    <!-- The retailer should get the above filds from the PO and the ASN that he receives from the supplier -->
+                    <!-- The retailer should get the above fields from the PO and the ASN received from the supplier -->
                     <lineItemNumber>1</lineItemNumber>
                 </despatchAdvice>
                 <purchaseOrder>
