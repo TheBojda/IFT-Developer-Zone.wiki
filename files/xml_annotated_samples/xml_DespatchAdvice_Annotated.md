@@ -64,7 +64,7 @@
         </shipTo>
         <shipFrom>
             <gln>4098765000010</gln>
-            <!-- MANDATORY: Shipper Dispatch location gln (factory). -->
+            <!-- MANDATORY: Shipper Dispatch location GLN (factory). -->
         </shipFrom>
         <despatchInformation>
             <actualShipDateTime>2011-04-11T18:58:56.591Z</actualShipDateTime>
