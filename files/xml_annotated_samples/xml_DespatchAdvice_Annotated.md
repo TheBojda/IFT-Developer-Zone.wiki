@@ -68,31 +68,31 @@
         </shipFrom>
         <despatchInformation>
             <actualShipDateTime>2011-04-11T18:58:56.591Z</actualShipDateTime>
-            <!--OPTIONAL, since this is not necessarily available at time of DA creation.-->
+            <!-- OPTIONAL, since this is not necessarily available at time of DA creation. -->
         </despatchInformation>
         <!--NOTE: <despatchInformation>, </despatchInformation> tags should not be omitted even if no <actualShipDataTime>.-->
         <purchaseOrder>
             <entityIdentification>urn:epcglobal:cbv:bt:5412345000037:3352</entityIdentification>
-            <!--OPTIONAL-->
-            <!--Top-level PO identification. If needed, line-item level POs can override this.-->
-            <!--Either top-level PO or per-line-item level POs should be present.-->
+            <!-- OPTIONAL -->
+            <!-- Top-level PO identification. If needed, line-item level POs can override this. -->
+            <!-- Either top-level PO or per-line-item level POs should be present. -->
         </purchaseOrder>
         <despatchAdviceLogisticUnit>
             <!-- MANDATORY: A DA Logistic Unit is for each pallet. -->
             <packageTypeCode>PE</packageTypeCode>
-            <!--MANDATORY -->
-            <!--Code that indicates package type. -->
-            <!--Use Code Value from: http://apps.gs1.org/GDD/Pages/clDetails.aspx?semanticURN=urn:gs1:gdd:cl:PackageTypeCode&release=2-->
-            <!--"PE"=pallet, modular-->
+            <!-- MANDATORY -->
+            <!-- Code that indicates package type. -->
+            <!-- Use Code Value from: http://apps.gs1.org/GDD/Pages/clDetails.aspx?semanticURN=urn:gs1:gdd:cl:PackageTypeCode&release=2 -->
+            <!-- "PE"=pallet, modular -->
             <logisticUnitIdentification>
                 <sscc>409876506700001010</sscc>
-                <!--MANDATORY: Pallet SSCC or IBM Food Trust logistic unit ID - EPC_SSCC, GS1_SSCC, FTLPN, or SSCC_LA - Refer to https://github.com/IBM/IFT-Developer-Zone/wiki/api-Error-Codes for formats-->
-                <!--General syntax for IBM Food Trust logistic unit: -->
-                <!--urn:ibm:ift:lpn:obj:<Company Prefix>.<Serial Reference>-->
+                <!-- MANDATORY: Pallet SSCC or IBM Food Trust logistic unit ID - EPC_SSCC, GS1_SSCC, FTLPN, or SSCC_LA - Refer to https://github.com/IBM/IFT-Developer-Zone/wiki/api-Error-Codes for formats -->
+                <!-- General syntax for IBM Food Trust logistic unit: -->
+                <!-- urn:ibm:ift:lpn:obj:<Company Prefix>.<Serial Reference> -->
             </logisticUnitIdentification>
             <despatchAdviceLineItem>
                 <lineItemNumber>1</lineItemNumber>
-                <!-- MANDATORY : This is the DA line item, which is a sequential number. -->
+                <!-- MANDATORY: This is the DA line item, which is a sequential number. -->
                 <despatchedQuantity measurementUnitCode="KGM">48</despatchedQuantity>
                 <!--MANDATORY -->
                 <!--Two or three-character codes from UN/CEFACT Recommendation 20.-->
@@ -112,10 +112,11 @@
                 </requestedItemIdentification>
                 <purchaseOrder>
                     <entityIdentification>urn:epcglobal:cbv:bt:5412345000037:3352</entityIdentification>
-                    <!--OPTIONAL. Necessary for computing order-reconciliation metrics.-->
+                    <!-- MANDATORY. purchaseOrder requires entityIdentification -->
                     <lineItemNumber>5</lineItemNumber>
-                    <!-- MANDATORY : This is the line item in the PO, to which this DA line item corresponds to -->
+                    <!-- MANDATORY: This is the line item in the PO that this DA line item corresponds to. -->
                 </purchaseOrder>
+                <!-- OPTIONAL. Required for computing order-reconciliation metrics. -->
             </despatchAdviceLineItem>
         </despatchAdviceLogisticUnit>
     </despatchAdvice>
