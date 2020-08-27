@@ -40,7 +40,8 @@
     
 **APIs-Usage**  
     &nbsp;&nbsp;[APIs](APIs)  
-    &nbsp;&nbsp;[Fresh Insights API](Fresh-Insights-API)  
+    &nbsp;&nbsp;[Insights API](Fresh-Insights-API)  
+    &nbsp;&nbsp;[Insights API Usage](Insights-API-Usage) 
     &nbsp;&nbsp;[Trace API](trace-api)  
     &nbsp;&nbsp;[Connector API Errors](Connector-API-Errors)  
     &nbsp;&nbsp;[API Error Codes](api-Error-Messages)  
