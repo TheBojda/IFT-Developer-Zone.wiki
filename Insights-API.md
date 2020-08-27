@@ -1,12 +1,12 @@
-# Fresh Insights API
+# Insights API
 
-The **IBM Food Trust&trade;** <a href="https://food.ibm.com/ift/api/visibility/api-docs/" target="_blank">**Fresh Insights API**</a> allows authorized users (human and system) to retrieve freshness data for food supply chain products.
+The **IBM Food Trust&trade;** <a href="https://food.ibm.com/ift/api/visibility/api-docs/" target="_blank">**Insights API**</a> allows authorized users (human and system) to retrieve data for food supply chain products.
 
 ## Prerequisites
 
-To use the IBM Food Trust **Fresh Insights API**, you must meet the following prerequisites:
+To use the IBM Food Trust **Insights API**, you must meet the following prerequisites:
 
-1. Your Organization has subscribed to the Fresh Insights Module.
+1. Your Organization has subscribed to the **Insights** Module.
 
 2. Your data integration experts are familiar with using **REST APIs** to send data programmatically. Automation of data upload is an ultimate goal to facilitate data sharing.
 
@@ -14,7 +14,7 @@ To use the IBM Food Trust **Fresh Insights API**, you must meet the following pr
 
 ## Getting Started
 
-Take the following steps to get started with the IBM Food Trust **Fresh Insights API**:
+Take the following steps to get started with the IBM Food Trust **Insights API**:
 
 1. Obtain an **Authentication Token**, as described in [Authenticate Human Users](Human-user-authentication-via-Swagger) and [Authenticate System Users](How-To-Get-an-Authentication-Token-for-System-Users).
 
