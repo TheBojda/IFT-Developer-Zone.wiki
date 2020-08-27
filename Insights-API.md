@@ -1,6 +1,6 @@
 # Insights API
 
-The **IBM Food Trust&trade;** <a href="https://food.ibm.com/ift/api/visibility/api-docs/" target="_blank">**Insights API**</a> allows authorized users (human and system) to retrieve data for food supply chain products.
+The **IBM Food Trust&trade;** <a href="https://food.ibm.com/ift/api/visibility/api-docs/" target="_blank">**Insights API**</a> allows authorized users (human and system) to retrieve data for supply chain and cold chain products.
 
 ## Prerequisites
 
