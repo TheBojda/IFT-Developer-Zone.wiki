@@ -26,9 +26,7 @@ As shown in Table 1, IBM Food Trust uses GS1 URNs, which follow the [GS1 Tag Dat
 | EPC-SGLN |  `urn:epc:id:sgln:0614141.00777.0` <br> `urn:epc:id:sgln:<CompanyPrefix>.<LocationReference>.<Extension>`(12 Digits + Extension)  |
 | EPC-LGTIN | `urn:epc:class:lgtin:0614141.107346.101` <br> `urn:epc:class:lgtin:<CompanyPrefix>.<IndicatorDigit><ItemRef>.<Lot>`(13 digits + Lot)|
 | EPC-GTIN |  `urn:epc:idpat:sgtin:0614141.107346.*` <br> `urn:epc:idpat:sgtin:<CompanyPrefix>.<IndicatorDigit><ItemRef>.*`(13 Digits + '*')|
-<!-- GRAI pending GA 09/2020
-| EPC_GRAI |  `urn:epc:id:grai:0614141.10734.101` <br> `urn:epc:id:grai:<CompanyPrefix>.<AssetType>.<SerialReference>`(13 Digits + Serial Reference)|
---> 
+<!-- GRAI pending GA 09/2020 | EPC_GRAI |  `urn:epc:id:grai:0614141.10734.101` <br> `urn:epc:id:grai:<CompanyPrefix>.<AssetType>.<SerialReference>`(13 Digits + Serial Reference)| --> 
 | GS1-GTIN | `40987650000223` <br> `<Indicator><CompanyPrefix><ItemRef><CheckDigit>`(14 Digits) |
 | GS1-SSCC | `409876506700001010` <br> `<Extension><CompanyPrefix><SerialReference><CheckDigit>`(18 Digits) |
 | GS1-GLN | `4098765000010` <br> `<CompanyPrefix><LocationReference><CheckDigit>`(13 Digits) |
