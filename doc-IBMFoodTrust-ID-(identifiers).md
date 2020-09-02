@@ -49,7 +49,9 @@ Table 1 displays the IBM Food Trust identifier types and URN formats:
 | SSCC_LA | urn:ibm:provenance:ids:supplychain:aggregation:lpn:5012345.xyz123 <br> urn:ibm:provenance:ids:supplychain:`<Document Type>`:lpn:`<Company Prefix>`.* |
 | IFT_ENTITY | urn:ibm:ift:bt:1234567890123.store-123.1234 <br> urn:ibm:ift:bt:`<Company Prefix>.<Location Reference>.<Transaction Id>` |
 | IFT_DISPOSITION | urn:ibm:ift:bv:disp:destroyed <br> urn:ibm:ift:bv:disp:`<Disposition>` <br> Valid Dispositions = active, container_closed, damaged, destroyed, dispensed, disposed, encoded, expired, in_progress, in_transit, inactive, no_pedigree_match, non_sellable_other, partially_dispensed, recalled, reserved, retail_sold, returned, sellable_accessible, sellable_not_accessible, stolen, unknown |
-| IFT_GRAI | urn:ibm:ift:returnable:obj:0614141.10734.101 <br> urn:ibm:ift:returnable:obj:`<Company Prefix>.<Asset Type>.<Serial Reference>` |
+<!-- GRAI pending GA 
+| IFT_GRAI | urn:ibm:ift:returnable:obj:0614141.10734.101 <br> urn:ibm:ift:returnable:obj:`<Company Prefix>.<Asset Type>.<Serial Reference>` | 
+-->
 
 &#42;Table 2 describes the **Public Location Type** identifier formats for publicly-owned ports, farms, and growing regions:
 
