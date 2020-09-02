@@ -26,7 +26,6 @@ As shown in Table 1, IBM Food Trust uses GS1 URNs, which follow the [GS1 Tag Dat
 | EPC-SGLN |  `urn:epc:id:sgln:0614141.00777.0` <br> `urn:epc:id:sgln:<CompanyPrefix>.<LocationReference>.<Extension>`(12 Digits + Extension)  |
 | EPC-LGTIN | `urn:epc:class:lgtin:0614141.107346.101` <br> `urn:epc:class:lgtin:<CompanyPrefix>.<IndicatorDigit><ItemRef>.<Lot>`(13 digits + Lot) |
 | EPC-GTIN |  `urn:epc:idpat:sgtin:0614141.107346.*` <br> `urn:epc:idpat:sgtin:<CompanyPrefix>.<IndicatorDigit><ItemRef>.*`(13 Digits + '*') |
-<!-- GRAI pending GA 09/2020 | EPC_GRAI |  `urn:epc:id:grai:0614141.10734.101` <br> `urn:epc:id:grai:<CompanyPrefix>.<AssetType>.<SerialReference>`(13 Digits + Serial Reference)| -->
 | GS1-GTIN | `40987650000223` <br> `<Indicator><CompanyPrefix><ItemRef><CheckDigit>`(14 Digits) |
 | GS1-SSCC | `409876506700001010` <br> `<Extension><CompanyPrefix><SerialReference><CheckDigit>`(18 Digits) |
 | GS1-GLN | `4098765000010` <br> `<CompanyPrefix><LocationReference><CheckDigit>`(13 Digits) |
@@ -35,6 +34,8 @@ As shown in Table 1, IBM Food Trust uses GS1 URNs, which follow the [GS1 Tag Dat
 | GS1_BIZSTEP |urn:epcglobal:cbv:bizstep:receiving <br> urn:epcglobal:cbv:bizstep:`<bizStep>` <br> Valid bizSteps = accepting, arriving, assembling, collecting, commissioning, consigning, creating_class_instance, cycle_counting, decommissioning, departing, destroying, disassembling, dispensing, encoding, entering_exiting, holding, inspecting, installing, killing, loading, other, packing, picking, receiving, removing, repackaging, repairing, replacing, reserving, retail_selling, shipping, staging_outbound, stock_taking, stocking, storing, transforming, transporting, unloading, unpacking, void_shipping <br><b>Note:</b> Custom bizSteps are also supported, in the format: `http://<client-controlled-domain-name/path/biz_step_name>` |
 | GS1_DISPOSITION | urn:epcglobal:cbv:disp:destroyed <br> urn:epcglobal:cbv:disp:`<Disposition>` <br> Valid Dispositions = active, container_closed, damaged, destroyed, dispensed, disposed, encoded, expired, in_progress, in_transit, inactive, no_pedigree_match, non_sellable_other, partially_dispensed, recalled, reserved, retail_sold, returned, sellable_accessible, sellable_not_accessible, stolen, unknown |
 | GS1_SOURCE_DEST_TYPE |urn:epcglobal:cbv:sdt:possessing_party <br> urn:epcglobal:cbv:sdt:`<Source Destination Type>` <br> Valid Source Destination Types = owning_party, possessing_party, location |
+
+<!-- GRAI pending GA 09/2020 | EPC_GRAI |  `urn:epc:id:grai:0614141.10734.101` <br> `urn:epc:id:grai:<CompanyPrefix>.<AssetType>.<SerialReference>`(13 Digits + Serial Reference)| -->
 
 ## Read Points
 
