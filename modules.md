@@ -10,7 +10,7 @@ The IBM Food Trust UI consists of the following **modules**, each of which provi
 
 **Insights Module** - Analyze the status of your organization's products along your supply chains, from source to destination, and share data with authorized organizations.
 
-**Membership Module** - View and modify your Organization's membership plan.
+**Membership Module** - View and modify your organization's membership plan.
 
 **Onboarding Module** - Add your organization's users, products, facilities and select an access control policy. Create product supply chain scenarios to facilitate the process. 
 
