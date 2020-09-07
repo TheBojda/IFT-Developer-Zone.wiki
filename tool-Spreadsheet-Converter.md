@@ -6,6 +6,8 @@
 1. [Empty Spreadsheet Templates](#empty-spreadsheet-templates)
 1. [Spreadsheet Documentation](#spreadsheet-documentation)
 1. [Entitlement Mode](#entitlement-mode)
+1. [Explicit Entitled Org Ids](#explicit-entitled-org-ids)
+1. [Custom bizSteps](#custom-bizsteps)
 1. [Usage](#usage)
 1. [Swagger API](#swagger)
 1. [API Responses](#api-responses)
@@ -99,6 +101,16 @@ Note: The Data Entitlement documentation discusses setting the entitlement mode 
 ## Explicit Entitled Org Ids
 
 The **Entitlement Mode** worksheet also includes a column named **Explicit Entitled Org Ids**, which lets you explicitly specify which organizations are entitled to the mode selected in the **Entitlement Mode** dropdown. Simply place each organization's Org Id on a separate row in the **Explicit Entitled Org Ids** column.
+
+## Custom bizSteps
+
+All event spreadsheets include a hidden tab with selections for the supported bizSteps, such as **packing** and **shipping**. Support for custom bizSteps is also provided, in the format `http://<client-controlled-domain-name/path/biz_step_name>`. To enable selection and upload of a custom bizStep, it must first be added to the event spreadsheet hidden tab, as follows: 
+
+1. Open the applicable event spreadsheet, such as Aggregation.xls.
+2. Right-click on any tab at the bottom of the spreadsheet. 
+3. Select **Unhide** and then **bizSteps**. 
+4. Add the custom bizStep URL to the bottom (first empty row) of the bizSteps list, in the format `http://<client-controlled-domain-name/path/biz_step_name>`.
+5. Once added and saved, users will be able to select the custom bizStep (URL) in the event spreadsheet.
 
 ## Usage
 Once you become comfortable with the input file format, modify your downloaded sample (or create it programmatically) and submit it to the Spreadsheet File Converter. If you have multiple single events to convert to XML, simply enter the additional events on their corresponding worksheets and submit them to the API.
