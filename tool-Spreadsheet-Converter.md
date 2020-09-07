@@ -100,7 +100,7 @@ Note: The Data Entitlement documentation discusses setting the entitlement mode 
 
 ## Explicit Entitled Org Ids
 
-The **Entitlement Mode** worksheet also includes a column named **Explicit Entitled Org Ids**, which lets you explicitly specify which organizations are entitled to the mode selected in the **Entitlement Mode** dropdown. Simply place each organization's Org Id on a separate row in the **Explicit Entitled Org Ids** column.
+The **Entitlement Mode** worksheet also includes a column named **Explicit Entitled Org Ids**, which lets you explicitly specify which organizations are entitled to the mode selected in the **Entitlement Mode** dropdown list. Simply place each organization's Org Id on a separate row in the **Explicit Entitled Org Ids** column.
 
 ## Custom bizSteps
 
