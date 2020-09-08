@@ -3,7 +3,6 @@
 **[WELCOME!](HOME)**  
     &nbsp;&nbsp;[Modules](modules)  
     &nbsp;&nbsp;[Membership](membership)  
-    &nbsp;&nbsp;[Updates](doc-IBMFoodTrust-Updates)  
     &nbsp;&nbsp;[Languages](supported-languages)  
     &nbsp;&nbsp;[Browsers](https://www.ibm.com/support/pages/node/1288708)
 
