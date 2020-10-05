@@ -104,12 +104,12 @@ The **Entitlement Mode** worksheet also includes a column named **Explicit Entit
 
 ## Custom bizSteps
 
-All event spreadsheets include a hidden tab with selections for the supported bizSteps, such as **packing** and **shipping**. Support for custom bizSteps is also provided, in the format `http://<client-controlled-domain-name/path/biz_step_name>`. To enable selection and upload of a custom bizStep, it must first be added to the event spreadsheet hidden tab, as follows: 
+All event spreadsheets include a hidden tab with selections for the supported bizSteps, such as **packing** and **shipping**. Support for custom bizSteps is also provided, in the format `https://<client-controlled-domain-name>/<path>/<biz_step_name>`. To enable selection and upload of a custom bizStep, it must first be added to the event spreadsheet hidden tab, as follows: 
 
 1. Open the applicable event spreadsheet, such as Aggregation.xls.
 2. Right-click on any tab at the bottom of the spreadsheet. 
 3. Select **Unhide** and then **bizSteps**. 
-4. Add the custom bizStep URL to the bottom (first empty row) of the bizSteps list, in the format `http://<client-controlled-domain-name/path/biz_step_name>`.
+4. Add the custom bizStep URL to the bottom (first empty row) of the bizSteps list, in the format `https://<client-controlled-domain-name>/<path>/<biz_step_name>`.
 5. Once added and saved, users will be able to select the custom bizStep (URL) in the event spreadsheet.
 
 ## Usage
