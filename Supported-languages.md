@@ -6,9 +6,12 @@ IBM Food Trust&trade; currently supports the following languages:
 * Chinese simplified
 * Chinese traditional
 * English
+* Finnish
 * French
 * German
 * Italian
 * Japanese
 * Korean 
+* Norwegian
 * Spanish
+* Swedish
