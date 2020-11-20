@@ -20,7 +20,7 @@ Entitlement mode is specified with an **IFT-Entitlement-Mode** header in the dat
 | Linked    | EPCIS Events <br> Object Master Data <br> Location Master Data <br> Documents |
 | Private  | Data Payload* |
 
-\* Certificates submitted as Data Payloads are expected to have explicit overrides for non-private use
+\* Documents submitted as Data Payloads are expected to have explicit overrides for non-private use
 
 ### Valid Entitlement Mode Headers on Data Submission
  - **Restricted:** `IFT-Entitlement-Mode: restricted`
