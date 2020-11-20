@@ -17,7 +17,7 @@ Entitlement mode is specified with an **IFT-Entitlement-Mode** header in the dat
 | Default Entitlement Mode | Document Types |
 | ---------------- | ------------- |
 | Restricted        | Order Transactions <br> DespatchAdvice Transactions <br> ReceiveAdvice Transactions      | 
-| Linked    | EPCIS Events <br> Object Master Data <br> Location Master Data <br> Certificates  |
+| Linked    | EPCIS Events <br> Object Master Data <br> Location Master Data <br> Documents |
 | Private  | Data Payload* |
 
 \* Certificates submitted as Data Payloads are expected to have explicit overrides for non-private use
