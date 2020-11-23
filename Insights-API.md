@@ -50,10 +50,10 @@ The Product ID (query string) identifies the specific product instance for which
 
 | Type | Example and Syntax |
 | --- | --- |
-| EPC LGTIN | `urn:epc:class:lgtin:0614141.107346.101` <br> urn:epc:class:lgtin:`<CompanyPrefix>.<ItemRefAndIndicator>.<Lot>` (13 digits + Lot #)|
-| EPC SGTIN | `urn:epc:id:sgtin:0614141.107346.2017` <br> urn:epc:id:sgtin:`<CompanyPrefix>.<ItemRefAndIndicator>.<SerialNumber>` (13 Digits + Serial Number)|
-| IBM Food Trust Product ID with Lot # | urn:ibm:ift:product:lot:class:1234567890123.product-123.lot4 <br> urn:ibm:ift:product:lot:class:`<Company Prefix>.<Item Reference>.<Lot Number>` |
-| IBM Food Trust Product ID with Serial # | urn:ibm:ift:product:serial:obj:1234567890123.product-123.serial-number-4567 <br> urn:ibm:ift:product:serial:obj:`<Company Prefix>.<Item Reference>.<Serial Number>` |
+| EPC LGTIN | `urn:epc:class:lgtin:0614141.107346.101` <br> `urn:epc:class:lgtin:<CompanyPrefix>.<ItemRefAndIndicator>.<Lot>` (13 digits + Lot #)|
+| EPC SGTIN | `urn:epc:id:sgtin:0614141.107346.2017` <br> `urn:epc:id:sgtin:<CompanyPrefix>.<ItemRefAndIndicator>.<SerialNumber>` (13 Digits + Serial Number)|
+| IBM Food Trust Product ID with Lot # | `urn:ibm:ift:product:lot:class:1234567890123.product-123.lot4` <br> `urn:ibm:ift:product:lot:class:<Company Prefix>.<Item Reference>.<Lot Number>` |
+| IBM Food Trust Product ID with Serial # | `urn:ibm:ift:product:serial:obj:1234567890123.product-123.serial-number-4567` <br> `urn:ibm:ift:product:serial:obj:<Company Prefix>.<Item Reference>.<Serial Number>` |
 
 ## Locations Endpoints
 
@@ -67,10 +67,10 @@ The Facility ID (query string) identifies the specific facility (location) for w
 
 | Type | Example and Syntax |
 | --- | --- |
-| EPC-SGLN | `urn:epc:id:sgln:0614141.00777.0` <br> `urn:epc:id:sgln:'<CompanyPrefix>.<LocationReference>.<Extension>`(12 Digits + Extension)|
-| GS1-GLN | 4098765000010 <br> `<CompanyPrefix><LocationReference><CheckDigit>`(13 Digits)|
-| Location | urn:ibm:ift:location:loc:1234567890123.store_123 <br> urn:ibm:ift:location:loc:`<Company Prefix>.<Location Reference>`|
-| Location with Extension | urn:ibm:ift:location:extension:loc:1234567890123.store_123.toydepartment <br> urn:ibm:ift:location:extension:loc:`<Company Prefix>.<Location Reference>.<Extension>`|
+| EPC-SGLN | `urn:epc:id:sgln:0614141.00777.0` <br> `urn:epc:id:sgln:<CompanyPrefix>.<LocationReference>.<Extension>`(12 Digits + Extension)|
+| GS1-GLN | `4098765000010` <br> `<CompanyPrefix><LocationReference><CheckDigit>`(13 Digits)|
+| Location | `urn:ibm:ift:location:loc:1234567890123.store_123` <br> `urn:ibm:ift:location:loc:<Company Prefix>.<Location Reference>`|
+| Location with Extension | `urn:ibm:ift:location:extension:loc:1234567890123.store_123.toydepartment` <br> `urn:ibm:ift:location:extension:loc:<Company Prefix>.<Location Reference>.<Extension>`|
 
 ## At Risk Configurations Endpoints
 
