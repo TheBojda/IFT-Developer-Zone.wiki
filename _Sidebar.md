@@ -19,7 +19,7 @@
     &nbsp;&nbsp;[Join by Invitation](join-by-invitation)  
     &nbsp;&nbsp;[Log in as New User](log-in-as-a-new-user)  
     &nbsp;&nbsp;[Authenticate Human Users](Human-user-authentication-via-Swagger)  
-    &nbsp;&nbsp;[Authenticate System Users](How-To-Get-an-Authentication-Token-for-System-Users)
+    &nbsp;&nbsp;[Authenticate System Users](How-To-Get-an-Authentication-Token-for-System-Users)  
     &nbsp;&nbsp;&nbsp;[Java Sample](Java-Sample)  
     &nbsp;&nbsp;&nbsp;[Typescript Sample](Typescript-Sample)  
     &nbsp;&nbsp;&nbsp;[IIB Sample](IIB-Sample)  
