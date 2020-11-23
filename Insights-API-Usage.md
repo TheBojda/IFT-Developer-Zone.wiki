@@ -31,7 +31,7 @@ The diagram below (Figure 1) demonstrates temperature exceptions&mdash;the total
 
 Figure 1. Temperature exceptions  
 
-![Temperature Exception](https://github.com/FoodSafety/developer-zone/blob/master/temperature_exception.png)  
+![Temperature Exception](https://github.com/IBM/IFT-Developer-Zone/blob/master/temperature_exception.png)  
 **Inventory** - Volume of product at specified time and location.
 
 **In transit** - Inventory between locations (following an exit event but prior to a subsequent entry event). 
