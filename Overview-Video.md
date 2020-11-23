@@ -1,1 +1,0 @@
-> [**Check out a video overview of Blockchain and the IBM Food Trust System**](files/IBMFoodTrust_Overview.mp4)
