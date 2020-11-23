@@ -51,7 +51,7 @@ The Product ID (query string) identifies the specific product instance for which
 | Type | Example and Syntax |
 | --- | --- |
 | EPC LGTIN | urn:epc:class:lgtin:0614141.107346.101 <br> urn:epc:class:lgtin:`<CompanyPrefix>.<ItemRefAndIndicator>.<Lot>` (13 digits + Lot #)|
-| EPC SGTIN | urn:epc:id:sgtin:0614141.107346.2017 <br> urn:epc:id:sgtin:`<CompanyPrefix>.<ItemRefAndIndicator>.<SerialNumber>` (13 Digits + Serial Number)|
+| EPC SGTIN | `urn:epc:id:sgtin:0614141.107346.2017` <br> urn:epc:id:sgtin:`<CompanyPrefix>.<ItemRefAndIndicator>.<SerialNumber>` (13 Digits + Serial Number)|
 | IBM Food Trust Product ID with Lot # | urn:ibm:ift:product:lot:class:1234567890123.product-123.lot4 <br> urn:ibm:ift:product:lot:class:`<Company Prefix>.<Item Reference>.<Lot Number>` |
 | IBM Food Trust Product ID with Serial # | urn:ibm:ift:product:serial:obj:1234567890123.product-123.serial-number-4567 <br> urn:ibm:ift:product:serial:obj:`<Company Prefix>.<Item Reference>.<Serial Number>` |
 
