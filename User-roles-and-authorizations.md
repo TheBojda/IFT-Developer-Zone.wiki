@@ -40,6 +40,6 @@ An **Organization Administrator** for your Organization can Add or Modify User R
 
 1. Log in to the IBM Food Trust UI, as Organization Administrator.
 1. Select the Users component.
-1. Select the HUMAN USERS tab.
+1. Select the ACCOUNT USERS tab.
 1. To Add Roles for a new human user, select the new user icon. Add the User and select the Roles to assign.
 1. To Modify Roles assigned to a human user, select a user a click the edit icon. Select the Roles to assign.
