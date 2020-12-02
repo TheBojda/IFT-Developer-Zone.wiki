@@ -1,4 +1,3 @@
-```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <order:orderMessage 
     xmlns:order="urn:gs1:ecom:order:xsd:3" 
@@ -49,7 +48,7 @@
         </orderIdentification>
         <orderTypeCode>220</orderTypeCode>
         <!-- Code for buyer to order (220 is default).
-             For other codes, refer: https://www.gs1.org/sites/default/files/docs/eancom/ean02s3/part3/dc43.htm#11001/220 -->
+             For other codes, refer: http://apps.gs1.org/GDD/Pages/clDetails.aspx?semanticURN=urn:gs1:gdd:cl:OrderTypeCode&release=2 -->
         <buyer>
             <gln>5412345000013</gln>
             <!-- MANDATORY: Retailer Corporate Identity GLN -->
@@ -80,6 +79,22 @@
             </orderLogisticalDateInformation>
         </orderLogisticalInformation>
         <!-- NOTE: We will also reflect the orderLogisticalInformation at a LineItem level for future/other retailers. -->
+        <referencedOrder>
+            <entityIdentification>urn:epcglobal:cbv:bt:5412345000037:PO4487</entityIdentification>
+            <!-- MANDATORY: Top-level referenced purchase order identifier -->
+            <!-- urn:epcglobal:cbv:bt:<gln>:<po-number> -->
+            <!-- IBM Food Trust Transaction ID format: urn:ibm:ift:bt:<Company Prefix>.<Location Reference>.<Transaction Id>-->
+            <lineItemNumber>2</lineItemNumber>
+            <!-- OPTIONAL: Related line item number -->
+            <orderRelationship>RELATED</orderRelationship>
+            <!-- MANDATORY: Relationship between the purchase orders. -->
+            <!-- Must be one of code values from http://apps.gs1.org/GDD/Pages/clDetails.aspx?semanticURN=urn:gs1:gdd:cl:OrderRelationshipTypeCode -->
+        </referencedOrder>
+        <!-- OPTIONAL: Reference to a related purchase order. -->
+        <extension>
+            <isReturnOrder>true</isReturnOrder>
+        </extension>
+        <!-- OPTIONAL: "true" indicates the purchase order is a return order.-->
         <orderLineItem>
             <lineItemNumber>1</lineItemNumber>
             <!-- MANDATORY: Numerical Sequential number for items in the PO -->
@@ -89,6 +104,8 @@
             <!-- Examples: EA (each), LBR (pound), CS (case), KGM (kilogram).-->
             <!-- See https://www.unece.org/fileadmin/DAM/cefact/recommendations/rec20/rec20_rev3_Annex2e.pdf and-->
             <!-- https://www.unece.org/fileadmin/DAM/cefact/recommendations/rec20/rec20_rev3_Annex3e.pdf.-->
+            <itemPriceBaseQuantity measurementUnitCode="KGM">48</itemPriceBaseQuantity>
+            <!-- OPTIONAL: item requested/ordered price base quantity with measurement Unit Attribute. -->
             <transactionalTradeItem>
                 <gtin>40987650000223</gtin>
                 <!-- MANDATORY: GS1-14 representation of item ordered by the Retailer-->
@@ -103,7 +120,50 @@
                 <gtin>40987650000346</gtin>
                 <!-- GS1-14 representation of item ordered by the Retailer-->
             </transactionalTradeItem>
+            <referencedOrder>
+                <entityIdentification>urn:epcglobal:cbv:bt:5412345000037:PO4488</entityIdentification>
+                <!-- MANDATORY: Line-level referenced purchase order identifier -->
+                <!-- urn:epcglobal:cbv:bt:<gln>:<po-number> -->
+                <!-- IBM Food Trust Transaction ID format: urn:ibm:ift:bt:<Company Prefix>.<Location Reference>.<Transaction Id>-->
+                <lineItemNumber>2</lineItemNumber>
+                <!-- OPTIONAL: Related line item number -->
+                <orderRelationship>RELATED</orderRelationship>
+                <!-- MANDATORY: Relationship between the purchase orders. -->
+                <!-- Must be one of code values from http://apps.gs1.org/GDD/Pages/clDetails.aspx?semanticURN=urn:gs1:gdd:cl:OrderRelationshipTypeCode -->
+            </referencedOrder>
+            <!-- OPTIONAL: Reference to a related purchase order. Overrides top-level referencedOrder for line item if it exists. -->
+            <returnReasonCode>27</returnReasonCode>
+            <!-- OPTIONAL: The reason code for returning items. -->
+            <!-- Must be one of code values from http://www.unece.org/fileadmin/DAM/trade/untdid/d18a/tred/tred7007.htm -->
+            <extension>
+                <epcList>
+                    <epc>urn:epc:id:sgtin:0614141.107346.2017</epc>
+                    <epc>urn:epc:id:sgtin:0614141.107346.2018</epc>
+                </epcList>
+                <!--OPTIONAL: List of instance-level objects (SSCC, SGTIN) expected to be returned.-->
+                <quantityList>
+                    <quantityElement>
+                        <epcClass>urn:epc:class:lgtin:0614141.107346.101</epcClass>
+                        <!--MANDATORY for quantityElement. Class-level EPCs like LGTINs. -->
+                        <quantity>10</quantity>
+                        <!--OPTIONAL for quantityElement.-->
+                        <!--Meaning: 10 cases of LGTIN '0614141.107346' belonging to lot '101'-->
+                        <uom>CS</uom>
+                        <!--OPTIONAL for quantityElement. Item quantity unit of measurement. "CS" = Case.-->
+                        <!--Two or three-charater codes from UN/CEFACT Recommendation 20.-->
+                        <!--Other examples: EA (each), LBR (pound), KGM (kilogram).-->
+                        <!--See https://www.unece.org/fileadmin/DAM/cefact/recommendations/rec20/rec20_rev3_Annex2e.pdf and-->
+                        <!--https://www.unece.org/fileadmin/DAM/cefact/recommendations/rec20/rec20_rev3_Annex3e.pdf.-->
+                    </quantityElement>
+                    <quantityElement>
+                        <epcClass>urn:epc:class:lgtin:0614141.107346.102</epcClass>
+                        <quantity>20</quantity>
+                        <uom>CS</uom>
+                    </quantityElement>
+                </quantityList>
+                <!--OPTIONAL: List of class-level objects like LGTINS (GTIN+lot) which are expected to be returned.-->
+            </extension>
+            <!-- OPTIONAL: extension for return order details-->
         </orderLineItem>
     </order>
 </order:orderMessage>
-```
