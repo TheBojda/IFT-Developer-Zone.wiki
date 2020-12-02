@@ -32,13 +32,42 @@ This section shows the GS1 XML to JSON mappings. JSON keys are on the left, and 
       "requestedDeliveryDateTime": "orderLogisticalDateInformation/requestedDeliveryDateTime"
     }
   }
+  // Context Node: referencedOrder
+  "referencedOrder" : [ {
+    "entityIdentification" : "entityIdentification",
+    "lineItemNumber" : "lineItemNumber",
+    "orderRelationship" : "orderRelationship"
+  } ],
+  "isReturnOrder" : "extension/isReturnOrder"
   // Context Node: orderLineItem
   "orderLineItem" : [
     {
       "lineItemNumber" : "lineItemNumber",
       "transactionalTradeItemGTIN" : "transactionalTradeItem/gtin",
       "requestedQuantity" : "requestedQuantity",
-      "requestedQuantityMeasurementUnitCode" : "requestedQuantity/@MeasurementUnitCode"
+      "requestedQuantityMeasurementUnitCode" : "requestedQuantity/@MeasurementUnitCode",
+      // Context Node: itemPriceBaseQuantity
+      "itemPriceBaseQuantity" : {
+        "quantity" : "itemPriceBaseQuantity",
+        "uom" : "itemPriceBaseQuantity/@MeasurementUnitCode"
+      },
+    // Context Node: referencedOrder
+    "referencedOrder" : [ {
+      "entityIdentification" : "entityIdentification",
+      "lineItemNumber" : "lineItemNumber",
+      "orderRelationship" : "orderRelationship"
+    } ],
+    "returnReasonCode" : "returnReasonCode",
+    // Context Node: extension
+    "extension" : {
+      "epcList" : "epcList",
+      // Context Node: quantityList
+      "quantityList" : [ {
+        "epcClass" : "epcClass",
+        "quantity" : "quantity",
+        "quantity_uom" : "uom"
+      } ]
+    }
   ],
   "flatEPCList" : [
     "orderLineItem/transactionalTradeItem/gtin",
@@ -106,16 +135,29 @@ The following example shows a valid GS1 XML file for input. The JSON output foll
                 </requestedDeliveryDateTime>
             </orderLogisticalDateInformation>
         </orderLogisticalInformation>
+        <referencedOrder>
+            <entityIdentification>string</entityIdentification>
+            <lineItemNumber>2</lineItemNumber>
+            <orderRelationship>RELATED</orderRelationship>
+        </referencedOrder>
         <orderLineItem>
             <lineItemNumber>1</lineItemNumber>
             <requestedQuantity measurementUnitCode="EA">48</requestedQuantity>
+            <itemPriceBaseQuantity measurementUnitCode="KGM">48</itemPriceBaseQuantity>
             <transactionalTradeItem>
                 <gtin>string</gtin>
             </transactionalTradeItem>
+            <referencedOrder>
+                <entityIdentification>string</entityIdentification>
+                <lineItemNumber>2</lineItemNumber>
+                <orderRelationship>string</orderRelationship>
+            </referencedOrder>
+            <returnReasonCode>27</returnReasonCode>
         </orderLineItem>
         <orderLineItem>
             <lineItemNumber>2</lineItemNumber>
             <requestedQuantity measurementUnitCode="EA">24</requestedQuantity>
+            <itemPriceBaseQuantity measurementUnitCode="KGM">24</itemPriceBaseQuantity>
             <transactionalTradeItem>
                 <gtin>string</gtin>
             </transactionalTradeItem>
@@ -160,12 +202,20 @@ This is the generated JSON:
       "lineItemNumber": 1,
       "requestedQuantity": 48,
       "requestedQuantityMeasurementUnitCode": "EA",
+      "itemPriceBaseQuantity" : {
+        "quantity" : 10,
+        "uom" : "string"
+      },
       "transactionalTradeItemGTIN": "string"
     },
     {
       "lineItemNumber": 2,
       "requestedQuantity": 24,
       "requestedQuantityMeasurementUnitCode": "EA",
+      "itemPriceBaseQuantity" : {
+        "quantity" : 10,
+        "uom" : "string"
+      },
       "transactionalTradeItemGTIN": "string"
     }
   ],
