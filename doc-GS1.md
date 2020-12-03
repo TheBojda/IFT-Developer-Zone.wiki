@@ -2,7 +2,7 @@
 
 [Global Standards One (GS1)](https://www.gs1.org) is a not-for-profit global business organization that develops and maintains standards and services for supply chain participants. GS1 standards enable businesses that use divergent processes and procedures to interact and transact with clarity and efficiency. 
 
-GS1 provides a method for registering identifiers for company prefixes, locations, and products. Each registered identifier is a unique ID (UUID) that can be used on any supply chain, worldwide. The following list of [GS1 Identifier Types](#gs1-identifier-types) are commonly used in IBM Food Trust&trade;. A complete list of [GS1 ID types](https://www.gs1.org/id-keys) is available on the GS1 site.
+GS1 provides a method for registering identifiers for company prefixes, locations, and products. Each registered identifier is a unique ID (UUID) that can be used on any supply chain, worldwide. The following list of [GS1 Identifier Types](#gs1-identifier-types) are commonly used in IBM Food Trust&trade;. A complete list of [GS1 ID types](https://www.gs1.org/id-keys) is available on the GS1 site. <a target="new" href="https://www.gs1.org/id-keys">GS1 ID types</a>.
 
 ## GS1 Identifier Types
 
@@ -21,21 +21,20 @@ As shown in Table 1, IBM Food Trust uses GS1 URNs, which follow the [GS1 Tag Dat
 | Element | Example and Syntax |
 | --- | --- | 
 | EAN-13 / GTIN-13 formats | <b>Attention:</b> IBM Food Trust does not support EAN-13 / GTIN-13 formats; please add a leading zero (0) to construct a GTIN-14 URN. |
-| EPC-SSCC | `urn:epc:id:sscc:5012345.0678901234` <br> `urn:epc:id:sscc:<CompanyPrefix>.<ExtensionAndSerialRef>`(17 Digits) |
+|EPC-SSCC | `urn:epc:id:sscc:5012345.0678901234` <br> `urn:epc:id:sscc:<CompanyPrefix>.<ExtensionAndSerialRef>`(17 Digits) |
 | EPC-SGTIN | `urn:epc:id:sgtin:0614141.107346.2017` <br> `urn:epc:id:sgtin:<CompanyPrefix>.<IndicatorDigit><ItemRef>.<SerialNumber>`(13 Digits + Serial Number)|
 | EPC-SGLN |  `urn:epc:id:sgln:0614141.00777.0` <br> `urn:epc:id:sgln:<CompanyPrefix>.<LocationReference>.<Extension>`(12 Digits + Extension)  |
-| EPC-LGTIN | `urn:epc:class:lgtin:0614141.107346.101` <br> `urn:epc:class:lgtin:<CompanyPrefix>.<IndicatorDigit><ItemRef>.<Lot>`(13 digits + Lot) |
-| EPC-GTIN |  `urn:epc:idpat:sgtin:0614141.107346.*` <br> `urn:epc:idpat:sgtin:<CompanyPrefix>.<IndicatorDigit><ItemRef>.*`(13 Digits + '*') |
+| EPC-LGTIN | `urn:epc:class:lgtin:0614141.107346.101` <br> `urn:epc:class:lgtin:<CompanyPrefix>.<IndicatorDigit><ItemRef>.<Lot>`(13 digits + Lot)|
+| EPC-GTIN |  `urn:epc:idpat:sgtin:0614141.107346.*` <br> `urn:epc:idpat:sgtin:<CompanyPrefix>.<IndicatorDigit><ItemRef>.*`(13 Digits + '*')|
+| EPC_GRAI |  `urn:epc:id:grai:0614141.10734.101` <br> `urn:epc:id:grai:<CompanyPrefix>.<AssetType>.<SerialReference>`(13 Digits + Serial Reference)|
 | GS1-GTIN | `40987650000223` <br> `<Indicator><CompanyPrefix><ItemRef><CheckDigit>`(14 Digits) |
 | GS1-SSCC | `409876506700001010` <br> `<Extension><CompanyPrefix><SerialReference><CheckDigit>`(18 Digits) |
-| GS1-GLN | `4098765000010` <br> `<CompanyPrefix><LocationReference><CheckDigit>`(13 Digits) |
+| GS1-GLN  | `4098765000010` <br> `<CompanyPrefix><LocationReference><CheckDigit>`(13 Digits) |
 | GS1_ENTITY | urn:epcglobal:cbv:bt:1234567890123:T1234 <br> urn:epcglobal:cbv:bt:`<GS1-GLN>:<Transaction ID>` |
 | GS1_ENTITY_TYPE | urn:epcglobal:cbv:btt:po <br> urn:epcglobal:cbv:btt:`<Business Transaction Type>` <br> Valid Business Transaction Types = bol, desadv, inv, pedigree, po, poc, prodorder, recadv, rma |
-| GS1_BIZSTEP |urn:epcglobal:cbv:bizstep:receiving <br> urn:epcglobal:cbv:bizstep:`<bizStep>` <br> Valid bizSteps = accepting, arriving, assembling, collecting, commissioning, consigning, creating_class_instance, cycle_counting, decommissioning, departing, destroying, disassembling, dispensing, encoding, entering_exiting, holding, inspecting, installing, killing, loading, other, packing, picking, receiving, removing, repackaging, repairing, replacing, reserving, retail_selling, shipping, staging_outbound, stock_taking, stocking, storing, transforming, transporting, unloading, unpacking, void_shipping <br><b>Note:</b> Custom bizSteps are also supported, in the format: `https://<client-controlled-domain-name>/<path>/<biz_step_name>` |
+| GS1_BIZSTEP |urn:epcglobal:cbv:bizstep:receiving <br> urn:epcglobal:cbv:bizstep:`<bizStep>` <br> Valid bizSteps = accepting, arriving, assembling, collecting, commissioning, consigning, creating_class_instance, cycle_counting, decommissioning, departing, destroying, disassembling, dispensing, encoding, entering_exiting, holding, inspecting, installing, killing, loading, other, packing, picking, receiving, removing, repackaging, repairing, replacing, reserving, retail_selling, shipping, staging_outbound, stock_taking, stocking, storing, transforming, transporting, unloading, unpacking, void_shipping <br><b>Note:</b> Custom bizSteps are also supported in the format of a valid HTTP URL starting with either `http://` or `https://`.  The recommended format is `http://<client-controlled-domain-name>/<path>/<biz_step_name>` |
 | GS1_DISPOSITION | urn:epcglobal:cbv:disp:destroyed <br> urn:epcglobal:cbv:disp:`<Disposition>` <br> Valid Dispositions = active, container_closed, damaged, destroyed, dispensed, disposed, encoded, expired, in_progress, in_transit, inactive, no_pedigree_match, non_sellable_other, partially_dispensed, recalled, reserved, retail_sold, returned, sellable_accessible, sellable_not_accessible, stolen, unknown |
 | GS1_SOURCE_DEST_TYPE |urn:epcglobal:cbv:sdt:possessing_party <br> urn:epcglobal:cbv:sdt:`<Source Destination Type>` <br> Valid Source Destination Types = owning_party, possessing_party, location |
-
-<!-- GRAI pending GA 09/2020 | EPC_GRAI |  `urn:epc:id:grai:0614141.10734.101` <br> `urn:epc:id:grai:<CompanyPrefix>.<AssetType>.<SerialReference>`(13 Digits + Serial Reference)| -->
 
 ## Read Points
 
