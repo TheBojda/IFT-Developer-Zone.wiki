@@ -19,7 +19,6 @@ Table 1. IBM Food Trust Roles and Authorizations
 |                             | Upload data for user's Organization                    | Data         |
 |                             | Read and Download all data uploaded by user's Organization | Data |
 |                             | Read all data shared with user's Organization          | Trace |  
-|                             | View Organization's IBM Food Trust usage               | Activity     |  
 |                             | View and manage documents                              | Documents | 
 |                             |                                                        |              |
 |  **Onboarding Team**       | Create Products and Facilities                         | Onboarding   |             
