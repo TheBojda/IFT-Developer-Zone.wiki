@@ -2,14 +2,13 @@
 
 To enable product tracing, IBM Food Trust&trade; implements several **Data Types**. Each data type is an **XML Message** in a unique format, derived from [GS1 Business Message Standards](https://www.gs1.org/docs/gdsn/3.1/BMS_GDSN_Trade_Item_Modules_r3p1p4_i1p1p8_Sept2017.pdf) and [GS1 XML 3 Standards](https://www.gs1.org/edi-xml/technical-user-guide).
 
-With the exception of Facility Certificates, each message uploaded to IBM Food Trust must be in the supported XML format for its data type. The following data types are implemented by the IBM Food Trust solution:
+Each message uploaded to IBM Food Trust must be in the supported XML format for its data type. The following data types are implemented by the IBM Food Trust solution:
 
 Data Type | Description | Standard
 -- | -- | --
 [Master Data](#master-data) | Product (Item), Facility (Location), and Lot (Batch) information | [GS1 GDSN Standard](https://www.gs1.org/standards/gdsn/gdsn-basic-party-synchronisation/3-1)
 [Business Transactions](#business-transactions) | Purchase Order (PO), Despatch Advice (DA/ASN), and Receive Advice documents | [GS1 XML Standard](https://www.gs1.org/standards/gs1-xml/3-3)
 [EPCIS Events](#epcis-events) | Product: Observation, Transformation, Commission, Decommission, Aggregation, and Disaggregation events. | [GS1 EPCIS Standard](https://www.gs1.org/sites/default/files/docs/epc/EPCIS-Standard-1.2-r-2016-09-29.pdf)
-[Certificate Data](#certificate-data) | Facility inspection and audit certificates and related documents | N/A
 [Payload Data](payload-data) | Generic string-encoded payloads | IBM Food Trust
 [Cryptographic Signing](#cryptographic-signing) | Encoded public signing keys | IBM Food Trust
 
@@ -220,33 +219,6 @@ Each disaggregation event involves both of the following data points:
 * Single parent item (represented by an SSCC, e.g.)
 * List of class-level child items (LGTINs) or instance-level child items (SGTINs) (or both).
 
----
-
-## Certificate Data
-
-Certificate data describe facility certificates, such as certificate binaries with descriptive metadata for the auditing body, audit dates and scores, expiration dates and location GLNs, e.g.
-
-The following example shows facility certificate metadata (JSON):
-
-```json
-{
-    "certificateID": "1234",
-    "timestamp": "01-02-03T04:05:06.789Z",
-    "expiryDate": "d",
-    "issueDate": "f",
-    "locationGLNList": [
-        "1234567890123"
-    ],
-    "fileType": "pdf",
-    "auditedBy": "auditor",
-    "auditReferenceNumber": "1234",
-    "auditStartDate": "01-02-3004",
-    "certificationStatus": "valid",
-    "scheme": "SQF",
-    "schemeOwner": "GFSI",
-    "scope": "Something"
-}
-```
 
 ## Payload
 
