@@ -57,6 +57,9 @@ The following code shows a sample payload specifying key-value pairs payload dat
     <epcList>
       <epc>urn:ibm:ift:product:serial:obj:1234567890123.LiveCow.lc11</epc>
     </epcList>
+    <productList>
+      <product>urn:ibm:ift:product:class:1234567890123.ProductID</product>
+    </productList>
     <payload>[{key":"title", "value":"My test payload","type":"string"}, {"key": "Lot Number", "value": "LiveCow.lc11", "type": "string"}, {"key": "Lairage Intake Date", "value": "2019-03-01 08:00:00", "type": "string"}, {"key": "Herd Number", "value": "Herd-lc11", "type": "string"}, {"key": "Site Code", "value": "Site0001", "type": "string"}, {"key": "Eartag", "value": "Ear-lc11", "type": "string"}]</payload>
   </payloadMessage>
 </ift:payload>
