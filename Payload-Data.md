@@ -113,6 +113,9 @@ The following code shows a sample **probe temperature** (in Fahrenheit) sensor d
     <epcList>
       <epc>urn:ibm:ift:product:serial:obj:0614141000000.107346.2016</epc>
     </epcList>
+    <productList>
+      <product>urn:ibm:ift:product:class:1234567890123.ProductID</product>
+    </productList>
     <locationList>
       <location>urn:ibm:ift:location:extension:loc:1234567890123.store-123.toy-department</location>
     </locationList>
@@ -154,11 +157,12 @@ Use the **string** payload data type to upload any string. The **string** payloa
     <payloadContentType>application/json</payloadContentType>
     <payloadTypeURI>string</payloadTypeURI>
     <epcList>
-    <epc>urn:ibm:ift:product:serial:obj:1234567890123.LiveCow.lc11</epc>
+      <epc>urn:ibm:ift:product:serial:obj:1234567890123.LiveCow.lc11</epc>
     </epcList>
-<payload>
-Any customized string up to the 32 KB length limit.
-</payload>
+    <productList>
+      <product>urn:ibm:ift:product:class:1234567890123.ProductID</product>
+    </productList>
+    <payload>Any customized string up to the 32 KB length limit.</payload>
   </payloadMessage>
   </ift:payload>
   ```
