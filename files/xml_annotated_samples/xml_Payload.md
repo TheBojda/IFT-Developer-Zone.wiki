@@ -23,6 +23,10 @@
       <epc>urn:ibm:ift:product:serial:obj:0614141000000.107346.2016</epc>
     </epcList>
     <!--Optional: List of epcs with which this payload is associated.-->
+    <productList>
+      <product>urn:ibm:ift:product:class:1234567890123.ProductID</product>
+    </productList>
+    <!--Optional: List of products (IBM product IDs) with which this payload is associated.-->
     <locationList>
       <!--Location elements of type: EPC-SGLN or IBM Food Trust location-with-extension -->
       <location>urn:epc:id:sgln:0614141.00777.0</location>
