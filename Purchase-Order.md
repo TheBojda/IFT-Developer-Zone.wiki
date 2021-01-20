@@ -185,47 +185,57 @@ This is the generated JSON:
 
 ```json
 {
-  "creationDateTime": "2011-03-11T11:00:00.000-05:00",
-  "documentStatusCode": "ORIGINAL",
-  "transactionID": "string",
-  "orderTypeCode": "string",
-  "buyerGLN": "string",
-  "sellerGLN": "string",
-  "orderLogisticalInformation": [
-    {
-      "shipFromGLN": "string",
-      "shipToGLN": "string",
-      "orderLogisticalDateInformation": {
-        "requestedDeliveryDateTime": "2011-04-11"
-      }
-    }
-  ],
-  "orderLineItems": [
-    {
-      "lineItemNumber": 1,
-      "requestedQuantity": 48,
-      "requestedQuantityMeasurementUnitCode": "EA",
-      "itemPriceBaseQuantity" : {
-        "quantity" : 10,
-        "uom" : "string"
-      },
-      "transactionalTradeItemGTIN": "string"
+    "creationDateTime": "2011-03-11T11:00:00-05:00",
+    "documentStatusCode": "ORIGINAL",
+    "transactionID": "string",
+    "orderTypeCode": "string",
+    "buyerGLN": "string",
+    "sellerGLN": "string",
+    "orderLogisticalInformation": {
+        "shipFromGLN": "string",
+        "shipToGLN": "string",
+        "orderLogisticalDateInformation": {
+            "requestedDeliveryDateTime": "2011-04-11T00:00:00Z"
+        }
     },
-    {
-      "lineItemNumber": 2,
-      "requestedQuantity": 24,
-      "requestedQuantityMeasurementUnitCode": "EA",
-      "itemPriceBaseQuantity" : {
-        "quantity" : 10,
-        "uom" : "string"
-      },
-      "transactionalTradeItemGTIN": "string"
-    }
-  ],
-  "flatEPCList": [
-    "string"
-    "string"
-  ]
-}
+    "orderLineItems": [
+        {
+            "lineItemNumber": 1,
+            "transactionalTradeItemGTIN": "string",
+            "requestedQuantity": 48,
+            "requestedQuantityMeasurementUnitCode": "EA",
+            "itemPriceBaseQuantity": {
+                "quantity": 48,
+                "uom": "KGM"
+            },
+            "referencedOrder": {
+                "entityIdentification": "string",
+                "lineItemNumber": 2,
+                "orderRelationship": "string"
+            },
+            "returnReasonCode": "27"
+        },
+        {
+            "lineItemNumber": 2,
+            "transactionalTradeItemGTIN": "string",
+            "requestedQuantity": 24,
+            "requestedQuantityMeasurementUnitCode": "EA",
+            "itemPriceBaseQuantity": {
+                "quantity": 24,
+                "uom": "KGM"
+            }
+        }
+    ],
+    "flatGTINList": [
+        "string"
+    ],
+    "referencedOrder": [
+        {
+            "entityIdentification": "string",
+            "lineItemNumber": 2,
+            "orderRelationship": "RELATED"
+        }
+    ],
+    "isReturnOrder": true
 }
 ```
