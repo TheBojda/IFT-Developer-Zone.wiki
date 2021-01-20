@@ -69,7 +69,7 @@ This section shows the GS1 XML to JSON mappings. JSON keys are on the left, and 
       } ]
     }
   ],
-  "flatEPCList" : [
+  "flatGTINList" : [
     "orderLineItem/transactionalTradeItem/gtin",
     ...
   ]
