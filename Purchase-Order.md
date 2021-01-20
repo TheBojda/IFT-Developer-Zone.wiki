@@ -140,6 +140,9 @@ The following example shows a valid GS1 XML file for input. The JSON output foll
             <lineItemNumber>2</lineItemNumber>
             <orderRelationship>RELATED</orderRelationship>
         </referencedOrder>
+        <extension>
+            <isReturnOrder>true</isReturnOrder>
+        </extension>
         <orderLineItem>
             <lineItemNumber>1</lineItemNumber>
             <requestedQuantity measurementUnitCode="EA">48</requestedQuantity>
