@@ -29,11 +29,12 @@
     </productList>
     <!--Optional: List of IBM Food Trust product classes associated with this payload.-->
     <locationList>
-      <!--Location elements of type: EPC-SGLN or IBM Food Trust location-with-extension -->
+      <!--Location elements of GS1 type: GLN, SGLN or -- 
+      IBM Food Trust type: FTLI, SFTLI (https://food.ibm.com/ift/docs/identifiers-foodtrust/)-->
       <location>urn:epc:id:sgln:0614141.00777.0</location>
       <location>urn:ibm:ift:location:extension:loc:1234567890123.store-123.toy-department</location>
     </locationList>
-    <!--Optional: List of locations with which this payload is associated.-->
+    <!--Optional: List of locations associated with this payload.-->
     <payload>string</payload>
     <!--Mandatory: payload - string or json triple or sensor -->
   </payloadMessage>
