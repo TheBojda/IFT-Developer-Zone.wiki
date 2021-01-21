@@ -27,7 +27,7 @@
     <productList>
       <!--Product class level identifier of GS1 type: GTIN or -- 
       IBM Food Trust type: FTPI (https://food.ibm.com/ift/docs/identifiers-foodtrust/)-->
-      <Indicator><CompanyPrefix><ItemRef><CheckDigit>
+      <product><Indicator><CompanyPrefix><ItemRef><CheckDigit></product>
       <product>urn:ibm:ift:product:class:1234567890123.ProductID</product>
     </productList>
     <!--Optional: List of product classes associated with this payload.-->
