@@ -12,15 +12,16 @@ The IBM Food Trust™ solution provides access control capability for all XML do
 
 Entitlement mode is specified with an **IFT-Entitlement-Mode** header in the data submission request. If the entitlement mode is not specified, a default entitlement mode is applied, based on the type of XML document:
 
-    Table 1. Default Data Entitlement Modes by Document Type
+    Table 1. Default Data Entitlement Modes by Data Type
 
-| Default Entitlement Mode | Document Types |
+| Default Entitlement Mode | Data Types |
 | ---------------- | ------------- |
-| Restricted        | Order Transactions <br> DespatchAdvice Transactions <br> ReceiveAdvice Transactions      | 
+| Restricted        | Purchase Order transactions <br> Despatch Advice transactions <br> Receive Advice transactions      | 
 | Linked    | EPCIS Events <br> Object Master Data <br> Location Master Data  |
-| Private  | Data Payload* <br> Documents |
+| Private  | Data Payload* <br> Documents** |
 
-\* Documents submitted as Data Payloads are expected to have explicit overrides for non-private use
+\* A document submitted as a Data Payload is expected to have explicit overrides for non-private use
+\** Documents, including PDFs and other file and format types, uploaded using the Documents application. 
 
 ### Valid Entitlement Mode Headers on Data Submission
  - **Restricted:** `IFT-Entitlement-Mode: restricted`
