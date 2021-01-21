@@ -18,16 +18,16 @@
     </eventIDList>
     <!--Optional: List of events with which this payload is associated.-->
     <epcList>
-      <!--Zero or more EPC elements of GS1 type: LGTIN, SGTIN, SSCC or -- 
-          IBM Food Trust type: LFTPI, SFTPI, FTLPN (https://food.ibm.com/ift/docs/identifiers-foodtrust/) -->
+      <!--Zero or more epc elements of GS1 type: LGTIN, SGTIN, SSCC or -- 
+       IBM Food Trust type: LFTPI, SFTPI, FTLPN (https://food.ibm.com/ift/docs/identifiers-foodtrust/) -->
       <epc>urn:epc:id:sscc:0614141.0123456789</epc>
       <epc>urn:ibm:ift:product:serial:obj:0614141000000.107346.2016</epc>
     </epcList>
-    <!--Optional: List of epcs with which this payload is associated.-->
+    <!--Optional: List of epcs associated with this payload.-->
     <productList>
       <product>urn:ibm:ift:product:class:1234567890123.ProductID</product>
     </productList>
-    <!--Optional: List of products (IBM product IDs) with which this payload is associated.-->
+    <!--Optional: List of IBM Food Trust product classes associated with this payload.-->
     <locationList>
       <!--Location elements of type: EPC-SGLN or IBM Food Trust location-with-extension -->
       <location>urn:epc:id:sgln:0614141.00777.0</location>
