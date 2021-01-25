@@ -1,10 +1,11 @@
 # Data Entitlement and Access Control
 
-The IBM Food Trust™ solution provides access control capability for all XML documents (data) uploaded to the network by member organizations. This enables the data submitter to set the access control data entitlement mode for each XML document at the time of submission, as follows: 
+The IBM Food Trust™ solution provides access control capability for all XML data uploaded to the network by member organizations. This enables the data submitter to set the access control data entitlement mode for each XML message at the time of submission, as follows: 
 
-**Private** <br>The data is only visible to the submitting organization, unless it is shared via **explicit grants**. (e.g. event data pertaining to an organization’s internal processes, location master data for private locations or pieces of equipment.)
+**Private** <br>The data is only visible to the submitting organization, unless it is shared via **explicit grant**. (e.g. event data pertaining to an organization’s internal processes, location master data for private locations or pieces of equipment.)
 
-**Restricted** <br>The data is only shared with the member organizations that are **explicitly referenced** in the XML document. (e.g. transactions such as purchase orders, despatch advices or receiving advices that explicitly reference other parties to the transaction.)
+**Restricted** <br>The data is shared only with the organizations that are **explicitly referenced** in the XML document. These are typically business transaction partners that are identified in Purchase Order, Despatch Advice (aka ASN) and Receiving Advice transactions.
+
 
 **Linked** <br>The data is enabled for sharing with all organizations up and down the supply chain for a specific trade item only, such as an SGTIN. These are typically supply chain events, which are shared through a process of cross-referencing data such as facility IDs and event IDs.
 
