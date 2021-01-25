@@ -6,7 +6,7 @@ The IBM Food Trust™ solution provides access control capability for all XML do
 
 **Restricted** <br>The data is only shared with the member organizations that are **explicitly referenced** in the XML document. (e.g. transactions such as purchase orders, despatch advices or receiving advices that explicitly reference other parties to the transaction.)
 
-**Linked** <br>The document is only shared with other parties **who are involved in a business transaction** for the referenced product LGTIN. (e.g. event data related to transactions between specific parties.)
+**Linked** <br>The data is enabled for sharing with all organizations up and down the supply chain for a specific trade item only, such as an SGTIN. These are typically supply chain events, which are shared through a process of cross-referencing data such as facility IDs and event IDs.
 
 ## Assigning Entitlement Mode on Data Submission
 
