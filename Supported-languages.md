@@ -15,3 +15,5 @@ IBM Food Trust&trade; currently supports the following languages:
 * Norwegian
 * Spanish
 * Swedish
+
+Note: For some languages the documentation may currently be available in English only.
