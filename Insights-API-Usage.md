@@ -56,5 +56,6 @@ Outflow - same. -->
 
 ### Related Topics
 
+- [Insights API](insights-api)
 - [Insights Data](insights-data)
 - [Swagger Insights API](https://food.ibm.com/ift/api/visibility/api-docs/)
