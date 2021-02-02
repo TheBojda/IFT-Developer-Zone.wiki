@@ -891,3 +891,10 @@ If you have updated trace data within the previous 24 hours, you may want to ret
 Be aware that bypassing the cache will result in much longer response times, so only provide the **X-ApiCache-Bypass** header when there has been updated trace information. When the cache is bypassed, the latest response information will be added to the current API cache. Therefore, subsequent requests with the same parameters will return the updated trace information.
 
 -->
+
+### Related Topics
+
+- [Insights API usage](insights-api-usage)
+- [Insights Data](insights-data)
+- [Swagger Insights API](https://food.ibm.com/ift/api/visibility/api-docs/)
+
