@@ -14,7 +14,7 @@ IBM Food Trust Organization Prefixes are 13 or more numeric digits. Each prefix 
 Example of an IBM Food Trust Organization Prefix: `1234567890123`
 
 ## Format for IBM Food Trust Identifier Fields
-With the exception of IBM Food Trust Organization Prefixes, the IBM Food Trust identifier fields referenced in this document are strings that follow the <a href="https://www.ietf.org/rfc/rfc2141.txt" target="_blank">RFC 2141</a> URN syntax specification (similar to GS1 URNs), with one restriction. IBM Food Trust identifier fields cannot contain a colon character `:` or a period character `.`, which are reserved for use as delimiters in IBM Food Trust URNs.
+With the exception of IBM Food Trust Organization Prefixes, the IBM Food Trust identifier fields referenced in this document are strings that follow the <a href="https://www.ietf.org/rfc/rfc2141.txt" target="_blank">RFC 2141</a> URN syntax specification (similar to GS1 URNs), with one restriction. IBM Food Trust identifier fields cannot contain a colon`:`, comma `,`, or period `.` character, which are reserved for use as delimiters in IBM Food Trust URNs.
 
 The following IBM Food Trust identifier fields must conform to the IBM Food Trust identifier field format:
 - `<Item Reference>`
