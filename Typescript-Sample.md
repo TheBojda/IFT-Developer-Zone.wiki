@@ -8,13 +8,11 @@ The following TypeScript code sample programmatically manages the System User au
 const request = require('request-promise');
 const errors  = require('request-promise/errors');
 
-export async function getToken(mmo_host: string,
-                               mmo_instance_id: string,
-                               mmo_solution_id: string,
+export async function getToken(ift_base_url: string,
                                mmo_organization_id: string,
                                apikey: string): Promise<string> {
   const iamTokenData = await getBluemixIamToken(apikey);
-  return await exchangeToken(mmo_host, mmo_instance_id, mmo_solution_id , mmo_organization_id , iamTokenData);
+  return await exchangeToken(ift_base_url, mmo_organization_id , iamTokenData);
 }
 
 export function getBluemixIamToken(apikey: string): Promise<BluemixIamToken> {
@@ -23,7 +21,7 @@ export function getBluemixIamToken(apikey: string): Promise<BluemixIamToken> {
     apikey     : apikey
   };
   const requestOptions = {
-    uri: 'https://iam.ng.bluemix.net/oidc/token',
+    uri: 'https://iam.cloud.ibm.com/oidc/token',
     method: 'POST',
     headers: {
       'Accept': 'application/json'
@@ -43,15 +41,10 @@ export function getBluemixIamToken(apikey: string): Promise<BluemixIamToken> {
     });
 }
 
-export function exchangeToken(mmo_host: string,
-                              mmo_instance_id: string,
-                              mmo_solution_id: string,
+export function exchangeToken(ift_base_url: string
                               mmo_organization_id: string,
                               iamTokenData: BluemixIamToken): Promise<string> {
-  const mmo_endpoint_url = 'https://' + mmo_host + '/' + mmo_instance_id + '/onboarding' +
-                           '/v1/iam/exchange_token' +
-                           '/solution/' + mmo_solution_id +
-                           '/organization/' + mmo_organization_id;
+  const mmo_endpoint_url = ift_base_url + '/ift/api/identity-proxy/exchange_token/v1/organization/' + mmo_organization_id;
   const requestOptions = {
     uri: mmo_endpoint_url,
     method: 'POST',
