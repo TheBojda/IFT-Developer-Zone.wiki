@@ -41,7 +41,7 @@ export function getBluemixIamToken(apikey: string): Promise<BluemixIamToken> {
     });
 }
 
-export function exchangeToken(ift_base_url: string
+export function exchangeToken(ift_base_url: string,
                               mmo_organization_id: string,
                               iamTokenData: BluemixIamToken): Promise<string> {
   const mmo_endpoint_url = ift_base_url + '/ift/api/identity-proxy/exchange_token/v1/organization/' + mmo_organization_id;
