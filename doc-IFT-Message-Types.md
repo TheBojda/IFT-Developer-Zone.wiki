@@ -68,7 +68,7 @@ Instance/Lot Master Data (ILMD) is Master Data corresponding to a specific item 
 - Item weight
 - Item harvest date
 
-When a specific item lot is defined on the network, an LGTIN (GTIN with a preceding Lot/Batch number) is used in ILMD; when a specific item instance is defined, an SGTIN (Serialized GTIN) is used.
+When a specific item lot (GS1 class level identifier) is defined on the network, an LGTIN (GTIN with an appended lot/batch number) is used in ILMD; when a specific item instance is defined, an SGTIN (Serialized GTIN) is used.
 
 ---
 
