@@ -112,9 +112,9 @@ If an expired IBM Cloud IAM token is sent with an exchange token request, it wil
 ## Code Samples
 
 The following code samples create an IBM Cloud IAM token and exchange it for an IBM Food Trust Service token. You can use these examples to configure automation:  
-- [Java](java-sample.md)  
-- [IBM Integration Bus (IIB)](iib-sample.md)  
-- [Typescript](typescript-sample.md)
+- [Java](java-sample)  
+- [IBM Integration Bus (IIB)](iib-sample)  
+- [Typescript](typescript-sample)
 
 ## Troubleshooting
 
