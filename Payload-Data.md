@@ -17,7 +17,7 @@ The [examples below](#submit-payload-data) show the `<payloadTypeURI>` value tha
 A submitted payload should attach to an item (Product ID), an EPC, location (Facility ID) or event (EPCIS event ID). Include one of the following data points in your payload:
 
 1. Product identifier - Product identifier using the productList element in the payload XML.
-2. Electronic Product Code (EPC) - An EPC-SSCC, FTLPN, SGTIN, LGTIN, LFTPI, SFTPI using the epcList element in the payload XML.
+2. Electronic Product Code (EPC) - An EPC-SSCC, FTLPN, SGTIN, SFTPI, LGTIN, or LFTPI using the epcList element in the payload XML.
 3. Location Identifier - Supply chain Location (Facility ID) using the locationList element in the payload XML.
 4. EPCIS Event ID - For a Commission, Decommission, Aggregation, Disaggregation, Transformation or Observation event using the eventIDList element in the payload XML.
     
