@@ -16,12 +16,13 @@ The [examples below](#submit-payload-data) show the `<payloadTypeURI>` value tha
 
 A submitted payload should attach to an item (Product ID), an EPC, location (Facility ID) or event (EPCIS event ID). Include one of the following data points in your payload:
 
-1. Product identifier - Product identifier using the productList element in the payload XML.
+1. Product identifier - Product item using the productList element in the payload XML.
 2. Electronic Product Code (EPC) - Product serial or lot using the epcList element in the payload XML.
 3. Location Identifier - Supply chain Location (Facility ID) using the locationList element in the payload XML.
 4. EPCIS Event ID - For a Commission, Decommission, Aggregation, Disaggregation, Transformation or Observation event using the eventIDList element in the payload XML.
     
-Note: The content type [examples below](#submit-payload-data) attach to an epc: `<epc>urn:ibm:ift:product:serial:obj:1234567890123.LiveCow.lc11</epc>`
+Note: The content type [examples below](#submit-payload-data) attach to an epc: `<epc>urn:epc:id:sscc:0614141.0123456789</epc> OR 
+      <epc>urn:ibm:ift:product:serial:obj:0614141000000.107346.2016</epc>`
 
 ## Usage Notes 
 
@@ -55,7 +56,8 @@ The following code shows a sample payload specifying key-value pairs payload dat
     <payloadContentType>application/json</payloadContentType>
     <payloadTypeURI>urn:ibm:ift:payload:type:json:triple</payloadTypeURI>
     <epcList>
-      <epc>urn:ibm:ift:product:serial:obj:1234567890123.LiveCow.lc11</epc>
+      <epc>urn:epc:id:sscc:0614141.0123456789</epc>
+      <epc>urn:ibm:ift:product:serial:obj:0614141000000.107346.2016</epc>
     </epcList>
     <productList>
       <product>urn:ibm:ift:product:class:1234567890123.ProductID</product>
@@ -111,6 +113,7 @@ The following code shows a sample **probe temperature** (in Fahrenheit) sensor d
     <payloadTypeURI>urn:ibm:ift:payload:type:sensor:v2</payloadTypeURI>
     <eventIDList/>
     <epcList>
+      <epc>urn:epc:id:sscc:0614141.0123456789</epc>
       <epc>urn:ibm:ift:product:serial:obj:0614141000000.107346.2016</epc>
     </epcList>
     <productList>
@@ -157,7 +160,8 @@ Use the **string** payload data type to upload any string. The **string** payloa
     <payloadContentType>application/json</payloadContentType>
     <payloadTypeURI>string</payloadTypeURI>
     <epcList>
-      <epc>urn:ibm:ift:product:serial:obj:1234567890123.LiveCow.lc11</epc>
+      <epc>urn:epc:id:sscc:0614141.0123456789</epc>
+      <epc>urn:ibm:ift:product:serial:obj:0614141000000.107346.2016</epc>
     </epcList>
     <productList>
       <product>urn:ibm:ift:product:class:1234567890123.ProductID</product>
