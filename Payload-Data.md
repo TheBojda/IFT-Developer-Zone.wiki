@@ -16,14 +16,12 @@ The [examples below](#submit-payload-data) show the `<payloadTypeURI>` value tha
 
 A submitted payload should attach to an item (Product ID), an EPC, location (Facility ID) or event (EPCIS event ID). Include one of the following data points in your payload:
 
-1. Product identifier - Product item using the productList element in the payload XML.
-2. Electronic Product Code (EPC) - Product serial or lot using the epcList element in the payload XML.
+1. Product identifier - Product identifier using the productList element in the payload XML.
+2. Electronic Product Code (EPC) - An EPC-SSCC, FTLPN, SGTIN, LGTIN, LFTPI, SFTPI using the epcList element in the payload XML.
 3. Location Identifier - Supply chain Location (Facility ID) using the locationList element in the payload XML.
 4. EPCIS Event ID - For a Commission, Decommission, Aggregation, Disaggregation, Transformation or Observation event using the eventIDList element in the payload XML.
     
-Note: The content type [examples below](#submit-payload-data) attach to two EPCs: 
-`<epc>urn:epc:id:sscc:0614141.0123456789</epc> and  
- <epc>urn:ibm:ift:product:serial:obj:0614141000000.107346.2016</epc>`
+Note: The content type [examples below](#submit-payload-data) attach to an epc: `<epc>urn:ibm:ift:product:serial:obj:1234567890123.LiveCow.lc11</epc>`
 
 ## Usage Notes 
 
@@ -31,7 +29,7 @@ Consider the following usage notes when uploading payload data:
 
 1. The only payload data visible in the IBM Food Trust UI are **key-value pairs that are attached to a supported Product ID or Facility ID**&mdash;which are GS1 formats for **SSCC, GTIN, SGTIN, LGTIN, GLN, and EPC-SGLN** and their **IBM Food Trust equivalents** only.
 2. To change the name of the payload in the IBM Food Trust UI, upload a **key-value pair with Title as the key and the new name as the value.**
-3. Payload messages **cannot exceed 32KB**.
+3. Payload messages **cannot exceed 32 KB**.
 
 ## Submit Payload Data
 
@@ -57,13 +55,17 @@ The following code shows a sample payload specifying key-value pairs payload dat
     <payloadContentType>application/json</payloadContentType>
     <payloadTypeURI>urn:ibm:ift:payload:type:json:triple</payloadTypeURI>
     <epcList>
-      <epc>urn:epc:id:sscc:0614141.0123456789</epc>
-      <epc>urn:ibm:ift:product:serial:obj:0614141000000.107346.2016</epc>
+      <epc>urn:ibm:ift:product:serial:obj:1234567890123.LiveCow.lc11</epc>
     </epcList>
     <productList>
       <product>urn:ibm:ift:product:class:1234567890123.ProductID</product>
     </productList>
-    <payload>[{key":"title", "value":"My test payload","type":"string"}, {"key": "Lot Number", "value": "LiveCow.lc11", "type": "string"}, {"key": "Lairage Intake Date", "value": "2019-03-01 08:00:00", "type": "string"}, {"key": "Herd Number", "value": "Herd-lc11", "type": "string"}, {"key": "Site Code", "value": "Site0001", "type": "string"}, {"key": "Eartag", "value": "Ear-lc11", "type": "string"}]</payload>
+    <payload>[{key":"title", "value":"My test payload","type":"string"}, 
+      {"key": "Lot Number", "value": "LiveCow.lc11", "type": "string"}, 
+      {"key": "Lairage Intake Date", "value": "2019-03-01 08:00:00", "type": "string"}, 
+      {"key": "Herd Number", "value": "Herd-lc11", "type": "string"}, 
+      {"key": "Site Code", "value": "Site0001", "type": "string"}, 
+      {"key": "Eartag", "value": "Ear-lc11", "type": "string"}]</payload>
   </payloadMessage>
 </ift:payload>
 ```
@@ -114,7 +116,6 @@ The following code shows a sample **probe temperature** (in Fahrenheit) sensor d
     <payloadTypeURI>urn:ibm:ift:payload:type:sensor:v2</payloadTypeURI>
     <eventIDList/>
     <epcList>
-      <epc>urn:epc:id:sscc:0614141.0123456789</epc>
       <epc>urn:ibm:ift:product:serial:obj:0614141000000.107346.2016</epc>
     </epcList>
     <productList>
@@ -161,8 +162,7 @@ Use the **string** payload data type to upload any string. The **string** payloa
     <payloadContentType>application/json</payloadContentType>
     <payloadTypeURI>string</payloadTypeURI>
     <epcList>
-      <epc>urn:epc:id:sscc:0614141.0123456789</epc>
-      <epc>urn:ibm:ift:product:serial:obj:0614141000000.107346.2016</epc>
+    <epc>urn:ibm:ift:product:serial:obj:1234567890123.LiveCow.lc11</epc>
     </epcList>
     <productList>
       <product>urn:ibm:ift:product:class:1234567890123.ProductID</product>
