@@ -21,8 +21,9 @@ A submitted payload should attach to an item (Product ID), an EPC, location (Fac
 3. Location Identifier - Supply chain Location (Facility ID) using the locationList element in the payload XML.
 4. EPCIS Event ID - For a Commission, Decommission, Aggregation, Disaggregation, Transformation or Observation event using the eventIDList element in the payload XML.
     
-Note: The content type [examples below](#submit-payload-data) attach to an epc: `<epc>urn:epc:id:sscc:0614141.0123456789</epc> OR 
-      <epc>urn:ibm:ift:product:serial:obj:0614141000000.107346.2016</epc>`
+Note: The content type [examples below](#submit-payload-data) attach to two EPCs: 
+`<epc>urn:epc:id:sscc:0614141.0123456789</epc> and  
+ <epc>urn:ibm:ift:product:serial:obj:0614141000000.107346.2016</epc>`
 
 ## Usage Notes 
 
