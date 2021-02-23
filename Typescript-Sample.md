@@ -43,7 +43,7 @@ export function getCloudIamToken(apikey: string): Promise<CloudIamToken> {
 
 export function exchangeToken(ift_base_url: string,
                               mmo_organization_id: string,
-                              iamTokenData: BluemixIamToken): Promise<string> {
+                              iamTokenData: CloudIamToken): Promise<string> {
   const mmo_endpoint_url = ift_base_url + '/ift/api/identity-proxy/exchange_token/v1/organization/' + mmo_organization_id;
   const requestOptions = {
     uri: mmo_endpoint_url,
@@ -66,7 +66,7 @@ export function exchangeToken(ift_base_url: string,
     });
 }
 
-export interface BluemixIamToken {
+export interface CloudIamToken {
   access_token : string;
   token_type   : string;
   expires_in   : number;
