@@ -11,11 +11,11 @@ const errors  = require('request-promise/errors');
 export async function getToken(ift_base_url: string,
                                mmo_organization_id: string,
                                apikey: string): Promise<string> {
-  const iamTokenData = await getBluemixIamToken(apikey);
+  const iamTokenData = await getCloudIamToken(apikey);
   return await exchangeToken(ift_base_url, mmo_organization_id , iamTokenData);
 }
 
-export function getBluemixIamToken(apikey: string): Promise<BluemixIamToken> {
+export function getCloudIamToken(apikey: string): Promise<CloudIamToken> {
   const parameters = {
     grant_type : 'urn:ibm:params:oauth:grant-type:apikey',
     apikey     : apikey
@@ -30,7 +30,7 @@ export function getBluemixIamToken(apikey: string): Promise<BluemixIamToken> {
     json: true
   };
   return request(requestOptions)
-    .then((resp: BluemixIamToken) => {
+    .then((resp: CloudIamToken) => {
       return resp;
     })
     .catch(errors.StatusCodeError, (rpError: any) => {
