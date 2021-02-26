@@ -8,20 +8,20 @@ The following TypeScript code sample programmatically manages the System User au
 const request = require('request-promise');
 const errors  = require('request-promise/errors');
 
-export async function getToken(ift_base_url: string,
-                               mmo_organization_id: string,
+export async function getToken(base_url: string,
+                               organization_id: string,
                                apikey: string): Promise<string> {
   const iamTokenData = await getCloudIamToken(apikey);
-  return await exchangeToken(ift_base_url, mmo_organization_id , iamTokenData);
+  return await exchangeToken(base_url, organization_id , iamTokenData);
 }
 
-export function getCloudIamToken(apikey: string): Promise<CloudIamToken> {
+function getCloudIamToken(apikey: string): Promise<CloudIamToken> {
   const parameters = {
     grant_type : 'urn:ibm:params:oauth:grant-type:apikey',
     apikey     : apikey
   };
   const requestOptions = {
-    uri: 'https://iam.cloud.ibm.com/oidc/token',
+    uri: 'https://iam.cloud.ibm.com/identity/token',
     method: 'POST',
     headers: {
       'Accept': 'application/json'
@@ -41,12 +41,12 @@ export function getCloudIamToken(apikey: string): Promise<CloudIamToken> {
     });
 }
 
-export function exchangeToken(ift_base_url: string,
-                              mmo_organization_id: string,
+function exchangeToken(base_url: string,
+                              organization_id: string,
                               iamTokenData: CloudIamToken): Promise<string> {
-  const mmo_endpoint_url = ift_base_url + '/ift/api/identity-proxy/exchange_token/v1/organization/' + mmo_organization_id;
+  const endpoint_url = base_url + '/ift/api/identity-proxy/exchange_token/v1/organization/' + organization_id;
   const requestOptions = {
-    uri: mmo_endpoint_url,
+    uri: endpoint_url,
     method: 'POST',
     headers: {
       'Accept': 'application/json'
@@ -66,14 +66,14 @@ export function exchangeToken(ift_base_url: string,
     });
 }
 
-export interface CloudIamToken {
+interface CloudIamToken {
   access_token : string;
   token_type   : string;
   expires_in   : number;
   expiration   : number;
 }
 
-export interface ExchangeTokenResponse {
+interface ExchangeTokenResponse {
   onboarding_token: string;
 }
 ```
