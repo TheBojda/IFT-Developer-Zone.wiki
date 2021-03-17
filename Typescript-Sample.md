@@ -77,8 +77,3 @@ interface ExchangeTokenResponse {
   onboarding_token: string;
 }
 ```
-
-## Related Topics
-
-- [Java sample](java-sample.md)
-- [IIB sample](iib-sample.md)
