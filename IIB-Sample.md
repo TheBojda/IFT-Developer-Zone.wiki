@@ -95,7 +95,3 @@ Once deployed to your IIB integration node, you can send a JSON payload through 
 
 ![Sample Postman](images/IIB_Postman_Submit.png)
 
-## Related Topics
-
-- [Java sample](java-sample.md)
-- [IIB sample](iib-sample.md)
