@@ -4,7 +4,7 @@ The IBM Food Trust UI consists of the following **modules**, each of which provi
 
 **Activity module** - Monitor your organization's **Activity**, including data uploads, user logins, and module usage. 
 
-**Data module** - Upload, download, and view your organization's products and facilities and access control policy.
+**Data module** - Upload and view your organization's products and facilities and access control policy.
 
 **Documents module** - Upload, view, and manage your organization's documents, view documents shared with your organization, and share documents with other organizations.
 
