@@ -11,7 +11,7 @@ To configure a new System User, you must first create a new **Service ID/API Key
 1. Specify the API key to request an IBM Cloud IAM token.
 2. Exchange the IBM Cloud IAM token for an IBM Food Trust Service token, which contains the Service ID and password.
 3. Specify the Service token in the Authorization header of API calls to IBM Food Trust.
-4. Because Service tokens expire three hours after being issued, either renew the token before expiration or repeat this process to generate a new Service token.
+4. Because Service tokens expire one hour after being issued, either renew the token before expiration or repeat this process to generate a new Service token.
 
 **Attention: The specific process and detailed steps are described below.**
 
