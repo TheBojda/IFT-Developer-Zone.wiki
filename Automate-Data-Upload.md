@@ -8,7 +8,7 @@
 
 ## IDs and Tokens
 
-IBM Food Trust runs on IBM Cloud, so the **Service ID** that you create for your **System User** must first be configured for both environments. First, the Service ID must authenticate to IBM Cloud using the API Key (password) and request a **Cloud IAM Token**. Using the Cloud IAM Token, the System User must then authenticate the Service ID to IBM Food Trust and request an **IBM Food Trust Service Token**. This service token is then used by the System User to authenticate API calls, until the token expires (after 3 hours).
+IBM Food Trust runs on IBM Cloud, so the **Service ID** that you create for your **System User** must first be configured for both environments. First, the Service ID must authenticate to IBM Cloud using the API Key (password) and request a **Cloud IAM Token**. Using the Cloud IAM Token, the System User must then authenticate the Service ID to IBM Food Trust and request an **IBM Food Trust Service Token**. This service token is then used by the System User to authenticate API calls, until the token expires (after one hour).
 
 ## Preparing for Automation
 
