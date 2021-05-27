@@ -16,4 +16,4 @@ Each user type is authenticated by a separate mechanism:
 
 ![SOEUserAuthFlow.png](images/SOEUserAuthFlow.png) 
 
-The granted access tokens expire after three hours, but can be renewed prior to expiration. See [How to obtain an authentication token](How-To-Get-an-Authentication-Token-for-System-Users) for more information on tokens.
+The granted access tokens expire after one hour, but can be renewed prior to expiration. See [How to obtain an authentication token](How-To-Get-an-Authentication-Token-for-System-Users) for more information on tokens.
