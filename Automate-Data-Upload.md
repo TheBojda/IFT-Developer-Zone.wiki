@@ -55,7 +55,7 @@ As described in the [Automation Procedure](#automation-procedure) below (which i
 4. Use the Service ID API Key to generate an IBM Cloud Identity and Access Management (Cloud IAM) **Service Token**.
 5. Use the Cloud IAM token to generate an **IBM Food Trust Service Token**.
 6. To authorize the client to send XML data to IBM Food Trust, specify the IBM Food Trust Service Token in the **Authorization Header** of each API call.
-7. Regenerate IBM Food Trust **Service Tokens** as needed; they expire every 3 hours.
+7. Regenerate IBM Food Trust **Service Tokens** as needed; they expire after one hour.
 
 ## Automation Procedure
 
