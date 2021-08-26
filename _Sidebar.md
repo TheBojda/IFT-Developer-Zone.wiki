@@ -10,8 +10,7 @@
     &nbsp;&nbsp;[Onboarding Steps](doc-Onboarding-Checklist)  
     &nbsp;&nbsp;[Data Requirements](data-requirements)  
     &nbsp;&nbsp;[Data Types](doc-IFT-Message-Types)  
-    &nbsp;&nbsp;&nbsp;[Supplier Data](supplier-data)  
-    &nbsp;&nbsp;&nbsp;[Upload Test Data](upload-test-data)  
+    &nbsp;&nbsp;&nbsp;[Supplier Data](supplier-data)   
     &nbsp;&nbsp;&nbsp;[Payload Data](payload-data)  
     &nbsp;&nbsp;&nbsp;[Insights Data](insights-data)  
 
