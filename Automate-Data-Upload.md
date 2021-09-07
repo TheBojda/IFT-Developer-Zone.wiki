@@ -127,13 +127,10 @@ Header: Content-Type: application/x-www-form-urlencoded
 Body: grant_type=urn:ibm:params:oauth:grant-type:apikey&apikey=YOUR_API_KEY
 ```
 
-Figure 7. Specify the System ID API Key  
-![Automation](images/automation/automatedboximage4.jfif)
-
 A successful response is an HTTP 200 message that includes the IBM Cloud IAM Service Token. You
 will send this token to IBM Food Trust in exchange for an IBM Food Trust Service Token.
 
-Figure 8. Response with IBM Cloud IAM service token  
+Figure 7. Response with IBM Cloud IAM service token  
 ![Automation](images/automation/automatedtokengeneration13b.png)
 
 ### 4. Generate an IBM Food Trust Service Token
@@ -148,15 +145,15 @@ Header: Content-Type: application/json
 Body: The entire JSON response from the Cloud IAM token in step 2
 ```
 
-Figure 9. IBM Cloud IAM token generation (a)  
+Figure 8. IBM Cloud IAM token generation (a)  
 ![Automation](images/automation/automatedboximage5.jfif)
 
-Figure 10. IBM Cloud IAM token generation (b)  
+Figure 9. IBM Cloud IAM token generation (b)  
 ![Automation](images/automation/automatedboximage6.png)
 
 A successful response is an HTTP 200 message that includes the IBM Food Trust service token. **Attention**: Only the **onboarding_token** value is used in subsequent requests, not the entire  returned JSON string.
 
-Figure 11. Response with onboarding token  
+Figure 10. Response with onboarding token  
 ![Automation](images/automation/automatedtokengeneration15b.png)
 
 ### 5. Specify IBM Food Trust Service Token
@@ -174,12 +171,12 @@ Header: Authorization: Bearer ONBOARDING_TOKEN_VALUE
 Body: IBM Food Trust conforming XML
 ```
 
-Figure 12. Specify Service Token in Authorization Header (a)
+Figure 11. Specify Service Token in Authorization Header (a)
 ![Automation](images/automation/automatedboximage6.jfif)
 
 A successful response is an HTTP 201 message that includes the asset ID.
 
-Figure 13. Specify service token in Authorization Header (b)
+Figure 12. Specify service token in Authorization Header (b)
 
 ![Automation](images/automation/automatedboximage7.png)
 
